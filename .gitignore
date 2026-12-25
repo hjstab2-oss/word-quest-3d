@@ -1,0 +1,34 @@
+# Build & Dart/Flutter tooling artifacts
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Secrets & Android signing keys
+android/key.properties
+*.jks
+*.keystore
+*.p12
+.env
+.env.*
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local 3D car pipeline workspace & raw multi-MB source models (never commit/bundle)
+raw_models/
+tools/car_3d_pipeline/node_modules/
+tools/car_3d_pipeline/intermediate/
+
+# Keep production assets & OTA release manifest tracked
+!assets/
+!version.json

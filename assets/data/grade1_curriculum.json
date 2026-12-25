@@ -1,0 +1,1012 @@
+{
+  "schema_version": 1,
+  "pack_id": "grade1_curriculum",
+  "title": "منهج الصف الأول الابتدائي",
+  "subtitle": "English for Iraq — الوحدات 1 إلى 7 (مصوّر)",
+  "age_mode": "early_kids",
+  "icon": "toy_3d",
+  "accent_color": "#F59E0B",
+  "is_builtin": true,
+  "total_words": 117,
+  "units": [
+    {
+      "unit_id": "g1_u1",
+      "order": 1,
+      "title": "الوحدة الأولى — الحروف والألوان (a–f)",
+      "title_en": "Unit 1: Hello",
+      "theme_icon": "star_3d",
+      "words": [
+        {
+          "id": "grade1_curriculum_0001",
+          "en": "Apple",
+          "ar": "تفاحة",
+          "tts_text": "Apple",
+          "visual": "🍎",
+          "audio": "assets/audio/apple.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0002",
+          "en": "Ant",
+          "ar": "نملة",
+          "tts_text": "Ant",
+          "visual": "🐜",
+          "audio": "assets/audio/ant.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0003",
+          "en": "Ball",
+          "ar": "كرة",
+          "tts_text": "Ball",
+          "visual": "⚽",
+          "audio": "assets/audio/ball.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0004",
+          "en": "Bus",
+          "ar": "حافلة",
+          "tts_text": "Bus",
+          "visual": "🚌",
+          "audio": "assets/audio/bus.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0005",
+          "en": "Car",
+          "ar": "سيارة",
+          "tts_text": "Car",
+          "visual": "🚗",
+          "audio": "assets/audio/car.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0006",
+          "en": "Cat",
+          "ar": "قطة",
+          "tts_text": "Cat",
+          "visual": "🐱",
+          "audio": "assets/audio/cat.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0007",
+          "en": "Dog",
+          "ar": "كلب",
+          "tts_text": "Dog",
+          "visual": "🐶",
+          "audio": "assets/audio/dog.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0008",
+          "en": "Duck",
+          "ar": "بطة",
+          "tts_text": "Duck",
+          "visual": "🦆",
+          "audio": "assets/audio/duck.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0009",
+          "en": "Egg",
+          "ar": "بيضة",
+          "tts_text": "Egg",
+          "visual": "🥚",
+          "audio": "assets/audio/egg.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0010",
+          "en": "Elephant",
+          "ar": "فيل",
+          "tts_text": "Elephant",
+          "visual": "🐘",
+          "audio": "assets/audio/elephant.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0011",
+          "en": "Fish",
+          "ar": "سمكة",
+          "tts_text": "Fish",
+          "visual": "🐟",
+          "audio": "assets/audio/fish.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0012",
+          "en": "Flower",
+          "ar": "زهرة",
+          "tts_text": "Flower",
+          "visual": "🌸",
+          "audio": "assets/audio/flower.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0013",
+          "en": "Red",
+          "ar": "أحمر",
+          "tts_text": "Red",
+          "visual": "🔴",
+          "audio": "assets/audio/red.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0014",
+          "en": "Blue",
+          "ar": "أزرق",
+          "tts_text": "Blue",
+          "visual": "🔵",
+          "audio": "assets/audio/blue.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0015",
+          "en": "Yellow",
+          "ar": "أصفر",
+          "tts_text": "Yellow",
+          "visual": "🟡",
+          "audio": "assets/audio/yellow.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0016",
+          "en": "Orange",
+          "ar": "برتقالي",
+          "tts_text": "Orange",
+          "visual": "🟠",
+          "audio": "assets/audio/orange.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0017",
+          "en": "Green",
+          "ar": "أخضر",
+          "tts_text": "Green",
+          "visual": "🟢",
+          "audio": "assets/audio/green.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0018",
+          "en": "Pink",
+          "ar": "وردي",
+          "tts_text": "Pink",
+          "visual": "🩷",
+          "audio": "assets/audio/pink.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "g1_u2",
+      "order": 2,
+      "title": "الوحدة الثانية — مدرستي (g–l)",
+      "title_en": "Unit 2: My School",
+      "theme_icon": "school_3d",
+      "words": [
+        {
+          "id": "grade1_curriculum_0019",
+          "en": "Girl",
+          "ar": "بنت",
+          "tts_text": "Girl",
+          "visual": "👧",
+          "audio": "assets/audio/girl.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0020",
+          "en": "Goat",
+          "ar": "ماعز",
+          "tts_text": "Goat",
+          "visual": "🐐",
+          "audio": "assets/audio/goat.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0021",
+          "en": "Horse",
+          "ar": "حصان",
+          "tts_text": "Horse",
+          "visual": "🐴",
+          "audio": "assets/audio/horse.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0022",
+          "en": "House",
+          "ar": "بيت",
+          "tts_text": "House",
+          "visual": "🏠",
+          "audio": "assets/audio/house.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0023",
+          "en": "Ink",
+          "ar": "حبر",
+          "tts_text": "Ink",
+          "visual": "🖋️",
+          "audio": "assets/audio/ink.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0024",
+          "en": "Juice",
+          "ar": "عصير",
+          "tts_text": "Juice",
+          "visual": "🧃",
+          "audio": "assets/audio/juice.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0025",
+          "en": "Jumper",
+          "ar": "كنزة / بلوز",
+          "tts_text": "Jumper",
+          "visual": "🧥",
+          "audio": "assets/audio/jumper.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0026",
+          "en": "Key",
+          "ar": "مفتاح",
+          "tts_text": "Key",
+          "visual": "🔑",
+          "audio": "assets/audio/key.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0027",
+          "en": "Kite",
+          "ar": "طائرة ورقية",
+          "tts_text": "Kite",
+          "visual": "🪁",
+          "audio": "assets/audio/kite.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0028",
+          "en": "Lemon",
+          "ar": "ليمون",
+          "tts_text": "Lemon",
+          "visual": "🍋",
+          "audio": "assets/audio/lemon.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0029",
+          "en": "Lion",
+          "ar": "أسد",
+          "tts_text": "Lion",
+          "visual": "🦁",
+          "audio": "assets/audio/lion.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0030",
+          "en": "Book",
+          "ar": "كتاب",
+          "tts_text": "Book",
+          "visual": "📘",
+          "audio": "assets/audio/book.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0031",
+          "en": "Ruler",
+          "ar": "مسطرة",
+          "tts_text": "Ruler",
+          "visual": "📏",
+          "audio": "assets/audio/ruler.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0032",
+          "en": "Bag",
+          "ar": "حقيبة",
+          "tts_text": "Bag",
+          "visual": "🎒",
+          "audio": "assets/audio/bag.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0033",
+          "en": "Pencil case",
+          "ar": "مقلمة",
+          "tts_text": "Pencil case",
+          "visual": "👝",
+          "audio": "assets/audio/pencil_case.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0034",
+          "en": "Rubber",
+          "ar": "ممحاة",
+          "tts_text": "Rubber",
+          "visual": "🧽",
+          "audio": "assets/audio/rubber.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0035",
+          "en": "Pen",
+          "ar": "قلم جاف",
+          "tts_text": "Pen",
+          "visual": "🖊️",
+          "audio": "assets/audio/pen.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0036",
+          "en": "Pencil",
+          "ar": "قلم رصاص",
+          "tts_text": "Pencil",
+          "visual": "✏️",
+          "audio": "assets/audio/pencil.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "g1_u3",
+      "order": 3,
+      "title": "الوحدة الثالثة — ألعابي والأرقام (m–t)",
+      "title_en": "Unit 3: My Toys & Numbers",
+      "theme_icon": "toy_3d",
+      "words": [
+        {
+          "id": "grade1_curriculum_0037",
+          "en": "Monkey",
+          "ar": "قرد",
+          "tts_text": "Monkey",
+          "visual": "🐵",
+          "audio": "assets/audio/monkey.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0038",
+          "en": "Moon",
+          "ar": "قمر",
+          "tts_text": "Moon",
+          "visual": "🌙",
+          "audio": "assets/audio/moon.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0039",
+          "en": "Net",
+          "ar": "شبكة",
+          "tts_text": "Net",
+          "visual": "🥅",
+          "audio": "assets/audio/net.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0040",
+          "en": "Nose",
+          "ar": "أنف",
+          "tts_text": "Nose",
+          "visual": "👃",
+          "audio": "assets/audio/nose.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0041",
+          "en": "Olive",
+          "ar": "زيتون",
+          "tts_text": "Olive",
+          "visual": "🫒",
+          "audio": "assets/audio/olive.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0042",
+          "en": "Orange",
+          "ar": "برتقالة",
+          "tts_text": "Orange",
+          "visual": "🍊",
+          "audio": "assets/audio/orange.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0043",
+          "en": "Plane",
+          "ar": "طائرة",
+          "tts_text": "Plane",
+          "visual": "✈️",
+          "audio": "assets/audio/plane.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0044",
+          "en": "Pizza",
+          "ar": "بيتزا",
+          "tts_text": "Pizza",
+          "visual": "🍕",
+          "audio": "assets/audio/pizza.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0045",
+          "en": "Queen",
+          "ar": "ملكة",
+          "tts_text": "Queen",
+          "visual": "👸",
+          "audio": "assets/audio/queen.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0046",
+          "en": "Question",
+          "ar": "سؤال",
+          "tts_text": "Question",
+          "visual": "❓",
+          "audio": "assets/audio/question.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0047",
+          "en": "Rabbit",
+          "ar": "أرنب",
+          "tts_text": "Rabbit",
+          "visual": "🐰",
+          "audio": "assets/audio/rabbit.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0048",
+          "en": "Robot",
+          "ar": "روبوت",
+          "tts_text": "Robot",
+          "visual": "🤖",
+          "audio": "assets/audio/robot.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0049",
+          "en": "Snake",
+          "ar": "أفعى",
+          "tts_text": "Snake",
+          "visual": "🐍",
+          "audio": "assets/audio/snake.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0050",
+          "en": "Sun",
+          "ar": "شمس",
+          "tts_text": "Sun",
+          "visual": "☀️",
+          "audio": "assets/audio/sun.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0051",
+          "en": "Taxi",
+          "ar": "سيارة أجرة",
+          "tts_text": "Taxi",
+          "visual": "🚕",
+          "audio": "assets/audio/taxi.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0052",
+          "en": "Tomato",
+          "ar": "طماطم",
+          "tts_text": "Tomato",
+          "visual": "🍅",
+          "audio": "assets/audio/tomato.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0053",
+          "en": "Bear",
+          "ar": "دب",
+          "tts_text": "Bear",
+          "visual": "🧸",
+          "audio": "assets/audio/bear.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0054",
+          "en": "Bike",
+          "ar": "دراجة",
+          "tts_text": "Bike",
+          "visual": "🚲",
+          "audio": "assets/audio/bike.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0055",
+          "en": "Doll",
+          "ar": "دمية",
+          "tts_text": "Doll",
+          "visual": "🪆",
+          "audio": "assets/audio/doll.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0056",
+          "en": "Skates",
+          "ar": "حذاء تزلج",
+          "tts_text": "Skates",
+          "visual": "🛼",
+          "audio": "assets/audio/skates.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0057",
+          "en": "Yo-yo",
+          "ar": "يويو",
+          "tts_text": "Yo-yo",
+          "visual": "🪀",
+          "audio": "assets/audio/yo_yo.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0058",
+          "en": "Balloon",
+          "ar": "بالون",
+          "tts_text": "Balloon",
+          "visual": "🎈",
+          "audio": "assets/audio/balloon.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0059",
+          "en": "Present",
+          "ar": "هدية",
+          "tts_text": "Present",
+          "visual": "🎁",
+          "audio": "assets/audio/present.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0060",
+          "en": "Cake",
+          "ar": "كعكة",
+          "tts_text": "Cake",
+          "visual": "🎂",
+          "audio": "assets/audio/cake.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0061",
+          "en": "One",
+          "ar": "واحد",
+          "tts_text": "One",
+          "visual": "1️⃣",
+          "audio": "assets/audio/one.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0062",
+          "en": "Two",
+          "ar": "اثنان",
+          "tts_text": "Two",
+          "visual": "2️⃣",
+          "audio": "assets/audio/two.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0063",
+          "en": "Three",
+          "ar": "ثلاثة",
+          "tts_text": "Three",
+          "visual": "3️⃣",
+          "audio": "assets/audio/three.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0064",
+          "en": "Four",
+          "ar": "أربعة",
+          "tts_text": "Four",
+          "visual": "4️⃣",
+          "audio": "assets/audio/four.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0065",
+          "en": "Five",
+          "ar": "خمسة",
+          "tts_text": "Five",
+          "visual": "5️⃣",
+          "audio": "assets/audio/five.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0066",
+          "en": "Six",
+          "ar": "ستة",
+          "tts_text": "Six",
+          "visual": "6️⃣",
+          "audio": "assets/audio/six.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0067",
+          "en": "Seven",
+          "ar": "سبعة",
+          "tts_text": "Seven",
+          "visual": "7️⃣",
+          "audio": "assets/audio/seven.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0068",
+          "en": "Eight",
+          "ar": "ثمانية",
+          "tts_text": "Eight",
+          "visual": "8️⃣",
+          "audio": "assets/audio/eight.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0069",
+          "en": "Nine",
+          "ar": "تسعة",
+          "tts_text": "Nine",
+          "visual": "9️⃣",
+          "audio": "assets/audio/nine.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0070",
+          "en": "Ten",
+          "ar": "عشرة",
+          "tts_text": "Ten",
+          "visual": "🔟",
+          "audio": "assets/audio/ten.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "g1_u4",
+      "order": 4,
+      "title": "الوحدة الرابعة — المراجعة والحروف (u–z)",
+      "title_en": "Unit 4: Revision (u–z)",
+      "theme_icon": "globe_3d",
+      "words": [
+        {
+          "id": "grade1_curriculum_0071",
+          "en": "Umbrella",
+          "ar": "مظلة",
+          "tts_text": "Umbrella",
+          "visual": "☂️",
+          "audio": "assets/audio/umbrella.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0072",
+          "en": "Up",
+          "ar": "أعلى / فوق",
+          "tts_text": "Up",
+          "visual": "⬆️",
+          "audio": "assets/audio/up.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0073",
+          "en": "Van",
+          "ar": "شاحنة صغيرة",
+          "tts_text": "Van",
+          "visual": "🚐",
+          "audio": "assets/audio/van.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0074",
+          "en": "Violin",
+          "ar": "آلة الكمان",
+          "tts_text": "Violin",
+          "visual": "🎻",
+          "audio": "assets/audio/violin.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0075",
+          "en": "Watch",
+          "ar": "ساعة يد",
+          "tts_text": "Watch",
+          "visual": "⌚",
+          "audio": "assets/audio/watch.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0076",
+          "en": "Window",
+          "ar": "نافذة",
+          "tts_text": "Window",
+          "visual": "🪟",
+          "audio": "assets/audio/window.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0077",
+          "en": "X-ray",
+          "ar": "أشعة سينية",
+          "tts_text": "X-ray",
+          "visual": "🩻",
+          "audio": "assets/audio/x_ray.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0078",
+          "en": "Zebra",
+          "ar": "حمار وحشي",
+          "tts_text": "Zebra",
+          "visual": "🦓",
+          "audio": "assets/audio/zebra.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "g1_u5",
+      "order": 5,
+      "title": "الوحدة الخامسة — في حديقة الحيوان",
+      "title_en": "Unit 5: At the Zoo",
+      "theme_icon": "animal_3d",
+      "words": [
+        {
+          "id": "grade1_curriculum_0079",
+          "en": "Camel",
+          "ar": "جمل",
+          "tts_text": "Camel",
+          "visual": "🐪",
+          "audio": "assets/audio/camel.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0080",
+          "en": "Tiger",
+          "ar": "نمر",
+          "tts_text": "Tiger",
+          "visual": "🐯",
+          "audio": "assets/audio/tiger.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0081",
+          "en": "Penguin",
+          "ar": "بطريق",
+          "tts_text": "Penguin",
+          "visual": "🐧",
+          "audio": "assets/audio/penguin.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0082",
+          "en": "Zoo",
+          "ar": "حديقة الحيوان",
+          "tts_text": "Zoo",
+          "visual": "🦁",
+          "audio": "assets/audio/zoo.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0083",
+          "en": "Black",
+          "ar": "أسود",
+          "tts_text": "Black",
+          "visual": "⚫",
+          "audio": "assets/audio/black.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0084",
+          "en": "White",
+          "ar": "أبيض",
+          "tts_text": "White",
+          "visual": "⚪",
+          "audio": "assets/audio/white.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0085",
+          "en": "Brown",
+          "ar": "بني",
+          "tts_text": "Brown",
+          "visual": "🟤",
+          "audio": "assets/audio/brown.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0086",
+          "en": "Grey",
+          "ar": "رمادي",
+          "tts_text": "Grey",
+          "visual": "🩶",
+          "audio": "assets/audio/grey.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0087",
+          "en": "Food",
+          "ar": "طعام",
+          "tts_text": "Food",
+          "visual": "🍽️",
+          "audio": "assets/audio/food.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0088",
+          "en": "Big",
+          "ar": "كبير",
+          "tts_text": "Big",
+          "visual": "🐘",
+          "audio": "assets/audio/big.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0089",
+          "en": "Little",
+          "ar": "صغير",
+          "tts_text": "Little",
+          "visual": "🐁",
+          "audio": "assets/audio/little.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0090",
+          "en": "Funny",
+          "ar": "مضحك",
+          "tts_text": "Funny",
+          "visual": "😂",
+          "audio": "assets/audio/funny.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "g1_u6",
+      "order": 6,
+      "title": "الوحدة السادسة — جسمي",
+      "title_en": "Unit 6: My Body",
+      "theme_icon": "heart_3d",
+      "words": [
+        {
+          "id": "grade1_curriculum_0091",
+          "en": "Head",
+          "ar": "رأس",
+          "tts_text": "Head",
+          "visual": "🗣️",
+          "audio": "assets/audio/head.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0092",
+          "en": "Eyes",
+          "ar": "عيون",
+          "tts_text": "Eyes",
+          "visual": "👀",
+          "audio": "assets/audio/eyes.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0093",
+          "en": "Ears",
+          "ar": "أذنان",
+          "tts_text": "Ears",
+          "visual": "👂",
+          "audio": "assets/audio/ears.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0094",
+          "en": "Hands",
+          "ar": "يدان",
+          "tts_text": "Hands",
+          "visual": "🙌",
+          "audio": "assets/audio/hands.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0095",
+          "en": "Arm",
+          "ar": "ذراع",
+          "tts_text": "Arm",
+          "visual": "💪",
+          "audio": "assets/audio/arm.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0096",
+          "en": "Leg",
+          "ar": "ساق",
+          "tts_text": "Leg",
+          "visual": "🦵",
+          "audio": "assets/audio/leg.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0097",
+          "en": "Feet",
+          "ar": "قدمان",
+          "tts_text": "Feet",
+          "visual": "🦶",
+          "audio": "assets/audio/feet.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0098",
+          "en": "Body",
+          "ar": "جسم",
+          "tts_text": "Body",
+          "visual": "🧍",
+          "audio": "assets/audio/body.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0099",
+          "en": "Clown",
+          "ar": "مهرج",
+          "tts_text": "Clown",
+          "visual": "🤡",
+          "audio": "assets/audio/clown.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0100",
+          "en": "Monster",
+          "ar": "وحش لطيف",
+          "tts_text": "Monster",
+          "visual": "👾",
+          "audio": "assets/audio/monster.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0101",
+          "en": "Picture",
+          "ar": "صورة",
+          "tts_text": "Picture",
+          "visual": "🖼️",
+          "audio": "assets/audio/picture.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "g1_u7",
+      "order": 7,
+      "title": "الوحدة السابعة — عائلتي وبيتي",
+      "title_en": "Unit 7: My Family & House",
+      "theme_icon": "house_3d",
+      "words": [
+        {
+          "id": "grade1_curriculum_0102",
+          "en": "Mum",
+          "ar": "أمي",
+          "tts_text": "Mum",
+          "visual": "👩",
+          "audio": "assets/audio/mum.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0103",
+          "en": "Dad",
+          "ar": "أبي",
+          "tts_text": "Dad",
+          "visual": "👨",
+          "audio": "assets/audio/dad.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0104",
+          "en": "Sister",
+          "ar": "أخت",
+          "tts_text": "Sister",
+          "visual": "👧",
+          "audio": "assets/audio/sister.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0105",
+          "en": "Brother",
+          "ar": "أخ",
+          "tts_text": "Brother",
+          "visual": "👦",
+          "audio": "assets/audio/brother.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0106",
+          "en": "Grandma",
+          "ar": "جدة",
+          "tts_text": "Grandma",
+          "visual": "👵",
+          "audio": "assets/audio/grandma.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0107",
+          "en": "Grandpa",
+          "ar": "جد",
+          "tts_text": "Grandpa",
+          "visual": "👴",
+          "audio": "assets/audio/grandpa.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0108",
+          "en": "Boy",
+          "ar": "ولد",
+          "tts_text": "Boy",
+          "visual": "🧑",
+          "audio": "assets/audio/boy.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0109",
+          "en": "Friend",
+          "ar": "صديق",
+          "tts_text": "Friend",
+          "visual": "🤝",
+          "audio": "assets/audio/friend.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0110",
+          "en": "Bed",
+          "ar": "سرير",
+          "tts_text": "Bed",
+          "visual": "🛏️",
+          "audio": "assets/audio/bed.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0111",
+          "en": "Bin",
+          "ar": "سلة مهملات",
+          "tts_text": "Bin",
+          "visual": "🗑️",
+          "audio": "assets/audio/bin.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0112",
+          "en": "Chair",
+          "ar": "كرسي",
+          "tts_text": "Chair",
+          "visual": "🪑",
+          "audio": "assets/audio/chair.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0113",
+          "en": "Desk",
+          "ar": "مكتب / رحلة",
+          "tts_text": "Desk",
+          "visual": "🏫",
+          "audio": "assets/audio/desk.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0114",
+          "en": "Door",
+          "ar": "باب",
+          "tts_text": "Door",
+          "visual": "🚪",
+          "audio": "assets/audio/door.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0115",
+          "en": "Table",
+          "ar": "طاولة",
+          "tts_text": "Table",
+          "visual": "🍽️",
+          "audio": "assets/audio/table.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0116",
+          "en": "Wall",
+          "ar": "جدار",
+          "tts_text": "Wall",
+          "visual": "🧱",
+          "audio": "assets/audio/wall.mp3"
+        },
+        {
+          "id": "grade1_curriculum_0117",
+          "en": "Roof",
+          "ar": "سطح",
+          "tts_text": "Roof",
+          "visual": "🏡",
+          "audio": "assets/audio/roof.mp3"
+        }
+      ]
+    }
+  ]
+}

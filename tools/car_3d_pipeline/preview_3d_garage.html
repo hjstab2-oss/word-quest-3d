@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word Quest 3D — 17 Iraqi Cars Interactive 3D Garage Previewer</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #cfd8e3;
+      color: #0f172a;
+      display: flex;
+      height: 100vh;
+      overflow: hidden;
+    }
+    aside {
+      width: 325px;
+      background: #0f172a;
+      color: #f8fafc;
+      border-left: 1px solid #1e293b;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .aside-header {
+      padding: 16px;
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border-bottom: 1px solid #334155;
+    }
+    .aside-header h1 { font-size: 17px; color: #facc15; margin-bottom: 4px; }
+    .aside-header p { font-size: 12px; color: #94a3b8; }
+    .car-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .car-card {
+      background: #1e293b;
+      border: 2px solid transparent;
+      border-radius: 12px;
+      padding: 10px 12px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .car-card:hover { background: #263449; }
+    .car-card.active { border-color: #facc15; background: #1e3a5f; }
+    .car-title { font-weight: 700; font-size: 14px; color: #fff; }
+    .car-sub { font-size: 11px; color: #94a3b8; direction: ltr; text-align: right; }
+    .car-badges { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+    .badge {
+      font-size: 10.5px;
+      padding: 2px 7px;
+      border-radius: 99px;
+      font-weight: 700;
+      white-space: nowrap;
+      direction: ltr;
+    }
+    .badge-size { background: #064e3b; color: #34d399; }
+    .badge-tris { background: #1e3a8a; color: #93c5fd; }
+    .badge-tier { background: #4c1d95; color: #ddd6fe; }
+    .badge-npc { background: #7c2d12; color: #fdba74; }
+    main {
+      flex: 1;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(180deg, #d1d8e0 0%, #bcc5d0 55%, #9aa4b2 100%);
+    }
+    #viewport { flex: 1; width: 100%; height: 100%; display: block; }
+    .hud-top {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      right: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      pointer-events: none;
+    }
+    .info-box {
+      background: rgba(15, 23, 42, 0.86);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 14px;
+      padding: 12px 16px;
+      color: #fff;
+      pointer-events: auto;
+    }
+    .info-box h2 { font-size: 19px; color: #fff; }
+    .info-box .meta { font-size: 12.5px; color: #cbd5e1; margin-top: 4px; direction: ltr; text-align: right; }
+    .yaw-helper {
+      background: rgba(15, 23, 42, 0.88);
+      backdrop-filter: blur(8px);
+      border: 1px solid #facc15;
+      border-radius: 14px;
+      padding: 10px 14px;
+      color: #fef08a;
+      pointer-events: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 245px;
+    }
+    .yaw-helper code {
+      background: #020617;
+      color: #38bdf8;
+      padding: 4px 8px;
+      border-radius: 8px;
+      font-size: 12px;
+      direction: ltr;
+      text-align: left;
+      user-select: all;
+    }
+    .bottom-dock {
+      position: absolute;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      max-width: 96%;
+    }
+    .paint-bar {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+      justify-content: center;
+      background: rgba(15, 23, 42, 0.90);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 7px 12px;
+      border-radius: 99px;
+      color: #f8fafc;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .swatch {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.75);
+      cursor: pointer;
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+    .swatch:hover { transform: scale(1.16); }
+    .swatch.selected {
+      transform: scale(1.18);
+      border-color: #facc15;
+      box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.45);
+    }
+    .swatch-reset {
+      background: #334155;
+      color: #f8fafc;
+      border: 1px solid #64748b;
+      border-radius: 99px;
+      padding: 4px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .swatch-reset:hover { background: #475569; }
+    .controls {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      background: rgba(15, 23, 42, 0.90);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 9px 13px;
+      border-radius: 18px;
+    }
+    button.ctrl {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 7px 12px;
+      font-weight: 700;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    button.ctrl:hover { background: #334155; }
+    button.ctrl.on { background: #2563eb; border-color: #60a5fa; color: #fff; }
+    button.ctrl.brake-on { background: #dc2626; border-color: #f87171; color: #fff; }
+    button.ctrl.yaw-btn { background: #b45309; border-color: #facc15; color: #fff; }
+    label.axes-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #1e293b;
+      color: #e2e8f0;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 7px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+    }
+    label.axes-toggle input { accent-color: #facc15; width: 15px; height: 15px; cursor: pointer; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.172.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.172.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <aside>
+    <div class="aside-header">
+      <h1>🚗 معرض الـ 17 سيارة 3D (Draco GLB)</h1>
+      <p id="summaryText">جاري تحميل قائمة السيارات...</p>
+    </div>
+    <div class="car-list" id="carList"></div>
+  </aside>
+
+  <main>
+    <canvas id="viewport"></canvas>
+    <div class="hud-top">
+      <div class="info-box">
+        <h2 id="carTitle">اختر سيارة للمعاينة</h2>
+        <div class="meta" id="carMeta">—</div>
+      </div>
+      <div class="yaw-helper" id="yawHelper">
+        <div style="font-size:12px;font-weight:800;">🧭 أداة ضبط الاتجاه (car_overrides.json)</div>
+        <code id="yawSnippet">"car_qq": { "yaw_deg": 180 }</code>
+      </div>
+    </div>
+
+    <div class="bottom-dock">
+      <div class="paint-bar" id="paintBar">
+        <span>🎨 صبغ فوري:</span>
+      </div>
+      <div class="controls">
+        <button class="ctrl on" id="btnOrbit">🎥 كاميرا 360°</button>
+        <button class="ctrl" id="btnChase">🏁 منظور Traffic Racer الخلفي</button>
+        <button class="ctrl yaw-btn" id="btnYaw90">🔄 تدوير +90°</button>
+        <button class="ctrl on" id="btnSpin">⚙️ تدوير العجلات</button>
+        <button class="ctrl" id="btnBrake">🔴 أضواء الفرامل</button>
+        <button class="ctrl" id="btnAutoRotate">🌀 دوران تلقائي</button>
+        <label class="axes-toggle">
+          <input type="checkbox" id="chkAxes" />
+          <span>إظهار محاور العجلات</span>
+        </label>
+      </div>
+    </div>
+  </main>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+    import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+    import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+    const PAINT_PRESETS = [
+      { label: 'أحمر رياضي', hex: '#D92626' },
+      { label: 'أزرق ملكي', hex: '#2B69B5' },
+      { label: 'أبيض لؤلؤي', hex: '#F2F4F7' },
+      { label: 'أسود لامع', hex: '#1A1D24' },
+      { label: 'أصفر تاكسي', hex: '#F5B818' },
+      { label: 'أخضر ليموني', hex: '#65C428' },
+      { label: 'ذهبي', hex: '#D4A537' },
+      { label: 'سمائي ثلجي', hex: '#67C3E8' },
+    ];
+
+    const canvas = document.getElementById('viewport');
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 0.90;
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog(0xc1c9d4, 18, 46);
+
+    // Balanced Studio IBL Reflections via PMREMGenerator + RoomEnvironment
+    const pmremGenerator = new THREE.PMREMGenerator(renderer);
+    const envTex = pmremGenerator.fromScene(new RoomEnvironment(), 0.04).texture;
+    scene.environment = envTex;
+    scene.environmentIntensity = 0.60;
+
+    const camera = new THREE.PerspectiveCamera(44, 1, 0.1, 100);
+    camera.position.set(4.2, 2.2, 4.8);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.target.set(0, 0.72, 0);
+    controls.maxPolarAngle = Math.PI * 0.49;
+
+    // Balanced Soft Studio Key / Fill / Rim Lighting
+    scene.add(new THREE.HemisphereLight(0xf8fafc, 0x475569, 0.75));
+
+    const keyLight = new THREE.DirectionalLight(0xfffcf5, 1.38);
+    keyLight.position.set(7, 11, 8);
+    keyLight.castShadow = true;
+    keyLight.shadow.mapSize.set(1024, 1024);
+    keyLight.shadow.bias = -0.0004;
+    scene.add(keyLight);
+
+    const fillLight = new THREE.DirectionalLight(0xdbeafe, 0.45);
+    fillLight.position.set(-8, 4, 5);
+    scene.add(fillLight);
+
+    const rimLight = new THREE.DirectionalLight(0x93c5fd, 0.68);
+    rimLight.position.set(-6, 6, -8);
+    scene.add(rimLight);
+
+    // Neutral Light-Gray Studio Floor + Subtle Grid
+    const floor = new THREE.Mesh(
+      new THREE.CircleGeometry(18, 64),
+      new THREE.MeshStandardMaterial({ color: 0x9ea7b3, roughness: 0.68, metalness: 0.05 }),
+    );
+    floor.rotation.x = -Math.PI / 2;
+    floor.receiveShadow = true;
+    scene.add(floor);
+
+    const grid = new THREE.GridHelper(20, 24, 0x6b7280, 0x8d97a5);
+    grid.position.y = 0.002;
+    scene.add(grid);
+
+    const dracoLoader = new DRACOLoader();
+    dracoLoader.setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
+    const gltfLoader = new GLTFLoader();
+    gltfLoader.setDRACOLoader(dracoLoader);
+
+    let activeModel = null;
+    let activeItem = null;
+    let previewYawOffsetDeg = 0;
+    let wheelPivots = [];
+    let wheelAxesHelpers = [];
+    let brakeMaterials = [];
+    let bodyPaintMaterials = [];
+    let originalPaintColors = new Map();
+    let spinWheels = true;
+    let brakeOn = false;
+    let autoRotate = false;
+    let showWheelAxes = false;
+
+    const btnOrbit = document.getElementById('btnOrbit');
+    const btnChase = document.getElementById('btnChase');
+    const btnYaw90 = document.getElementById('btnYaw90');
+    const btnSpin = document.getElementById('btnSpin');
+    const btnBrake = document.getElementById('btnBrake');
+    const btnAutoRotate = document.getElementById('btnAutoRotate');
+    const chkAxes = document.getElementById('chkAxes');
+    const yawSnippet = document.getElementById('yawSnippet');
+    const paintBar = document.getElementById('paintBar');
+
+    // Build 8 Live Paint Swatches + Reset Button
+    function buildPaintBar() {
+      PAINT_PRESETS.forEach((p) => {
+        const sw = document.createElement('button');
+        sw.className = 'swatch';
+        sw.style.backgroundColor = p.hex;
+        sw.title = `${p.label} (${p.hex})`;
+        sw.onclick = () => {
+          document.querySelectorAll('.swatch').forEach((el) => el.classList.remove('selected'));
+          sw.classList.add('selected');
+          for (const mat of bodyPaintMaterials) {
+            mat.color.set(p.hex);
+            mat.needsUpdate = true;
+          }
+        };
+        paintBar.appendChild(sw);
+      });
+      const resetBtn = document.createElement('button');
+      resetBtn.className = 'swatch-reset';
+      resetBtn.textContent = 'اللون الأصلي';
+      resetBtn.onclick = () => {
+        document.querySelectorAll('.swatch').forEach((el) => el.classList.remove('selected'));
+        for (const mat of bodyPaintMaterials) {
+          const orig = originalPaintColors.get(mat);
+          if (orig) mat.color.copy(orig);
+          mat.needsUpdate = true;
+        }
+      };
+      paintBar.appendChild(resetBtn);
+    }
+    buildPaintBar();
+
+    function normalizeYaw(deg) {
+      let d = ((deg % 360) + 360) % 360;
+      if (d === 270) d = -90;
+      return d;
+    }
+
+    function updateYawHelper() {
+      if (!activeItem) return;
+      const baseYaw = Number(activeItem.yaw_deg || 0);
+      const totalYaw = normalizeYaw(baseYaw + previewYawOffsetDeg);
+      yawSnippet.textContent = `"${activeItem.id}": { "yaw_deg": ${totalYaw} }`;
+      if (activeModel) {
+        activeModel.rotation.y = THREE.MathUtils.degToRad(previewYawOffsetDeg);
+      }
+    }
+
+    function setCameraOrbit() {
+      camera.position.set(4.1, 2.15, 4.6);
+      controls.target.set(0, 0.72, 0);
+      controls.update();
+      btnOrbit.classList.add('on');
+      btnChase.classList.remove('on');
+    }
+
+    function setCameraChase() {
+      // Rear-chase Traffic Racer angle (car front faces -Z, rear faces +Z)
+      camera.position.set(0, 2.15, 5.1);
+      controls.target.set(0, 0.72, -1.5);
+      controls.update();
+      btnChase.classList.add('on');
+      btnOrbit.classList.remove('on');
+    }
+
+    btnOrbit.onclick = setCameraOrbit;
+    btnChase.onclick = setCameraChase;
+    btnYaw90.onclick = () => {
+      previewYawOffsetDeg = (previewYawOffsetDeg + 90) % 360;
+      updateYawHelper();
+    };
+    btnSpin.onclick = () => {
+      spinWheels = !spinWheels;
+      btnSpin.classList.toggle('on', spinWheels);
+    };
+    btnBrake.onclick = () => {
+      brakeOn = !brakeOn;
+      btnBrake.classList.toggle('brake-on', brakeOn);
+      applyBrakeState();
+    };
+    btnAutoRotate.onclick = () => {
+      autoRotate = !autoRotate;
+      controls.autoRotate = autoRotate;
+      btnAutoRotate.classList.toggle('on', autoRotate);
+    };
+    chkAxes.onchange = () => {
+      showWheelAxes = chkAxes.checked;
+      for (const helper of wheelAxesHelpers) {
+        helper.visible = showWheelAxes;
+      }
+    };
+
+    function applyBrakeState() {
+      for (const mat of brakeMaterials) {
+        if (mat.emissive) {
+          mat.emissive.setHex(0xff1818);
+        }
+        mat.emissiveIntensity = brakeOn ? 5.8 : 1.0;
+        mat.needsUpdate = true;
+      }
+    }
+
+    function setupWheelPivotGuard(wheelObj) {
+      // Runtime safety guard: if any loaded wheel_* mesh's local Box3 center deviates from (0,0,0) by > 0.01,
+      // wrap it in a centered THREE.Group pivot automatically so it always spins with zero wobble!
+      wheelObj.updateMatrixWorld(true);
+      const localBox = new THREE.Box3();
+      wheelObj.traverse((child) => {
+        if (child.isMesh && child.geometry) {
+          child.geometry.computeBoundingBox();
+          if (child.geometry.boundingBox) {
+            localBox.union(child.geometry.boundingBox);
+          }
+        }
+      });
+      const localCenter = new THREE.Vector3();
+      if (!localBox.isEmpty()) {
+        localBox.getCenter(localCenter);
+      }
+
+      let pivot = wheelObj;
+      if (localCenter.length() > 0.01 && wheelObj.parent) {
+        const parent = wheelObj.parent;
+        const group = new THREE.Group();
+        group.name = `${wheelObj.name}_pivot`;
+        group.position.copy(wheelObj.position).add(localCenter);
+        wheelObj.position.copy(localCenter).negate();
+        parent.add(group);
+        group.add(wheelObj);
+        pivot = group;
+      }
+
+      const axes = new THREE.AxesHelper(0.45);
+      axes.visible = showWheelAxes;
+      pivot.add(axes);
+      wheelAxesHelpers.push(axes);
+      return pivot;
+    }
+
+    function loadCar(item, cardEl) {
+      document.querySelectorAll('.car-card').forEach((c) => c.classList.remove('active'));
+      if (cardEl) cardEl.classList.add('active');
+      document.querySelectorAll('.swatch').forEach((el) => el.classList.remove('selected'));
+
+      activeItem = item;
+      previewYawOffsetDeg = 0;
+      updateYawHelper();
+
+      document.getElementById('carTitle').textContent = `${item.name_ar} — ${item.name_en}`;
+      document.getElementById('carMeta').textContent =
+        `${item.id}.glb • ${item.size_kb} KB • ${item.triangles.toLocaleString()} tris • Tier: ${item.tier} • Wheels: ${item.wheels} • Brake: ${item.has_brake_lights ? 'YES' : 'NO'}`;
+
+      if (activeModel) {
+        scene.remove(activeModel);
+        activeModel = null;
+      }
+      wheelPivots = [];
+      wheelAxesHelpers = [];
+      brakeMaterials = [];
+      bodyPaintMaterials = [];
+      originalPaintColors.clear();
+
+      gltfLoader.load(
+        `../../${item.file}?t=${Date.now()}`,
+        (gltf) => {
+          activeModel = gltf.scene;
+          const rawWheels = [];
+          const seenBrake = new Set();
+          const seenPaint = new Set();
+
+          activeModel.traverse((obj) => {
+            if (obj.isMesh) {
+              obj.castShadow = true;
+              obj.receiveShadow = true;
+              const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+              for (const m of mats) {
+                if (!m) continue;
+                if (m.name === 'brake_lights' && !seenBrake.has(m)) {
+                  seenBrake.add(m);
+                  brakeMaterials.push(m);
+                }
+                if (m.name === 'car_body_paint' && !seenPaint.has(m)) {
+                  seenPaint.add(m);
+                  bodyPaintMaterials.push(m);
+                  originalPaintColors.set(m, m.color.clone());
+                }
+              }
+            }
+            if (obj.name && obj.name.startsWith('wheel_')) {
+              rawWheels.push(obj);
+            }
+          });
+
+          for (const w of rawWheels) {
+            wheelPivots.push(setupWheelPivotGuard(w));
+          }
+
+          applyBrakeState();
+          updateYawHelper();
+          scene.add(activeModel);
+        },
+        undefined,
+        (err) => {
+          document.getElementById('carMeta').textContent = `Load error: ${err.message || err}`;
+        },
+      );
+    }
+
+    async function init() {
+      const resp = await fetch(`../../assets/models/cars/audit_stats.json?t=${Date.now()}`);
+      const audit = await resp.json();
+      document.getElementById('summaryText').textContent =
+        `${audit.total_cars} سيارة • الحجم الكلي: ${audit.total_mb} MB (Draco)`;
+
+      const listEl = document.getElementById('carList');
+      audit.cars.forEach((car, idx) => {
+        const el = document.createElement('div');
+        el.className = 'car-card';
+        el.innerHTML = `
+          <div>
+            <div class="car-title">${car.name_ar}</div>
+            <div class="car-sub">${car.name_en}</div>
+          </div>
+          <div class="car-badges">
+            <span class="badge badge-size">${car.size_kb} KB</span>
+            <span class="badge badge-tris">${car.triangles.toLocaleString()} tris</span>
+            <span class="badge badge-tier">${car.tier}</span>
+            ${car.is_npc ? '<span class="badge badge-npc">NPC</span>' : ''}
+          </div>
+        `;
+        el.onclick = () => loadCar(car, el);
+        listEl.appendChild(el);
+        if (idx === 0) loadCar(car, el);
+      });
+    }
+
+    function resize() {
+      const rect = canvas.parentElement.getBoundingClientRect();
+      renderer.setSize(rect.width, rect.height, false);
+      camera.aspect = rect.width / rect.height;
+      camera.updateProjectionMatrix();
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    const clock = new THREE.Clock();
+    function animate() {
+      requestAnimationFrame(animate);
+      const dt = clock.getDelta();
+      if (spinWheels) {
+        for (const w of wheelPivots) {
+          w.rotation.x -= dt * 7.5;
+        }
+      }
+      controls.update();
+      renderer.render(scene, camera);
+    }
+
+    init();
+    animate();
+  </script>
+</body>
+</html>

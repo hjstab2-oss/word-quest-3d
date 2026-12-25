@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "pack_id": "kg_grade1_starter",
+  "title": "الروضة والصف الأول (نموذج)",
+  "subtitle": "كلمات مصوّرة للصغار (Early Kids Mode)",
+  "age_mode": "early_kids",
+  "icon": "toy_3d",
+  "accent_color": "#F59E0B",
+  "is_builtin": true,
+  "total_words": 30,
+  "units": [
+    {
+      "unit_id": "kg_animals",
+      "order": 1,
+      "title": "الحيوانات اللطيفة",
+      "title_en": "Cute Animals",
+      "theme_icon": "animal_3d",
+      "words": [
+        {
+          "id": "kg_grade1_starter_0001",
+          "en": "Cat",
+          "ar": "قطة",
+          "tts_text": "Cat",
+          "visual": "🐱",
+          "audio": "assets/audio/cat.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0002",
+          "en": "Dog",
+          "ar": "كلب",
+          "tts_text": "Dog",
+          "visual": "🐶",
+          "audio": "assets/audio/dog.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0003",
+          "en": "Lion",
+          "ar": "أسد",
+          "tts_text": "Lion",
+          "visual": "🦁",
+          "audio": "assets/audio/lion.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0004",
+          "en": "Duck",
+          "ar": "بطة",
+          "tts_text": "Duck",
+          "visual": "🦆",
+          "audio": "assets/audio/duck.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0005",
+          "en": "Fish",
+          "ar": "سمكة",
+          "tts_text": "Fish",
+          "visual": "🐟",
+          "audio": "assets/audio/fish.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0006",
+          "en": "Bird",
+          "ar": "طائر",
+          "tts_text": "Bird",
+          "visual": "🐦",
+          "audio": "assets/audio/bird.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0007",
+          "en": "Rabbit",
+          "ar": "أرنب",
+          "tts_text": "Rabbit",
+          "visual": "🐰",
+          "audio": "assets/audio/rabbit.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0008",
+          "en": "Elephant",
+          "ar": "فيل",
+          "tts_text": "Elephant",
+          "visual": "🐘",
+          "audio": "assets/audio/elephant.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0009",
+          "en": "Monkey",
+          "ar": "قرد",
+          "tts_text": "Monkey",
+          "visual": "🐵",
+          "audio": "assets/audio/monkey.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0010",
+          "en": "Bear",
+          "ar": "دب",
+          "tts_text": "Bear",
+          "visual": "🐻",
+          "audio": "assets/audio/bear.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "kg_fruits",
+      "order": 2,
+      "title": "الفواكه والطعام",
+      "title_en": "Fruits & Food",
+      "theme_icon": "food_3d",
+      "words": [
+        {
+          "id": "kg_grade1_starter_0011",
+          "en": "Apple",
+          "ar": "تفاحة",
+          "tts_text": "Apple",
+          "visual": "🍎",
+          "audio": "assets/audio/apple.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0012",
+          "en": "Banana",
+          "ar": "موزة",
+          "tts_text": "Banana",
+          "visual": "🍌",
+          "audio": "assets/audio/banana.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0013",
+          "en": "Orange",
+          "ar": "برتقالة",
+          "tts_text": "Orange",
+          "visual": "🍊",
+          "audio": "assets/audio/orange.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0014",
+          "en": "Milk",
+          "ar": "حليب",
+          "tts_text": "Milk",
+          "visual": "🥛",
+          "audio": "assets/audio/milk.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0015",
+          "en": "Cake",
+          "ar": "كعكة",
+          "tts_text": "Cake",
+          "visual": "🎂",
+          "audio": "assets/audio/cake.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0016",
+          "en": "Water",
+          "ar": "ماء",
+          "tts_text": "Water",
+          "visual": "💧",
+          "audio": "assets/audio/water.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0017",
+          "en": "Bread",
+          "ar": "خبز",
+          "tts_text": "Bread",
+          "visual": "🍞",
+          "audio": "assets/audio/bread.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0018",
+          "en": "Egg",
+          "ar": "بيضة",
+          "tts_text": "Egg",
+          "visual": "🥚",
+          "audio": "assets/audio/egg.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0019",
+          "en": "Strawberry",
+          "ar": "فراولة",
+          "tts_text": "Strawberry",
+          "visual": "🍓",
+          "audio": "assets/audio/strawberry.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0020",
+          "en": "Juice",
+          "ar": "عصير",
+          "tts_text": "Juice",
+          "visual": "🧃",
+          "audio": "assets/audio/juice.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "kg_colors_toys",
+      "order": 3,
+      "title": "الألوان والألعاب",
+      "title_en": "Colors & Toys",
+      "theme_icon": "star_3d",
+      "words": [
+        {
+          "id": "kg_grade1_starter_0021",
+          "en": "Red",
+          "ar": "أحمر",
+          "tts_text": "Red",
+          "visual": "🔴",
+          "audio": "assets/audio/red.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0022",
+          "en": "Blue",
+          "ar": "أزرق",
+          "tts_text": "Blue",
+          "visual": "🔵",
+          "audio": "assets/audio/blue.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0023",
+          "en": "Green",
+          "ar": "أخضر",
+          "tts_text": "Green",
+          "visual": "🟢",
+          "audio": "assets/audio/green.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0024",
+          "en": "Yellow",
+          "ar": "أصفر",
+          "tts_text": "Yellow",
+          "visual": "🟡",
+          "audio": "assets/audio/yellow.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0025",
+          "en": "Ball",
+          "ar": "كرة",
+          "tts_text": "Ball",
+          "visual": "⚽",
+          "audio": "assets/audio/ball.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0026",
+          "en": "Car",
+          "ar": "سيارة",
+          "tts_text": "Car",
+          "visual": "🚗",
+          "audio": "assets/audio/car.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0027",
+          "en": "Book",
+          "ar": "كتاب",
+          "tts_text": "Book",
+          "visual": "📘",
+          "audio": "assets/audio/book.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0028",
+          "en": "Sun",
+          "ar": "شمس",
+          "tts_text": "Sun",
+          "visual": "☀️",
+          "audio": "assets/audio/sun.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0029",
+          "en": "Star",
+          "ar": "نجمة",
+          "tts_text": "Star",
+          "visual": "⭐",
+          "audio": "assets/audio/star.mp3"
+        },
+        {
+          "id": "kg_grade1_starter_0030",
+          "en": "House",
+          "ar": "بيت",
+          "tts_text": "House",
+          "visual": "🏠",
+          "audio": "assets/audio/house.mp3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Word Quest 3D — Showroom</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 35%, #273958 0%, #111c32 62%, #080e1c 100%);
+      touch-action: none;
+    }
+    #stage {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    #loader {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      color: #fde047;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-weight: 800;
+      font-size: 14px;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+      transition: opacity 0.22s ease;
+    }
+    #loader.hidden { opacity: 0; }
+  </style>
+</head>
+<body>
+  <canvas id="stage"></canvas>
+  <div id="loader">جاري تجهيز السيارة 3D...</div>
+
+  <script type="module">
+    import * as THREE from './vendor/three.module.min.js';
+    import { OrbitControls } from './vendor/OrbitControls.js';
+    import { RoomEnvironment } from './vendor/RoomEnvironment.js';
+    import {
+      createDracoGltfLoader,
+      applyCarPaint,
+      setupSpinWheels,
+      collectBrakeMaterials,
+      setBrakeLights,
+      buildGroundContactShadow,
+    } from './shared_car_utils.js';
+
+    function postBridge(payload) {
+      try {
+        if (window.ShowroomBridge && window.ShowroomBridge.postMessage) {
+          window.ShowroomBridge.postMessage(JSON.stringify(payload));
+        }
+      } catch (_) {}
+    }
+
+    const canvas = document.getElementById('stage');
+    const loaderEl = document.getElementById('loader');
+
+    let renderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+    } catch (e) {
+      postBridge({ type: 'error', message: 'WebGL unavailable: ' + e.message });
+      throw e;
+    }
+
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 0.92;
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+    const scene = new THREE.Scene();
+
+    // Bright studio reflections via PMREMGenerator + RoomEnvironment
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+    scene.environmentIntensity = 0.65;
+
+    const camera = new THREE.PerspectiveCamera(39, 1, 0.1, 80);
+    camera.position.set(3.9, 1.95, 4.35);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.08;
+    controls.enablePan = false;
+    controls.minDistance = 2.9;
+    controls.maxDistance = 7.4;
+    controls.minPolarAngle = 0.25;
+    controls.maxPolarAngle = Math.PI * 0.47;
+    controls.target.set(0, 0.65, 0);
+    controls.autoRotate = true;
+    controls.autoRotateSpeed = 1.4;
+
+    // Balanced key / fill / rim studio lights
+    scene.add(new THREE.HemisphereLight(0xf8fafc, 0x334155, 0.80));
+    const keyLight = new THREE.DirectionalLight(0xfffdf5, 1.45);
+    keyLight.position.set(6, 10, 7);
+    scene.add(keyLight);
+    const fillLight = new THREE.DirectionalLight(0xc7e2ff, 0.55);
+    fillLight.position.set(-7, 5, 4);
+    scene.add(fillLight);
+    const rimLight = new THREE.DirectionalLight(0x93c5fd, 0.72);
+    rimLight.position.set(-5, 5, -7);
+    scene.add(rimLight);
+
+    // Glossy 3D showroom turntable pedestal
+    const pedestalGroup = new THREE.Group();
+    const topDisk = new THREE.Mesh(
+      new THREE.CylinderGeometry(3.05, 3.22, 0.18, 56),
+      new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.34, metalness: 0.38 }),
+    );
+    topDisk.position.y = -0.095;
+    pedestalGroup.add(topDisk);
+
+    const glowRing = new THREE.Mesh(
+      new THREE.TorusGeometry(3.07, 0.032, 12, 64),
+      new THREE.MeshBasicMaterial({ color: 0x38bdf8 }),
+    );
+    glowRing.rotation.x = Math.PI / 2;
+    glowRing.position.y = -0.01;
+    pedestalGroup.add(glowRing);
+    scene.add(pedestalGroup);
+
+    // Subtle headlight flash cones (triggered on Horn)
+    const flashGroup = new THREE.Group();
+    const flashMat = new THREE.MeshBasicMaterial({
+      color: 0xfff8c4,
+      transparent: true,
+      opacity: 0.0,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+      side: THREE.DoubleSide,
+    });
+    const coneGeo = new THREE.ConeGeometry(0.55, 2.4, 20, 1, true);
+    coneGeo.rotateX(-Math.PI / 2);
+    const coneL = new THREE.Mesh(coneGeo, flashMat);
+    coneL.position.set(-0.62, 0.65, -3.3);
+    const coneR = new THREE.Mesh(coneGeo, flashMat);
+    coneR.position.set(0.62, 0.65, -3.3);
+    flashGroup.add(coneL, coneR);
+    scene.add(flashGroup);
+
+    const { gltfLoader } = createDracoGltfLoader();
+    const carCache = new Map();
+
+    let currentCarHolder = null;
+    let wheelPivots = [];
+    let brakeMaterials = [];
+    let currentCarId = '';
+    let loadSeq = 0;
+
+    let hornFlashTimer = 0;
+    let engineRevTimer = 0;
+
+    function clearCurrentCar() {
+      if (currentCarHolder) {
+        scene.remove(currentCarHolder);
+        currentCarHolder = null;
+      }
+      wheelPivots = [];
+      brakeMaterials = [];
+    }
+
+    function mountCar(sceneClone, paintHex, modelPath) {
+      clearCurrentCar();
+      const holder = new THREE.Group();
+      const shadow = buildGroundContactShadow(2.45, 5.1);
+      holder.add(shadow);
+      holder.add(sceneClone);
+
+      // Fit nicely inside pedestal (keep realistic relative scale)
+      wheelPivots = setupSpinWheels(sceneClone);
+      brakeMaterials = collectBrakeMaterials(sceneClone);
+      setBrakeLights(brakeMaterials, 1.0);
+      if (paintHex) {
+        applyCarPaint(sceneClone, paintHex);
+      }
+
+      currentCarHolder = holder;
+      scene.add(holder);
+      loaderEl.classList.add('hidden');
+      postBridge({ type: 'loaded', modelPath });
+    }
+
+    window.loadCar = function (modelPath, paintHex) {
+      if (!modelPath) return;
+      const mySeq = ++loadSeq;
+      currentCarId = modelPath;
+      loaderEl.classList.remove('hidden');
+
+      const resolvedUrl = modelPath.startsWith('http')
+        ? modelPath
+        : '/' + modelPath.replace(/^\/+/, '');
+
+      if (carCache.has(resolvedUrl)) {
+        const cached = carCache.get(resolvedUrl).clone(true);
+        // Deep-clone materials so live paint never mutates cache
+        cached.traverse((o) => {
+          if (o.isMesh && o.material) {
+            o.material = Array.isArray(o.material)
+              ? o.material.map((m) => m.clone())
+              : o.material.clone();
+          }
+        });
+        mountCar(cached, paintHex, modelPath);
+        return;
+      }
+
+      gltfLoader.load(
+        resolvedUrl,
+        (gltf) => {
+          if (mySeq !== loadSeq) return;
+          const baseScene = gltf.scene;
+          // Keep cache bounded to 5 cars for mobile RAM efficiency
+          if (carCache.size >= 5) {
+            const firstKey = carCache.keys().next().value;
+            carCache.delete(firstKey);
+          }
+          carCache.set(resolvedUrl, baseScene);
+          const inst = baseScene.clone(true);
+          inst.traverse((o) => {
+            if (o.isMesh && o.material) {
+              o.material = Array.isArray(o.material)
+                ? o.material.map((m) => m.clone())
+                : o.material.clone();
+            }
+          });
+          mountCar(inst, paintHex, modelPath);
+        },
+        undefined,
+        (err) => {
+          if (mySeq !== loadSeq) return;
+          loaderEl.textContent = 'تعذر تحميل النموذج ثلاثي الأبعاد';
+          postBridge({ type: 'error', message: String(err?.message || err) });
+        },
+      );
+    };
+
+    window.setCarPaint = function (hex) {
+      if (!currentCarHolder || !hex) return;
+      applyCarPaint(currentCarHolder, hex);
+      glowRing.material.color.set(hex);
+    };
+
+    window.flashHorn = function () {
+      hornFlashTimer = 0.48;
+    };
+
+    window.revEngine = function () {
+      engineRevTimer = 1.15;
+    };
+
+    function resize() {
+      const w = Math.max(1, window.innerWidth);
+      const h = Math.max(1, window.innerHeight);
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    const clock = new THREE.Clock();
+    function animate() {
+      requestAnimationFrame(animate);
+      const dt = Math.min(clock.getDelta(), 0.05);
+      const elapsed = clock.elapsedTime;
+
+      if (hornFlashTimer > 0) {
+        hornFlashTimer = Math.max(0, hornFlashTimer - dt);
+        const pulse = Math.sin((hornFlashTimer / 0.48) * Math.PI * 2);
+        flashMat.opacity = Math.max(0, Math.abs(pulse) * 0.52);
+        if (currentCarHolder) {
+          currentCarHolder.position.y = Math.max(0, Math.sin((hornFlashTimer / 0.48) * Math.PI) * 0.14);
+        }
+      } else {
+        flashMat.opacity = 0;
+        if (currentCarHolder && engineRevTimer <= 0) {
+          currentCarHolder.position.y = 0;
+          currentCarHolder.position.x = 0;
+        }
+      }
+
+      if (engineRevTimer > 0) {
+        engineRevTimer = Math.max(0, engineRevTimer - dt);
+        const spinSpeed = 16.0 * (engineRevTimer / 1.15) + 4.0;
+        for (const w of wheelPivots) {
+          w.rotation.x -= dt * spinSpeed;
+        }
+        setBrakeLights(brakeMaterials, 5.2);
+        if (currentCarHolder) {
+          currentCarHolder.position.x = Math.sin(elapsed * 58) * 0.018 * (engineRevTimer / 1.15);
+        }
+      } else {
+        setBrakeLights(brakeMaterials, 1.0);
+      }
+
+      controls.update();
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    // Auto-load initial model from query params if supplied
+    const params = new URLSearchParams(window.location.search);
+    const initModel = params.get('model');
+    const initPaint = params.get('paint');
+    postBridge({ type: 'ready' });
+    if (initModel) {
+      window.loadCar(initModel, initPaint);
+    }
+  </script>
+</body>
+</html>

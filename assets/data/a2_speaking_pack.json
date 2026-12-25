@@ -1,0 +1,4607 @@
+{
+  "schema_version": 1,
+  "pack_id": "a2_speaking_pack",
+  "title": "مفردات السبيكنك والمحادثة (A2)",
+  "subtitle": "18 محوراً موضوعياً للمحادثة اليومية",
+  "age_mode": "standard",
+  "icon": "mic_3d",
+  "accent_color": "#0D9488",
+  "is_builtin": true,
+  "total_words": 554,
+  "units": [
+    {
+      "unit_id": "a2_people",
+      "order": 1,
+      "title": "الأشخاص والصفات",
+      "title_en": "People & Personality",
+      "theme_icon": "hero_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0001",
+          "en": "Friendly",
+          "ar": "ودود",
+          "tts_text": "Friendly",
+          "visual": "",
+          "audio": "assets/audio/friendly.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0002",
+          "en": "Kind",
+          "ar": "لطيف",
+          "tts_text": "Kind",
+          "visual": "",
+          "audio": "assets/audio/kind.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0003",
+          "en": "Polite",
+          "ar": "مهذب",
+          "tts_text": "Polite",
+          "visual": "",
+          "audio": "assets/audio/polite.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0004",
+          "en": "Rude",
+          "ar": "وقح",
+          "tts_text": "Rude",
+          "visual": "",
+          "audio": "assets/audio/rude.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0005",
+          "en": "Honest",
+          "ar": "صادق",
+          "tts_text": "Honest",
+          "visual": "",
+          "audio": "assets/audio/honest.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0006",
+          "en": "Lazy",
+          "ar": "كسول",
+          "tts_text": "Lazy",
+          "visual": "",
+          "audio": "assets/audio/lazy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0007",
+          "en": "Active",
+          "ar": "نشيط",
+          "tts_text": "Active",
+          "visual": "",
+          "audio": "assets/audio/active.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0008",
+          "en": "Quiet",
+          "ar": "هادئ",
+          "tts_text": "Quiet",
+          "visual": "",
+          "audio": "assets/audio/quiet.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0009",
+          "en": "Nervous",
+          "ar": "متوتر",
+          "tts_text": "Nervous",
+          "visual": "",
+          "audio": "assets/audio/nervous.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0010",
+          "en": "Shy",
+          "ar": "خجول",
+          "tts_text": "Shy",
+          "visual": "",
+          "audio": "assets/audio/shy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0011",
+          "en": "Brave",
+          "ar": "شجاع",
+          "tts_text": "Brave",
+          "visual": "",
+          "audio": "assets/audio/brave.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0012",
+          "en": "Clever",
+          "ar": "ذكي",
+          "tts_text": "Clever",
+          "visual": "",
+          "audio": "assets/audio/clever.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0013",
+          "en": "Careful",
+          "ar": "حذر",
+          "tts_text": "Careful",
+          "visual": "",
+          "audio": "assets/audio/careful.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0014",
+          "en": "Careless",
+          "ar": "غير مبالٍ / مهمل",
+          "tts_text": "Careless",
+          "visual": "",
+          "audio": "assets/audio/careless.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0015",
+          "en": "Patient",
+          "ar": "صبور",
+          "tts_text": "Patient",
+          "visual": "",
+          "audio": "assets/audio/patient.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0016",
+          "en": "Impatient",
+          "ar": "غير صبور",
+          "tts_text": "Impatient",
+          "visual": "",
+          "audio": "assets/audio/impatient.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0017",
+          "en": "Serious",
+          "ar": "جاد",
+          "tts_text": "Serious",
+          "visual": "",
+          "audio": "assets/audio/serious.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0018",
+          "en": "Funny",
+          "ar": "مضحك",
+          "tts_text": "Funny",
+          "visual": "",
+          "audio": "assets/audio/funny.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0019",
+          "en": "Helpful",
+          "ar": "متعاون",
+          "tts_text": "Helpful",
+          "visual": "",
+          "audio": "assets/audio/helpful.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0020",
+          "en": "Generous",
+          "ar": "كريم",
+          "tts_text": "Generous",
+          "visual": "",
+          "audio": "assets/audio/generous.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0021",
+          "en": "Lonely",
+          "ar": "وحيد",
+          "tts_text": "Lonely",
+          "visual": "",
+          "audio": "assets/audio/lonely.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0022",
+          "en": "Proud",
+          "ar": "فخور",
+          "tts_text": "Proud",
+          "visual": "",
+          "audio": "assets/audio/proud.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0023",
+          "en": "Weak",
+          "ar": "ضعيف",
+          "tts_text": "Weak",
+          "visual": "",
+          "audio": "assets/audio/weak.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0024",
+          "en": "Strong",
+          "ar": "قوي",
+          "tts_text": "Strong",
+          "visual": "",
+          "audio": "assets/audio/strong.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0025",
+          "en": "Personality",
+          "ar": "الشخصية",
+          "tts_text": "Personality",
+          "visual": "",
+          "audio": "assets/audio/personality.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0026",
+          "en": "Behavior",
+          "ar": "السلوك",
+          "tts_text": "Behavior",
+          "visual": "",
+          "audio": "assets/audio/behavior.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0027",
+          "en": "Appearance",
+          "ar": "المظهر",
+          "tts_text": "Appearance",
+          "visual": "",
+          "audio": "assets/audio/appearance.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0028",
+          "en": "Neighbor",
+          "ar": "جار",
+          "tts_text": "Neighbor",
+          "visual": "",
+          "audio": "assets/audio/neighbor.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0029",
+          "en": "Guest",
+          "ar": "ضيف",
+          "tts_text": "Guest",
+          "visual": "",
+          "audio": "assets/audio/guest.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0030",
+          "en": "Stranger",
+          "ar": "شخص غريب",
+          "tts_text": "Stranger",
+          "visual": "",
+          "audio": "assets/audio/stranger.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_family",
+      "order": 2,
+      "title": "العائلة والعلاقات",
+      "title_en": "Family & Relationships",
+      "theme_icon": "family_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0031",
+          "en": "Relative",
+          "ar": "قريب",
+          "tts_text": "Relative",
+          "visual": "",
+          "audio": "assets/audio/relative.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0032",
+          "en": "Relationship",
+          "ar": "علاقة",
+          "tts_text": "Relationship",
+          "visual": "",
+          "audio": "assets/audio/relationship.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0033",
+          "en": "Husband",
+          "ar": "زوج",
+          "tts_text": "Husband",
+          "visual": "",
+          "audio": "assets/audio/husband.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0034",
+          "en": "Wife",
+          "ar": "زوجة",
+          "tts_text": "Wife",
+          "visual": "",
+          "audio": "assets/audio/wife.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0035",
+          "en": "Couple",
+          "ar": "زوجان",
+          "tts_text": "Couple",
+          "visual": "",
+          "audio": "assets/audio/couple.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0036",
+          "en": "Marriage",
+          "ar": "زواج",
+          "tts_text": "Marriage",
+          "visual": "",
+          "audio": "assets/audio/marriage.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0037",
+          "en": "Married",
+          "ar": "متزوج",
+          "tts_text": "Married",
+          "visual": "",
+          "audio": "assets/audio/married.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0038",
+          "en": "Single",
+          "ar": "أعزب",
+          "tts_text": "Single",
+          "visual": "",
+          "audio": "assets/audio/single.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0039",
+          "en": "Divorced",
+          "ar": "مطلق",
+          "tts_text": "Divorced",
+          "visual": "",
+          "audio": "assets/audio/divorced.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0040",
+          "en": "Widow",
+          "ar": "أرملة",
+          "tts_text": "Widow",
+          "visual": "",
+          "audio": "assets/audio/widow.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0041",
+          "en": "Widower",
+          "ar": "أرمل",
+          "tts_text": "Widower",
+          "visual": "",
+          "audio": "assets/audio/widower.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0042",
+          "en": "Generation",
+          "ar": "جيل",
+          "tts_text": "Generation",
+          "visual": "",
+          "audio": "assets/audio/generation.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0043",
+          "en": "Childhood",
+          "ar": "الطفولة",
+          "tts_text": "Childhood",
+          "visual": "",
+          "audio": "assets/audio/childhood.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0044",
+          "en": "Son-in-law",
+          "ar": "صهر",
+          "tts_text": "Son-in-law",
+          "visual": "",
+          "audio": "assets/audio/son_in_law.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0045",
+          "en": "Daughter-in-law",
+          "ar": "كنة",
+          "tts_text": "Daughter-in-law",
+          "visual": "",
+          "audio": "assets/audio/daughter_in_law.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0046",
+          "en": "Grandchild",
+          "ar": "حفيد",
+          "tts_text": "Grandchild",
+          "visual": "",
+          "audio": "assets/audio/grandchild.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0047",
+          "en": "Twins",
+          "ar": "توأم",
+          "tts_text": "Twins",
+          "visual": "",
+          "audio": "assets/audio/twins.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0048",
+          "en": "Birth",
+          "ar": "ولادة",
+          "tts_text": "Birth",
+          "visual": "",
+          "audio": "assets/audio/birth.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0049",
+          "en": "Raise",
+          "ar": "يربي",
+          "tts_text": "Raise",
+          "visual": "",
+          "audio": "assets/audio/raise.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0050",
+          "en": "Take care of",
+          "ar": "يعتني بـ",
+          "tts_text": "Take care of",
+          "visual": "",
+          "audio": "assets/audio/take_care_of.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0051",
+          "en": "Get along with",
+          "ar": "ينسجم مع",
+          "tts_text": "Get along with",
+          "visual": "",
+          "audio": "assets/audio/get_along_with.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0052",
+          "en": "Argue",
+          "ar": "يتجادل",
+          "tts_text": "Argue",
+          "visual": "",
+          "audio": "assets/audio/argue.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0053",
+          "en": "Respect",
+          "ar": "يحترم",
+          "tts_text": "Respect",
+          "visual": "",
+          "audio": "assets/audio/respect.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0054",
+          "en": "Trust",
+          "ar": "يثق",
+          "tts_text": "Trust",
+          "visual": "",
+          "audio": "assets/audio/trust.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0055",
+          "en": "Support",
+          "ar": "يدعم",
+          "tts_text": "Support",
+          "visual": "",
+          "audio": "assets/audio/support.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_home",
+      "order": 3,
+      "title": "المنزل والأثاث",
+      "title_en": "Home & Furniture",
+      "theme_icon": "house_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0056",
+          "en": "Apartment",
+          "ar": "شقة",
+          "tts_text": "Apartment",
+          "visual": "",
+          "audio": "assets/audio/apartment.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0057",
+          "en": "Building",
+          "ar": "بناء",
+          "tts_text": "Building",
+          "visual": "",
+          "audio": "assets/audio/building.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0058",
+          "en": "Floor",
+          "ar": "طابق",
+          "tts_text": "Floor",
+          "visual": "",
+          "audio": "assets/audio/floor.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0059",
+          "en": "Roof",
+          "ar": "سطح",
+          "tts_text": "Roof",
+          "visual": "",
+          "audio": "assets/audio/roof.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0060",
+          "en": "Entrance",
+          "ar": "مدخل",
+          "tts_text": "Entrance",
+          "visual": "",
+          "audio": "assets/audio/entrance.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0061",
+          "en": "Exit",
+          "ar": "مخرج",
+          "tts_text": "Exit",
+          "visual": "",
+          "audio": "assets/audio/exit.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0062",
+          "en": "Balcony",
+          "ar": "شرفة",
+          "tts_text": "Balcony",
+          "visual": "",
+          "audio": "assets/audio/balcony.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0063",
+          "en": "Hall",
+          "ar": "صالة",
+          "tts_text": "Hall",
+          "visual": "",
+          "audio": "assets/audio/hall.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0064",
+          "en": "Bedroom",
+          "ar": "غرفة نوم",
+          "tts_text": "Bedroom",
+          "visual": "",
+          "audio": "assets/audio/bedroom.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0065",
+          "en": "Bathroom",
+          "ar": "حمام",
+          "tts_text": "Bathroom",
+          "visual": "",
+          "audio": "assets/audio/bathroom.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0066",
+          "en": "Kitchen",
+          "ar": "مطبخ",
+          "tts_text": "Kitchen",
+          "visual": "",
+          "audio": "assets/audio/kitchen.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0067",
+          "en": "Living room",
+          "ar": "غرفة جلوس",
+          "tts_text": "Living room",
+          "visual": "",
+          "audio": "assets/audio/living_room.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0068",
+          "en": "Furniture",
+          "ar": "أثاث",
+          "tts_text": "Furniture",
+          "visual": "",
+          "audio": "assets/audio/furniture.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0069",
+          "en": "Curtain",
+          "ar": "ستارة",
+          "tts_text": "Curtain",
+          "visual": "",
+          "audio": "assets/audio/curtain.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0070",
+          "en": "Carpet",
+          "ar": "سجادة",
+          "tts_text": "Carpet",
+          "visual": "",
+          "audio": "assets/audio/carpet.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0071",
+          "en": "Blanket",
+          "ar": "بطانية",
+          "tts_text": "Blanket",
+          "visual": "",
+          "audio": "assets/audio/blanket.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0072",
+          "en": "Pillow",
+          "ar": "وسادة",
+          "tts_text": "Pillow",
+          "visual": "",
+          "audio": "assets/audio/pillow.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0073",
+          "en": "Shelf",
+          "ar": "رف",
+          "tts_text": "Shelf",
+          "visual": "",
+          "audio": "assets/audio/shelf.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0074",
+          "en": "Drawer",
+          "ar": "درج",
+          "tts_text": "Drawer",
+          "visual": "",
+          "audio": "assets/audio/drawer.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0075",
+          "en": "Cupboard",
+          "ar": "خزانة",
+          "tts_text": "Cupboard",
+          "visual": "",
+          "audio": "assets/audio/cupboard.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0076",
+          "en": "Mirror",
+          "ar": "مرآة",
+          "tts_text": "Mirror",
+          "visual": "",
+          "audio": "assets/audio/mirror.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0077",
+          "en": "Sink",
+          "ar": "مغسلة",
+          "tts_text": "Sink",
+          "visual": "",
+          "audio": "assets/audio/sink.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0078",
+          "en": "Tap",
+          "ar": "صنبور",
+          "tts_text": "Tap",
+          "visual": "",
+          "audio": "assets/audio/tap.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0079",
+          "en": "Fridge",
+          "ar": "براد",
+          "tts_text": "Fridge",
+          "visual": "",
+          "audio": "assets/audio/fridge.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0080",
+          "en": "Oven",
+          "ar": "فرن",
+          "tts_text": "Oven",
+          "visual": "",
+          "audio": "assets/audio/oven.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0081",
+          "en": "Washing machine",
+          "ar": "غسالة",
+          "tts_text": "Washing machine",
+          "visual": "",
+          "audio": "assets/audio/washing_machine.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0082",
+          "en": "Tidy",
+          "ar": "مرتب",
+          "tts_text": "Tidy",
+          "visual": "",
+          "audio": "assets/audio/tidy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0083",
+          "en": "Messy",
+          "ar": "فوضوي",
+          "tts_text": "Messy",
+          "visual": "",
+          "audio": "assets/audio/messy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0084",
+          "en": "Clean",
+          "ar": "ينظف",
+          "tts_text": "Clean",
+          "visual": "",
+          "audio": "assets/audio/clean.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0085",
+          "en": "Repair",
+          "ar": "يصلح / إصلاح",
+          "tts_text": "Repair",
+          "visual": "",
+          "audio": "assets/audio/repair.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_daily",
+      "order": 4,
+      "title": "الحياة اليومية",
+      "title_en": "Daily Life",
+      "theme_icon": "clock_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0086",
+          "en": "Wake up",
+          "ar": "يستيقظ",
+          "tts_text": "Wake up",
+          "visual": "",
+          "audio": "assets/audio/wake_up.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0087",
+          "en": "Get up",
+          "ar": "ينهض",
+          "tts_text": "Get up",
+          "visual": "",
+          "audio": "assets/audio/get_up.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0088",
+          "en": "Get dressed",
+          "ar": "يرتدي ملابسه",
+          "tts_text": "Get dressed",
+          "visual": "",
+          "audio": "assets/audio/get_dressed.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0089",
+          "en": "Take a shower",
+          "ar": "يستحم",
+          "tts_text": "Take a shower",
+          "visual": "",
+          "audio": "assets/audio/take_a_shower.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0090",
+          "en": "Brush",
+          "ar": "ينظف بالفرشاة",
+          "tts_text": "Brush",
+          "visual": "",
+          "audio": "assets/audio/brush.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0091",
+          "en": "Comb",
+          "ar": "يمشط",
+          "tts_text": "Comb",
+          "visual": "",
+          "audio": "assets/audio/comb.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0092",
+          "en": "Prepare",
+          "ar": "يحضّر",
+          "tts_text": "Prepare",
+          "visual": "",
+          "audio": "assets/audio/prepare.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0093",
+          "en": "Spend",
+          "ar": "يقضي (وقتاً / مالاً)",
+          "tts_text": "Spend",
+          "visual": "",
+          "audio": "assets/audio/spend.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0094",
+          "en": "Rest",
+          "ar": "يرتاح",
+          "tts_text": "Rest",
+          "visual": "",
+          "audio": "assets/audio/rest.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0095",
+          "en": "Relax",
+          "ar": "يسترخي",
+          "tts_text": "Relax",
+          "visual": "",
+          "audio": "assets/audio/relax.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0096",
+          "en": "Hurry",
+          "ar": "يستعجل",
+          "tts_text": "Hurry",
+          "visual": "",
+          "audio": "assets/audio/hurry.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0097",
+          "en": "Wait",
+          "ar": "ينتظر",
+          "tts_text": "Wait",
+          "visual": "",
+          "audio": "assets/audio/wait.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0098",
+          "en": "Leave",
+          "ar": "يغادر",
+          "tts_text": "Leave",
+          "visual": "",
+          "audio": "assets/audio/leave.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0099",
+          "en": "Arrive",
+          "ar": "يصل",
+          "tts_text": "Arrive",
+          "visual": "",
+          "audio": "assets/audio/arrive.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0100",
+          "en": "Return",
+          "ar": "يعود",
+          "tts_text": "Return",
+          "visual": "",
+          "audio": "assets/audio/return.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0101",
+          "en": "Decide",
+          "ar": "يقرر",
+          "tts_text": "Decide",
+          "visual": "",
+          "audio": "assets/audio/decide.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0102",
+          "en": "Choose",
+          "ar": "يختار",
+          "tts_text": "Choose",
+          "visual": "",
+          "audio": "assets/audio/choose.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0103",
+          "en": "Borrow",
+          "ar": "يستعير",
+          "tts_text": "Borrow",
+          "visual": "",
+          "audio": "assets/audio/borrow.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0104",
+          "en": "Lend",
+          "ar": "يعير",
+          "tts_text": "Lend",
+          "visual": "",
+          "audio": "assets/audio/lend.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0105",
+          "en": "Forget",
+          "ar": "ينسى",
+          "tts_text": "Forget",
+          "visual": "",
+          "audio": "assets/audio/forget.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0106",
+          "en": "Remember",
+          "ar": "يتذكر",
+          "tts_text": "Remember",
+          "visual": "",
+          "audio": "assets/audio/remember.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0107",
+          "en": "Begin",
+          "ar": "يبدأ",
+          "tts_text": "Begin",
+          "visual": "",
+          "audio": "assets/audio/begin.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0108",
+          "en": "Finish",
+          "ar": "ينهي",
+          "tts_text": "Finish",
+          "visual": "",
+          "audio": "assets/audio/finish.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0109",
+          "en": "Continue",
+          "ar": "يستمر",
+          "tts_text": "Continue",
+          "visual": "",
+          "audio": "assets/audio/continue.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0110",
+          "en": "Change",
+          "ar": "يغير",
+          "tts_text": "Change",
+          "visual": "",
+          "audio": "assets/audio/change.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0111",
+          "en": "Improve",
+          "ar": "يحسّن",
+          "tts_text": "Improve",
+          "visual": "",
+          "audio": "assets/audio/improve.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0112",
+          "en": "Avoid",
+          "ar": "يتجنب",
+          "tts_text": "Avoid",
+          "visual": "",
+          "audio": "assets/audio/avoid.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0113",
+          "en": "Accept",
+          "ar": "يقبل",
+          "tts_text": "Accept",
+          "visual": "",
+          "audio": "assets/audio/accept.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0114",
+          "en": "Refuse",
+          "ar": "يرفض",
+          "tts_text": "Refuse",
+          "visual": "",
+          "audio": "assets/audio/refuse.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0115",
+          "en": "Promise",
+          "ar": "يعد",
+          "tts_text": "Promise",
+          "visual": "",
+          "audio": "assets/audio/promise.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0116",
+          "en": "Invite",
+          "ar": "يدعو",
+          "tts_text": "Invite",
+          "visual": "",
+          "audio": "assets/audio/invite.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_food",
+      "order": 5,
+      "title": "الطعام والطبخ",
+      "title_en": "Food & Cooking",
+      "theme_icon": "food_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0117",
+          "en": "Meal",
+          "ar": "وجبة",
+          "tts_text": "Meal",
+          "visual": "",
+          "audio": "assets/audio/meal.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0118",
+          "en": "Dish",
+          "ar": "طبق",
+          "tts_text": "Dish",
+          "visual": "",
+          "audio": "assets/audio/dish.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0119",
+          "en": "Recipe",
+          "ar": "وصفة",
+          "tts_text": "Recipe",
+          "visual": "",
+          "audio": "assets/audio/recipe.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0120",
+          "en": "Ingredient",
+          "ar": "مكون",
+          "tts_text": "Ingredient",
+          "visual": "",
+          "audio": "assets/audio/ingredient.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0121",
+          "en": "Snack",
+          "ar": "وجبة خفيفة",
+          "tts_text": "Snack",
+          "visual": "",
+          "audio": "assets/audio/snack.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0122",
+          "en": "Dessert",
+          "ar": "حلوى",
+          "tts_text": "Dessert",
+          "visual": "",
+          "audio": "assets/audio/dessert.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0123",
+          "en": "Sweet",
+          "ar": "حلو",
+          "tts_text": "Sweet",
+          "visual": "",
+          "audio": "assets/audio/sweet.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0124",
+          "en": "Sour",
+          "ar": "حامض",
+          "tts_text": "Sour",
+          "visual": "",
+          "audio": "assets/audio/sour.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0125",
+          "en": "Bitter",
+          "ar": "مرّ",
+          "tts_text": "Bitter",
+          "visual": "",
+          "audio": "assets/audio/bitter.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0126",
+          "en": "Salty",
+          "ar": "مالح",
+          "tts_text": "Salty",
+          "visual": "",
+          "audio": "assets/audio/salty.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0127",
+          "en": "Spicy",
+          "ar": "حار",
+          "tts_text": "Spicy",
+          "visual": "",
+          "audio": "assets/audio/spicy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0128",
+          "en": "Delicious",
+          "ar": "لذيذ",
+          "tts_text": "Delicious",
+          "visual": "",
+          "audio": "assets/audio/delicious.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0129",
+          "en": "Tasteless",
+          "ar": "بلا طعم",
+          "tts_text": "Tasteless",
+          "visual": "",
+          "audio": "assets/audio/tasteless.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0130",
+          "en": "Fresh",
+          "ar": "طازج",
+          "tts_text": "Fresh",
+          "visual": "",
+          "audio": "assets/audio/fresh.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0131",
+          "en": "Frozen",
+          "ar": "مجمد",
+          "tts_text": "Frozen",
+          "visual": "",
+          "audio": "assets/audio/frozen.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0132",
+          "en": "Boiled",
+          "ar": "مسلوق",
+          "tts_text": "Boiled",
+          "visual": "",
+          "audio": "assets/audio/boiled.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0133",
+          "en": "Fried",
+          "ar": "مقلي",
+          "tts_text": "Fried",
+          "visual": "",
+          "audio": "assets/audio/fried.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0134",
+          "en": "Baked",
+          "ar": "مخبوز",
+          "tts_text": "Baked",
+          "visual": "",
+          "audio": "assets/audio/baked.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0135",
+          "en": "Grilled",
+          "ar": "مشوي",
+          "tts_text": "Grilled",
+          "visual": "",
+          "audio": "assets/audio/grilled.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0136",
+          "en": "Chop",
+          "ar": "يفرم / يقطع",
+          "tts_text": "Chop",
+          "visual": "",
+          "audio": "assets/audio/chop.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0137",
+          "en": "Slice",
+          "ar": "يقطع إلى شرائح",
+          "tts_text": "Slice",
+          "visual": "",
+          "audio": "assets/audio/slice.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0138",
+          "en": "Stir",
+          "ar": "يحرك",
+          "tts_text": "Stir",
+          "visual": "",
+          "audio": "assets/audio/stir.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0139",
+          "en": "Mix",
+          "ar": "يخلط",
+          "tts_text": "Mix",
+          "visual": "",
+          "audio": "assets/audio/mix.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0140",
+          "en": "Pour",
+          "ar": "يسكب",
+          "tts_text": "Pour",
+          "visual": "",
+          "audio": "assets/audio/pour.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0141",
+          "en": "Add",
+          "ar": "يضيف",
+          "tts_text": "Add",
+          "visual": "",
+          "audio": "assets/audio/add.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0142",
+          "en": "Serve",
+          "ar": "يقدم",
+          "tts_text": "Serve",
+          "visual": "",
+          "audio": "assets/audio/serve.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0143",
+          "en": "Taste",
+          "ar": "يتذوق / طعم",
+          "tts_text": "Taste",
+          "visual": "",
+          "audio": "assets/audio/taste.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0144",
+          "en": "Hungry",
+          "ar": "جائع",
+          "tts_text": "Hungry",
+          "visual": "",
+          "audio": "assets/audio/hungry.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0145",
+          "en": "Thirsty",
+          "ar": "عطشان",
+          "tts_text": "Thirsty",
+          "visual": "",
+          "audio": "assets/audio/thirsty.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0146",
+          "en": "Full",
+          "ar": "شبعان",
+          "tts_text": "Full",
+          "visual": "",
+          "audio": "assets/audio/full.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_shopping",
+      "order": 6,
+      "title": "التسوق والمال",
+      "title_en": "Shopping & Money",
+      "theme_icon": "shop_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0147",
+          "en": "Price",
+          "ar": "سعر",
+          "tts_text": "Price",
+          "visual": "",
+          "audio": "assets/audio/price.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0148",
+          "en": "Cheap",
+          "ar": "رخيص",
+          "tts_text": "Cheap",
+          "visual": "",
+          "audio": "assets/audio/cheap.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0149",
+          "en": "Expensive",
+          "ar": "غالي",
+          "tts_text": "Expensive",
+          "visual": "",
+          "audio": "assets/audio/expensive.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0150",
+          "en": "Discount",
+          "ar": "خصم",
+          "tts_text": "Discount",
+          "visual": "",
+          "audio": "assets/audio/discount.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0151",
+          "en": "Sale",
+          "ar": "تخفيضات",
+          "tts_text": "Sale",
+          "visual": "",
+          "audio": "assets/audio/sale.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0152",
+          "en": "Cash",
+          "ar": "نقد",
+          "tts_text": "Cash",
+          "visual": "",
+          "audio": "assets/audio/cash.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0153",
+          "en": "Coin",
+          "ar": "قطعة نقدية",
+          "tts_text": "Coin",
+          "visual": "",
+          "audio": "assets/audio/coin.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0154",
+          "en": "Wallet",
+          "ar": "محفظة",
+          "tts_text": "Wallet",
+          "visual": "",
+          "audio": "assets/audio/wallet.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0155",
+          "en": "Purse",
+          "ar": "حقيبة نقود نسائية",
+          "tts_text": "Purse",
+          "visual": "",
+          "audio": "assets/audio/purse.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0156",
+          "en": "Bill",
+          "ar": "فاتورة",
+          "tts_text": "Bill",
+          "visual": "",
+          "audio": "assets/audio/bill.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0157",
+          "en": "Receipt",
+          "ar": "وصل",
+          "tts_text": "Receipt",
+          "visual": "",
+          "audio": "assets/audio/receipt.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0158",
+          "en": "Customer",
+          "ar": "زبون",
+          "tts_text": "Customer",
+          "visual": "",
+          "audio": "assets/audio/customer.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0159",
+          "en": "Shopkeeper",
+          "ar": "صاحب متجر",
+          "tts_text": "Shopkeeper",
+          "visual": "",
+          "audio": "assets/audio/shopkeeper.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0160",
+          "en": "Cashier",
+          "ar": "أمين صندوق",
+          "tts_text": "Cashier",
+          "visual": "",
+          "audio": "assets/audio/cashier.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0161",
+          "en": "Market",
+          "ar": "سوق",
+          "tts_text": "Market",
+          "visual": "",
+          "audio": "assets/audio/market.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0162",
+          "en": "Store",
+          "ar": "متجر",
+          "tts_text": "Store",
+          "visual": "",
+          "audio": "assets/audio/store.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0163",
+          "en": "Brand",
+          "ar": "ماركة",
+          "tts_text": "Brand",
+          "visual": "",
+          "audio": "assets/audio/brand.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0164",
+          "en": "Shopping bag",
+          "ar": "كيس تسوق",
+          "tts_text": "Shopping bag",
+          "visual": "",
+          "audio": "assets/audio/shopping_bag.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0165",
+          "en": "Size",
+          "ar": "مقاس",
+          "tts_text": "Size",
+          "visual": "",
+          "audio": "assets/audio/size.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0166",
+          "en": "Fit",
+          "ar": "يناسب",
+          "tts_text": "Fit",
+          "visual": "",
+          "audio": "assets/audio/fit.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0167",
+          "en": "Try on",
+          "ar": "يجرب الملابس",
+          "tts_text": "Try on",
+          "visual": "",
+          "audio": "assets/audio/try_on.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0168",
+          "en": "Change",
+          "ar": "باقي النقود",
+          "tts_text": "Change",
+          "visual": "",
+          "audio": "assets/audio/change.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0169",
+          "en": "Pay",
+          "ar": "يدفع",
+          "tts_text": "Pay",
+          "visual": "",
+          "audio": "assets/audio/pay.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0170",
+          "en": "Spend",
+          "ar": "ينفق",
+          "tts_text": "Spend",
+          "visual": "",
+          "audio": "assets/audio/spend.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0171",
+          "en": "Save",
+          "ar": "يوفر / يدخر",
+          "tts_text": "Save",
+          "visual": "",
+          "audio": "assets/audio/save.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0172",
+          "en": "Waste",
+          "ar": "يهدر",
+          "tts_text": "Waste",
+          "visual": "",
+          "audio": "assets/audio/waste.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0173",
+          "en": "Buy",
+          "ar": "يشتري",
+          "tts_text": "Buy",
+          "visual": "",
+          "audio": "assets/audio/buy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0174",
+          "en": "Sell",
+          "ar": "يبيع",
+          "tts_text": "Sell",
+          "visual": "",
+          "audio": "assets/audio/sell.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0175",
+          "en": "Return",
+          "ar": "يعيد",
+          "tts_text": "Return",
+          "visual": "",
+          "audio": "assets/audio/return.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0176",
+          "en": "Exchange",
+          "ar": "يستبدل",
+          "tts_text": "Exchange",
+          "visual": "",
+          "audio": "assets/audio/exchange.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_countries",
+      "order": 7,
+      "title": "البلدان والمدن",
+      "title_en": "Countries & Cities",
+      "theme_icon": "city_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0177",
+          "en": "Country",
+          "ar": "بلد",
+          "tts_text": "Country",
+          "visual": "",
+          "audio": "assets/audio/country.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0178",
+          "en": "Capital",
+          "ar": "عاصمة",
+          "tts_text": "Capital",
+          "visual": "",
+          "audio": "assets/audio/capital.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0179",
+          "en": "City",
+          "ar": "مدينة",
+          "tts_text": "City",
+          "visual": "",
+          "audio": "assets/audio/city.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0180",
+          "en": "Town",
+          "ar": "بلدة",
+          "tts_text": "Town",
+          "visual": "",
+          "audio": "assets/audio/town.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0181",
+          "en": "Village",
+          "ar": "قرية",
+          "tts_text": "Village",
+          "visual": "",
+          "audio": "assets/audio/village.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0182",
+          "en": "Nationality",
+          "ar": "جنسية",
+          "tts_text": "Nationality",
+          "visual": "",
+          "audio": "assets/audio/nationality.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0183",
+          "en": "Language",
+          "ar": "لغة",
+          "tts_text": "Language",
+          "visual": "",
+          "audio": "assets/audio/language.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0184",
+          "en": "Population",
+          "ar": "سكان",
+          "tts_text": "Population",
+          "visual": "",
+          "audio": "assets/audio/population.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0185",
+          "en": "Culture",
+          "ar": "ثقافة",
+          "tts_text": "Culture",
+          "visual": "",
+          "audio": "assets/audio/culture.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0186",
+          "en": "Tradition",
+          "ar": "تقليد",
+          "tts_text": "Tradition",
+          "visual": "",
+          "audio": "assets/audio/tradition.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0187",
+          "en": "Religion",
+          "ar": "دين",
+          "tts_text": "Religion",
+          "visual": "",
+          "audio": "assets/audio/religion.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0188",
+          "en": "Tourism",
+          "ar": "سياحة",
+          "tts_text": "Tourism",
+          "visual": "",
+          "audio": "assets/audio/tourism.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0189",
+          "en": "Tourist",
+          "ar": "سائح",
+          "tts_text": "Tourist",
+          "visual": "",
+          "audio": "assets/audio/tourist.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0190",
+          "en": "Famous",
+          "ar": "مشهور",
+          "tts_text": "Famous",
+          "visual": "",
+          "audio": "assets/audio/famous.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0191",
+          "en": "Popular",
+          "ar": "شائع / محبوب",
+          "tts_text": "Popular",
+          "visual": "",
+          "audio": "assets/audio/popular.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0192",
+          "en": "Historical",
+          "ar": "تاريخي",
+          "tts_text": "Historical",
+          "visual": "",
+          "audio": "assets/audio/historical.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0193",
+          "en": "Ancient",
+          "ar": "قديم جداً",
+          "tts_text": "Ancient",
+          "visual": "",
+          "audio": "assets/audio/ancient.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0194",
+          "en": "Modern",
+          "ar": "حديث",
+          "tts_text": "Modern",
+          "visual": "",
+          "audio": "assets/audio/modern.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0195",
+          "en": "Local",
+          "ar": "محلي",
+          "tts_text": "Local",
+          "visual": "",
+          "audio": "assets/audio/local.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0196",
+          "en": "Foreign",
+          "ar": "أجنبي",
+          "tts_text": "Foreign",
+          "visual": "",
+          "audio": "assets/audio/foreign.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0197",
+          "en": "Abroad",
+          "ar": "في الخارج",
+          "tts_text": "Abroad",
+          "visual": "",
+          "audio": "assets/audio/abroad.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0198",
+          "en": "Border",
+          "ar": "حدود",
+          "tts_text": "Border",
+          "visual": "",
+          "audio": "assets/audio/border.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0199",
+          "en": "Island",
+          "ar": "جزيرة",
+          "tts_text": "Island",
+          "visual": "",
+          "audio": "assets/audio/island.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0200",
+          "en": "Coast",
+          "ar": "ساحل",
+          "tts_text": "Coast",
+          "visual": "",
+          "audio": "assets/audio/coast.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0201",
+          "en": "Region",
+          "ar": "منطقة",
+          "tts_text": "Region",
+          "visual": "",
+          "audio": "assets/audio/region.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0202",
+          "en": "North",
+          "ar": "شمال",
+          "tts_text": "North",
+          "visual": "",
+          "audio": "assets/audio/north.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0203",
+          "en": "South",
+          "ar": "جنوب",
+          "tts_text": "South",
+          "visual": "",
+          "audio": "assets/audio/south.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0204",
+          "en": "East",
+          "ar": "شرق",
+          "tts_text": "East",
+          "visual": "",
+          "audio": "assets/audio/east.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0205",
+          "en": "West",
+          "ar": "غرب",
+          "tts_text": "West",
+          "visual": "",
+          "audio": "assets/audio/west.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0206",
+          "en": "Located",
+          "ar": "يقع",
+          "tts_text": "Located",
+          "visual": "",
+          "audio": "assets/audio/located.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0207",
+          "en": "Visit",
+          "ar": "يزور",
+          "tts_text": "Visit",
+          "visual": "",
+          "audio": "assets/audio/visit.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_nationalities",
+      "order": 8,
+      "title": "الدول والجنسيات",
+      "title_en": "Nationalities",
+      "theme_icon": "flag_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0208",
+          "en": "Iraq / Iraqi",
+          "ar": "العراق / عراقي",
+          "tts_text": "Iraq",
+          "visual": "",
+          "audio": "assets/audio/iraq.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0209",
+          "en": "Syria / Syrian",
+          "ar": "سوريا / سوري",
+          "tts_text": "Syria",
+          "visual": "",
+          "audio": "assets/audio/syria.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0210",
+          "en": "Lebanon / Lebanese",
+          "ar": "لبنان / لبناني",
+          "tts_text": "Lebanon",
+          "visual": "",
+          "audio": "assets/audio/lebanon.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0211",
+          "en": "Jordan / Jordanian",
+          "ar": "الأردن / أردني",
+          "tts_text": "Jordan",
+          "visual": "",
+          "audio": "assets/audio/jordan.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0212",
+          "en": "Egypt / Egyptian",
+          "ar": "مصر / مصري",
+          "tts_text": "Egypt",
+          "visual": "",
+          "audio": "assets/audio/egypt.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0213",
+          "en": "Saudi Arabia / Saudi",
+          "ar": "السعودية / سعودي",
+          "tts_text": "Saudi Arabia",
+          "visual": "",
+          "audio": "assets/audio/saudi_arabia.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0214",
+          "en": "Turkey / Turkish",
+          "ar": "تركيا / تركي",
+          "tts_text": "Turkey",
+          "visual": "",
+          "audio": "assets/audio/turkey.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0215",
+          "en": "Iran / Iranian",
+          "ar": "إيران / إيراني",
+          "tts_text": "Iran",
+          "visual": "",
+          "audio": "assets/audio/iran.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0216",
+          "en": "France / French",
+          "ar": "فرنسا / فرنسي",
+          "tts_text": "France",
+          "visual": "",
+          "audio": "assets/audio/france.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0217",
+          "en": "Italy / Italian",
+          "ar": "إيطاليا / إيطالي",
+          "tts_text": "Italy",
+          "visual": "",
+          "audio": "assets/audio/italy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0218",
+          "en": "Spain / Spanish",
+          "ar": "إسبانيا / إسباني",
+          "tts_text": "Spain",
+          "visual": "",
+          "audio": "assets/audio/spain.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0219",
+          "en": "Germany / German",
+          "ar": "ألمانيا / ألماني",
+          "tts_text": "Germany",
+          "visual": "",
+          "audio": "assets/audio/germany.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0220",
+          "en": "Britain / British",
+          "ar": "بريطانيا / بريطاني",
+          "tts_text": "Britain",
+          "visual": "",
+          "audio": "assets/audio/britain.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0221",
+          "en": "England / English",
+          "ar": "إنجلترا / إنكليزي",
+          "tts_text": "England",
+          "visual": "",
+          "audio": "assets/audio/england.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0222",
+          "en": "America / American",
+          "ar": "أمريكا / أمريكي",
+          "tts_text": "America",
+          "visual": "",
+          "audio": "assets/audio/america.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0223",
+          "en": "Canada / Canadian",
+          "ar": "كندا / كندي",
+          "tts_text": "Canada",
+          "visual": "",
+          "audio": "assets/audio/canada.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0224",
+          "en": "Australia / Australian",
+          "ar": "أستراليا / أسترالي",
+          "tts_text": "Australia",
+          "visual": "",
+          "audio": "assets/audio/australia.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0225",
+          "en": "Japan / Japanese",
+          "ar": "اليابان / ياباني",
+          "tts_text": "Japan",
+          "visual": "",
+          "audio": "assets/audio/japan.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0226",
+          "en": "China / Chinese",
+          "ar": "الصين / صيني",
+          "tts_text": "China",
+          "visual": "",
+          "audio": "assets/audio/china.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0227",
+          "en": "India / Indian",
+          "ar": "الهند / هندي",
+          "tts_text": "India",
+          "visual": "",
+          "audio": "assets/audio/india.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_weather",
+      "order": 9,
+      "title": "الطقس والفصول",
+      "title_en": "Weather & Seasons",
+      "theme_icon": "weather_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0228",
+          "en": "Weather",
+          "ar": "الطقس",
+          "tts_text": "Weather",
+          "visual": "",
+          "audio": "assets/audio/weather.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0229",
+          "en": "Climate",
+          "ar": "المناخ",
+          "tts_text": "Climate",
+          "visual": "",
+          "audio": "assets/audio/climate.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0230",
+          "en": "Sunny",
+          "ar": "مشمس",
+          "tts_text": "Sunny",
+          "visual": "",
+          "audio": "assets/audio/sunny.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0231",
+          "en": "Cloudy",
+          "ar": "غائم",
+          "tts_text": "Cloudy",
+          "visual": "",
+          "audio": "assets/audio/cloudy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0232",
+          "en": "Rainy",
+          "ar": "ممطر",
+          "tts_text": "Rainy",
+          "visual": "",
+          "audio": "assets/audio/rainy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0233",
+          "en": "Snowy",
+          "ar": "مثلج",
+          "tts_text": "Snowy",
+          "visual": "",
+          "audio": "assets/audio/snowy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0234",
+          "en": "Windy",
+          "ar": "عاصف",
+          "tts_text": "Windy",
+          "visual": "",
+          "audio": "assets/audio/windy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0235",
+          "en": "Foggy",
+          "ar": "ضبابي",
+          "tts_text": "Foggy",
+          "visual": "",
+          "audio": "assets/audio/foggy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0236",
+          "en": "Storm",
+          "ar": "عاصفة",
+          "tts_text": "Storm",
+          "visual": "",
+          "audio": "assets/audio/storm.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0237",
+          "en": "Thunder",
+          "ar": "رعد",
+          "tts_text": "Thunder",
+          "visual": "",
+          "audio": "assets/audio/thunder.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0238",
+          "en": "Lightning",
+          "ar": "برق",
+          "tts_text": "Lightning",
+          "visual": "",
+          "audio": "assets/audio/lightning.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0239",
+          "en": "Rain",
+          "ar": "مطر",
+          "tts_text": "Rain",
+          "visual": "",
+          "audio": "assets/audio/rain.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0240",
+          "en": "Snow",
+          "ar": "ثلج",
+          "tts_text": "Snow",
+          "visual": "",
+          "audio": "assets/audio/snow.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0241",
+          "en": "Wind",
+          "ar": "ريح",
+          "tts_text": "Wind",
+          "visual": "",
+          "audio": "assets/audio/wind.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0242",
+          "en": "Temperature",
+          "ar": "درجة الحرارة",
+          "tts_text": "Temperature",
+          "visual": "",
+          "audio": "assets/audio/temperature.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0243",
+          "en": "Degree",
+          "ar": "درجة",
+          "tts_text": "Degree",
+          "visual": "",
+          "audio": "assets/audio/degree.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0244",
+          "en": "Warm",
+          "ar": "دافئ",
+          "tts_text": "Warm",
+          "visual": "",
+          "audio": "assets/audio/warm.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0245",
+          "en": "Cool",
+          "ar": "معتدل البرودة",
+          "tts_text": "Cool",
+          "visual": "",
+          "audio": "assets/audio/cool.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0246",
+          "en": "Hot",
+          "ar": "حار",
+          "tts_text": "Hot",
+          "visual": "",
+          "audio": "assets/audio/hot.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0247",
+          "en": "Cold",
+          "ar": "بارد",
+          "tts_text": "Cold",
+          "visual": "",
+          "audio": "assets/audio/cold.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0248",
+          "en": "Humid",
+          "ar": "رطب (الجو)",
+          "tts_text": "Humid",
+          "visual": "",
+          "audio": "assets/audio/humid.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0249",
+          "en": "Dry",
+          "ar": "جاف",
+          "tts_text": "Dry",
+          "visual": "",
+          "audio": "assets/audio/dry.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0250",
+          "en": "Wet",
+          "ar": "رطب / مبلل",
+          "tts_text": "Wet",
+          "visual": "",
+          "audio": "assets/audio/wet.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0251",
+          "en": "Freeze",
+          "ar": "يتجمد",
+          "tts_text": "Freeze",
+          "visual": "",
+          "audio": "assets/audio/freeze.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0252",
+          "en": "Melt",
+          "ar": "يذوب",
+          "tts_text": "Melt",
+          "visual": "",
+          "audio": "assets/audio/melt.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0253",
+          "en": "Forecast",
+          "ar": "توقعات الطقس",
+          "tts_text": "Forecast",
+          "visual": "",
+          "audio": "assets/audio/forecast.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0254",
+          "en": "Spring",
+          "ar": "الربيع",
+          "tts_text": "Spring",
+          "visual": "",
+          "audio": "assets/audio/spring.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0255",
+          "en": "Summer",
+          "ar": "الصيف",
+          "tts_text": "Summer",
+          "visual": "",
+          "audio": "assets/audio/summer.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0256",
+          "en": "Autumn / Fall",
+          "ar": "الخريف",
+          "tts_text": "Autumn",
+          "visual": "",
+          "audio": "assets/audio/autumn.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0257",
+          "en": "Winter",
+          "ar": "الشتاء",
+          "tts_text": "Winter",
+          "visual": "",
+          "audio": "assets/audio/winter.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_animals",
+      "order": 10,
+      "title": "الحيوانات",
+      "title_en": "Animals",
+      "theme_icon": "animal_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0258",
+          "en": "Animal",
+          "ar": "حيوان",
+          "tts_text": "Animal",
+          "visual": "",
+          "audio": "assets/audio/animal.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0259",
+          "en": "Pet",
+          "ar": "حيوان أليف",
+          "tts_text": "Pet",
+          "visual": "",
+          "audio": "assets/audio/pet.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0260",
+          "en": "Domestic",
+          "ar": "أليف / منزلي",
+          "tts_text": "Domestic",
+          "visual": "",
+          "audio": "assets/audio/domestic.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0261",
+          "en": "Wild",
+          "ar": "بري",
+          "tts_text": "Wild",
+          "visual": "",
+          "audio": "assets/audio/wild.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0262",
+          "en": "Mammal",
+          "ar": "حيوان ثديي",
+          "tts_text": "Mammal",
+          "visual": "",
+          "audio": "assets/audio/mammal.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0263",
+          "en": "Bird",
+          "ar": "طائر",
+          "tts_text": "Bird",
+          "visual": "",
+          "audio": "assets/audio/bird.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0264",
+          "en": "Reptile",
+          "ar": "زاحف",
+          "tts_text": "Reptile",
+          "visual": "",
+          "audio": "assets/audio/reptile.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0265",
+          "en": "Insect",
+          "ar": "حشرة",
+          "tts_text": "Insect",
+          "visual": "",
+          "audio": "assets/audio/insect.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0266",
+          "en": "Fish",
+          "ar": "سمكة",
+          "tts_text": "Fish",
+          "visual": "",
+          "audio": "assets/audio/fish.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0267",
+          "en": "Rabbit",
+          "ar": "أرنب",
+          "tts_text": "Rabbit",
+          "visual": "",
+          "audio": "assets/audio/rabbit.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0268",
+          "en": "Turtle",
+          "ar": "سلحفاة",
+          "tts_text": "Turtle",
+          "visual": "",
+          "audio": "assets/audio/turtle.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0269",
+          "en": "Snake",
+          "ar": "أفعى",
+          "tts_text": "Snake",
+          "visual": "",
+          "audio": "assets/audio/snake.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0270",
+          "en": "Owl",
+          "ar": "بومة",
+          "tts_text": "Owl",
+          "visual": "",
+          "audio": "assets/audio/owl.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0271",
+          "en": "Eagle",
+          "ar": "نسر",
+          "tts_text": "Eagle",
+          "visual": "",
+          "audio": "assets/audio/eagle.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0272",
+          "en": "Fox",
+          "ar": "ثعلب",
+          "tts_text": "Fox",
+          "visual": "",
+          "audio": "assets/audio/fox.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0273",
+          "en": "Wolf",
+          "ar": "ذئب",
+          "tts_text": "Wolf",
+          "visual": "",
+          "audio": "assets/audio/wolf.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0274",
+          "en": "Bear",
+          "ar": "دب",
+          "tts_text": "Bear",
+          "visual": "",
+          "audio": "assets/audio/bear.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0275",
+          "en": "Deer",
+          "ar": "غزال",
+          "tts_text": "Deer",
+          "visual": "",
+          "audio": "assets/audio/deer.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0276",
+          "en": "Lion",
+          "ar": "أسد",
+          "tts_text": "Lion",
+          "visual": "",
+          "audio": "assets/audio/lion.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0277",
+          "en": "Tiger",
+          "ar": "نمر",
+          "tts_text": "Tiger",
+          "visual": "",
+          "audio": "assets/audio/tiger.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0278",
+          "en": "Elephant",
+          "ar": "فيل",
+          "tts_text": "Elephant",
+          "visual": "",
+          "audio": "assets/audio/elephant.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0279",
+          "en": "Monkey",
+          "ar": "قرد",
+          "tts_text": "Monkey",
+          "visual": "",
+          "audio": "assets/audio/monkey.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0280",
+          "en": "Giraffe",
+          "ar": "زرافة",
+          "tts_text": "Giraffe",
+          "visual": "",
+          "audio": "assets/audio/giraffe.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0281",
+          "en": "Zebra",
+          "ar": "حمار وحشي",
+          "tts_text": "Zebra",
+          "visual": "",
+          "audio": "assets/audio/zebra.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0282",
+          "en": "Whale",
+          "ar": "حوت",
+          "tts_text": "Whale",
+          "visual": "",
+          "audio": "assets/audio/whale.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0283",
+          "en": "Dolphin",
+          "ar": "دولفين",
+          "tts_text": "Dolphin",
+          "visual": "",
+          "audio": "assets/audio/dolphin.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0284",
+          "en": "Shark",
+          "ar": "قرش",
+          "tts_text": "Shark",
+          "visual": "",
+          "audio": "assets/audio/shark.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0285",
+          "en": "Camel",
+          "ar": "جمل",
+          "tts_text": "Camel",
+          "visual": "",
+          "audio": "assets/audio/camel.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0286",
+          "en": "Sheep",
+          "ar": "خروف",
+          "tts_text": "Sheep",
+          "visual": "",
+          "audio": "assets/audio/sheep.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0287",
+          "en": "Goat",
+          "ar": "ماعز",
+          "tts_text": "Goat",
+          "visual": "",
+          "audio": "assets/audio/goat.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0288",
+          "en": "Cow",
+          "ar": "بقرة",
+          "tts_text": "Cow",
+          "visual": "",
+          "audio": "assets/audio/cow.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0289",
+          "en": "Horse",
+          "ar": "حصان",
+          "tts_text": "Horse",
+          "visual": "",
+          "audio": "assets/audio/horse.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0290",
+          "en": "Donkey",
+          "ar": "حمار",
+          "tts_text": "Donkey",
+          "visual": "",
+          "audio": "assets/audio/donkey.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0291",
+          "en": "Hen",
+          "ar": "دجاجة",
+          "tts_text": "Hen",
+          "visual": "",
+          "audio": "assets/audio/hen.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0292",
+          "en": "Rooster",
+          "ar": "ديك",
+          "tts_text": "Rooster",
+          "visual": "",
+          "audio": "assets/audio/rooster.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0293",
+          "en": "Duck",
+          "ar": "بطة",
+          "tts_text": "Duck",
+          "visual": "",
+          "audio": "assets/audio/duck.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0294",
+          "en": "Pet food",
+          "ar": "طعام الحيوانات",
+          "tts_text": "Pet food",
+          "visual": "",
+          "audio": "assets/audio/pet_food.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0295",
+          "en": "Feed",
+          "ar": "يطعم",
+          "tts_text": "Feed",
+          "visual": "",
+          "audio": "assets/audio/feed.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0296",
+          "en": "Hunt",
+          "ar": "يصطاد",
+          "tts_text": "Hunt",
+          "visual": "",
+          "audio": "assets/audio/hunt.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0297",
+          "en": "Protect",
+          "ar": "يحمي",
+          "tts_text": "Protect",
+          "visual": "",
+          "audio": "assets/audio/protect.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_travel",
+      "order": 11,
+      "title": "السفر والمواصلات",
+      "title_en": "Travel & Transportation",
+      "theme_icon": "plane_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0298",
+          "en": "Travel",
+          "ar": "يسافر / السفر",
+          "tts_text": "Travel",
+          "visual": "",
+          "audio": "assets/audio/travel.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0299",
+          "en": "Tourist",
+          "ar": "سائح",
+          "tts_text": "Tourist",
+          "visual": "",
+          "audio": "assets/audio/tourist.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0300",
+          "en": "Trip",
+          "ar": "رحلة",
+          "tts_text": "Trip",
+          "visual": "",
+          "audio": "assets/audio/trip.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0301",
+          "en": "Journey",
+          "ar": "رحلة طويلة",
+          "tts_text": "Journey",
+          "visual": "",
+          "audio": "assets/audio/journey.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0302",
+          "en": "Ticket",
+          "ar": "تذكرة",
+          "tts_text": "Ticket",
+          "visual": "",
+          "audio": "assets/audio/ticket.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0303",
+          "en": "Passport",
+          "ar": "جواز سفر",
+          "tts_text": "Passport",
+          "visual": "",
+          "audio": "assets/audio/passport.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0304",
+          "en": "Visa",
+          "ar": "تأشيرة",
+          "tts_text": "Visa",
+          "visual": "",
+          "audio": "assets/audio/visa.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0305",
+          "en": "Suitcase",
+          "ar": "حقيبة سفر",
+          "tts_text": "Suitcase",
+          "visual": "",
+          "audio": "assets/audio/suitcase.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0306",
+          "en": "Luggage",
+          "ar": "أمتعة",
+          "tts_text": "Luggage",
+          "visual": "",
+          "audio": "assets/audio/luggage.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0307",
+          "en": "Backpack",
+          "ar": "حقيبة ظهر",
+          "tts_text": "Backpack",
+          "visual": "",
+          "audio": "assets/audio/backpack.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0308",
+          "en": "Map",
+          "ar": "خريطة",
+          "tts_text": "Map",
+          "visual": "",
+          "audio": "assets/audio/map.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0309",
+          "en": "Reservation",
+          "ar": "حجز",
+          "tts_text": "Reservation",
+          "visual": "",
+          "audio": "assets/audio/reservation.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0310",
+          "en": "Booking",
+          "ar": "حجز",
+          "tts_text": "Booking",
+          "visual": "",
+          "audio": "assets/audio/booking.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0311",
+          "en": "Destination",
+          "ar": "وجهة",
+          "tts_text": "Destination",
+          "visual": "",
+          "audio": "assets/audio/destination.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0312",
+          "en": "Departure",
+          "ar": "مغادرة",
+          "tts_text": "Departure",
+          "visual": "",
+          "audio": "assets/audio/departure.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0313",
+          "en": "Arrival",
+          "ar": "وصول",
+          "tts_text": "Arrival",
+          "visual": "",
+          "audio": "assets/audio/arrival.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0314",
+          "en": "Airport",
+          "ar": "مطار",
+          "tts_text": "Airport",
+          "visual": "",
+          "audio": "assets/audio/airport.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0315",
+          "en": "Station",
+          "ar": "محطة",
+          "tts_text": "Station",
+          "visual": "",
+          "audio": "assets/audio/station.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0316",
+          "en": "Platform",
+          "ar": "رصيف قطار",
+          "tts_text": "Platform",
+          "visual": "",
+          "audio": "assets/audio/platform.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0317",
+          "en": "Flight",
+          "ar": "رحلة جوية",
+          "tts_text": "Flight",
+          "visual": "",
+          "audio": "assets/audio/flight.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0318",
+          "en": "Delayed",
+          "ar": "متأخر",
+          "tts_text": "Delayed",
+          "visual": "",
+          "audio": "assets/audio/delayed.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0319",
+          "en": "Cancel",
+          "ar": "يلغي",
+          "tts_text": "Cancel",
+          "visual": "",
+          "audio": "assets/audio/cancel.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0320",
+          "en": "Passenger",
+          "ar": "مسافر",
+          "tts_text": "Passenger",
+          "visual": "",
+          "audio": "assets/audio/passenger.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0321",
+          "en": "Driver",
+          "ar": "سائق",
+          "tts_text": "Driver",
+          "visual": "",
+          "audio": "assets/audio/driver.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0322",
+          "en": "Traffic",
+          "ar": "حركة المرور",
+          "tts_text": "Traffic",
+          "visual": "",
+          "audio": "assets/audio/traffic.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0323",
+          "en": "Traffic jam",
+          "ar": "ازدحام",
+          "tts_text": "Traffic jam",
+          "visual": "",
+          "audio": "assets/audio/traffic_jam.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0324",
+          "en": "Road",
+          "ar": "طريق",
+          "tts_text": "Road",
+          "visual": "",
+          "audio": "assets/audio/road.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0325",
+          "en": "Highway",
+          "ar": "طريق سريع",
+          "tts_text": "Highway",
+          "visual": "",
+          "audio": "assets/audio/highway.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0326",
+          "en": "Bridge",
+          "ar": "جسر",
+          "tts_text": "Bridge",
+          "visual": "",
+          "audio": "assets/audio/bridge.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0327",
+          "en": "Direction",
+          "ar": "اتجاه",
+          "tts_text": "Direction",
+          "visual": "",
+          "audio": "assets/audio/direction.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0328",
+          "en": "Turn",
+          "ar": "ينعطف",
+          "tts_text": "Turn",
+          "visual": "",
+          "audio": "assets/audio/turn.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0329",
+          "en": "Straight",
+          "ar": "مستقيم",
+          "tts_text": "Straight",
+          "visual": "",
+          "audio": "assets/audio/straight.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0330",
+          "en": "Left",
+          "ar": "يسار",
+          "tts_text": "Left",
+          "visual": "",
+          "audio": "assets/audio/left.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0331",
+          "en": "Right",
+          "ar": "يمين",
+          "tts_text": "Right",
+          "visual": "",
+          "audio": "assets/audio/right.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0332",
+          "en": "Bus",
+          "ar": "حافلة",
+          "tts_text": "Bus",
+          "visual": "",
+          "audio": "assets/audio/bus.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0333",
+          "en": "Train",
+          "ar": "قطار",
+          "tts_text": "Train",
+          "visual": "",
+          "audio": "assets/audio/train.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0334",
+          "en": "Underground",
+          "ar": "مترو الأنفاق",
+          "tts_text": "Underground",
+          "visual": "",
+          "audio": "assets/audio/underground.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0335",
+          "en": "Taxi",
+          "ar": "سيارة أجرة",
+          "tts_text": "Taxi",
+          "visual": "",
+          "audio": "assets/audio/taxi.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0336",
+          "en": "Bicycle",
+          "ar": "دراجة",
+          "tts_text": "Bicycle",
+          "visual": "",
+          "audio": "assets/audio/bicycle.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0337",
+          "en": "Boat",
+          "ar": "قارب",
+          "tts_text": "Boat",
+          "visual": "",
+          "audio": "assets/audio/boat.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0338",
+          "en": "Ship",
+          "ar": "سفينة",
+          "tts_text": "Ship",
+          "visual": "",
+          "audio": "assets/audio/ship.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_nature",
+      "order": 12,
+      "title": "البيئة والطبيعة",
+      "title_en": "Environment & Nature",
+      "theme_icon": "nature_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0339",
+          "en": "Nature",
+          "ar": "الطبيعة",
+          "tts_text": "Nature",
+          "visual": "",
+          "audio": "assets/audio/nature.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0340",
+          "en": "Environment",
+          "ar": "البيئة",
+          "tts_text": "Environment",
+          "visual": "",
+          "audio": "assets/audio/environment.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0341",
+          "en": "Forest",
+          "ar": "غابة",
+          "tts_text": "Forest",
+          "visual": "",
+          "audio": "assets/audio/forest.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0342",
+          "en": "Mountain",
+          "ar": "جبل",
+          "tts_text": "Mountain",
+          "visual": "",
+          "audio": "assets/audio/mountain.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0343",
+          "en": "Hill",
+          "ar": "تلة",
+          "tts_text": "Hill",
+          "visual": "",
+          "audio": "assets/audio/hill.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0344",
+          "en": "Desert",
+          "ar": "صحراء",
+          "tts_text": "Desert",
+          "visual": "",
+          "audio": "assets/audio/desert.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0345",
+          "en": "Valley",
+          "ar": "وادٍ",
+          "tts_text": "Valley",
+          "visual": "",
+          "audio": "assets/audio/valley.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0346",
+          "en": "River",
+          "ar": "نهر",
+          "tts_text": "River",
+          "visual": "",
+          "audio": "assets/audio/river.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0347",
+          "en": "Lake",
+          "ar": "بحيرة",
+          "tts_text": "Lake",
+          "visual": "",
+          "audio": "assets/audio/lake.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0348",
+          "en": "Sea",
+          "ar": "بحر",
+          "tts_text": "Sea",
+          "visual": "",
+          "audio": "assets/audio/sea.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0349",
+          "en": "Ocean",
+          "ar": "محيط",
+          "tts_text": "Ocean",
+          "visual": "",
+          "audio": "assets/audio/ocean.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0350",
+          "en": "Waterfall",
+          "ar": "شلال",
+          "tts_text": "Waterfall",
+          "visual": "",
+          "audio": "assets/audio/waterfall.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0351",
+          "en": "Beach",
+          "ar": "شاطئ",
+          "tts_text": "Beach",
+          "visual": "",
+          "audio": "assets/audio/beach.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0352",
+          "en": "Sand",
+          "ar": "رمل",
+          "tts_text": "Sand",
+          "visual": "",
+          "audio": "assets/audio/sand.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0353",
+          "en": "Stone",
+          "ar": "حجر",
+          "tts_text": "Stone",
+          "visual": "",
+          "audio": "assets/audio/stone.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0354",
+          "en": "Rock",
+          "ar": "صخرة",
+          "tts_text": "Rock",
+          "visual": "",
+          "audio": "assets/audio/rock.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0355",
+          "en": "Soil",
+          "ar": "تربة",
+          "tts_text": "Soil",
+          "visual": "",
+          "audio": "assets/audio/soil.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0356",
+          "en": "Tree",
+          "ar": "شجرة",
+          "tts_text": "Tree",
+          "visual": "",
+          "audio": "assets/audio/tree.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0357",
+          "en": "Plant",
+          "ar": "نبات",
+          "tts_text": "Plant",
+          "visual": "",
+          "audio": "assets/audio/plant.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0358",
+          "en": "Flower",
+          "ar": "زهرة",
+          "tts_text": "Flower",
+          "visual": "",
+          "audio": "assets/audio/flower.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0359",
+          "en": "Leaf",
+          "ar": "ورقة شجر",
+          "tts_text": "Leaf",
+          "visual": "",
+          "audio": "assets/audio/leaf.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0360",
+          "en": "Branch",
+          "ar": "غصن",
+          "tts_text": "Branch",
+          "visual": "",
+          "audio": "assets/audio/branch.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0361",
+          "en": "Root",
+          "ar": "جذر",
+          "tts_text": "Root",
+          "visual": "",
+          "audio": "assets/audio/root.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0362",
+          "en": "Grass",
+          "ar": "عشب",
+          "tts_text": "Grass",
+          "visual": "",
+          "audio": "assets/audio/grass.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0363",
+          "en": "Sky",
+          "ar": "سماء",
+          "tts_text": "Sky",
+          "visual": "",
+          "audio": "assets/audio/sky.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0364",
+          "en": "Sunlight",
+          "ar": "ضوء الشمس",
+          "tts_text": "Sunlight",
+          "visual": "",
+          "audio": "assets/audio/sunlight.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0365",
+          "en": "Shadow",
+          "ar": "ظل",
+          "tts_text": "Shadow",
+          "visual": "",
+          "audio": "assets/audio/shadow.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0366",
+          "en": "Smoke",
+          "ar": "دخان",
+          "tts_text": "Smoke",
+          "visual": "",
+          "audio": "assets/audio/smoke.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0367",
+          "en": "Pollution",
+          "ar": "تلوث",
+          "tts_text": "Pollution",
+          "visual": "",
+          "audio": "assets/audio/pollution.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0368",
+          "en": "Protect",
+          "ar": "يحمي",
+          "tts_text": "Protect",
+          "visual": "",
+          "audio": "assets/audio/protect.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0369",
+          "en": "Grow",
+          "ar": "ينمو",
+          "tts_text": "Grow",
+          "visual": "",
+          "audio": "assets/audio/grow.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_health",
+      "order": 13,
+      "title": "الصحة والجسم",
+      "title_en": "Health & Body",
+      "theme_icon": "health_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0370",
+          "en": "Health",
+          "ar": "صحة",
+          "tts_text": "Health",
+          "visual": "",
+          "audio": "assets/audio/health.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0371",
+          "en": "Healthy",
+          "ar": "صحي",
+          "tts_text": "Healthy",
+          "visual": "",
+          "audio": "assets/audio/healthy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0372",
+          "en": "Unhealthy",
+          "ar": "غير صحي",
+          "tts_text": "Unhealthy",
+          "visual": "",
+          "audio": "assets/audio/unhealthy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0373",
+          "en": "Ill",
+          "ar": "مريض",
+          "tts_text": "Ill",
+          "visual": "",
+          "audio": "assets/audio/ill.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0374",
+          "en": "Sick",
+          "ar": "مريض",
+          "tts_text": "Sick",
+          "visual": "",
+          "audio": "assets/audio/sick.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0375",
+          "en": "Disease",
+          "ar": "مرض",
+          "tts_text": "Disease",
+          "visual": "",
+          "audio": "assets/audio/disease.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0376",
+          "en": "Pain",
+          "ar": "ألم",
+          "tts_text": "Pain",
+          "visual": "",
+          "audio": "assets/audio/pain.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0377",
+          "en": "Headache",
+          "ar": "صداع",
+          "tts_text": "Headache",
+          "visual": "",
+          "audio": "assets/audio/headache.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0378",
+          "en": "Toothache",
+          "ar": "ألم الأسنان",
+          "tts_text": "Toothache",
+          "visual": "",
+          "audio": "assets/audio/toothache.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0379",
+          "en": "Stomachache",
+          "ar": "ألم المعدة",
+          "tts_text": "Stomachache",
+          "visual": "",
+          "audio": "assets/audio/stomachache.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0380",
+          "en": "Backache",
+          "ar": "ألم الظهر",
+          "tts_text": "Backache",
+          "visual": "",
+          "audio": "assets/audio/backache.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0381",
+          "en": "Fever",
+          "ar": "حمى",
+          "tts_text": "Fever",
+          "visual": "",
+          "audio": "assets/audio/fever.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0382",
+          "en": "Cold",
+          "ar": "زكام",
+          "tts_text": "Cold",
+          "visual": "",
+          "audio": "assets/audio/cold.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0383",
+          "en": "Cough",
+          "ar": "سعال",
+          "tts_text": "Cough",
+          "visual": "",
+          "audio": "assets/audio/cough.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0384",
+          "en": "Flu",
+          "ar": "إنفلونزا",
+          "tts_text": "Flu",
+          "visual": "",
+          "audio": "assets/audio/flu.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0385",
+          "en": "Medicine",
+          "ar": "دواء",
+          "tts_text": "Medicine",
+          "visual": "",
+          "audio": "assets/audio/medicine.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0386",
+          "en": "Treatment",
+          "ar": "علاج",
+          "tts_text": "Treatment",
+          "visual": "",
+          "audio": "assets/audio/treatment.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0387",
+          "en": "Doctor",
+          "ar": "طبيب",
+          "tts_text": "Doctor",
+          "visual": "",
+          "audio": "assets/audio/doctor.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0388",
+          "en": "Nurse",
+          "ar": "ممرض / ممرضة",
+          "tts_text": "Nurse",
+          "visual": "",
+          "audio": "assets/audio/nurse.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0389",
+          "en": "Hospital",
+          "ar": "مستشفى",
+          "tts_text": "Hospital",
+          "visual": "",
+          "audio": "assets/audio/hospital.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0390",
+          "en": "Clinic",
+          "ar": "عيادة",
+          "tts_text": "Clinic",
+          "visual": "",
+          "audio": "assets/audio/clinic.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0391",
+          "en": "Patient",
+          "ar": "مريض",
+          "tts_text": "Patient",
+          "visual": "",
+          "audio": "assets/audio/patient.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0392",
+          "en": "Appointment",
+          "ar": "موعد",
+          "tts_text": "Appointment",
+          "visual": "",
+          "audio": "assets/audio/appointment.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0393",
+          "en": "Emergency",
+          "ar": "حالة طارئة",
+          "tts_text": "Emergency",
+          "visual": "",
+          "audio": "assets/audio/emergency.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0394",
+          "en": "Rest",
+          "ar": "يستريح",
+          "tts_text": "Rest",
+          "visual": "",
+          "audio": "assets/audio/rest.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0395",
+          "en": "Recover",
+          "ar": "يتعافى",
+          "tts_text": "Recover",
+          "visual": "",
+          "audio": "assets/audio/recover.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0396",
+          "en": "Diet",
+          "ar": "نظام غذائي",
+          "tts_text": "Diet",
+          "visual": "",
+          "audio": "assets/audio/diet.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0397",
+          "en": "Exercise",
+          "ar": "يمارس الرياضة",
+          "tts_text": "Exercise",
+          "visual": "",
+          "audio": "assets/audio/exercise.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0398",
+          "en": "Check",
+          "ar": "يفحص",
+          "tts_text": "Check",
+          "visual": "",
+          "audio": "assets/audio/check.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0399",
+          "en": "Advice",
+          "ar": "نصيحة",
+          "tts_text": "Advice",
+          "visual": "",
+          "audio": "assets/audio/advice.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_education",
+      "order": 14,
+      "title": "الدراسة والتعليم",
+      "title_en": "Education",
+      "theme_icon": "edu_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0400",
+          "en": "Education",
+          "ar": "التعليم",
+          "tts_text": "Education",
+          "visual": "",
+          "audio": "assets/audio/education.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0401",
+          "en": "Subject",
+          "ar": "مادة دراسية",
+          "tts_text": "Subject",
+          "visual": "",
+          "audio": "assets/audio/subject.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0402",
+          "en": "Lesson",
+          "ar": "درس",
+          "tts_text": "Lesson",
+          "visual": "",
+          "audio": "assets/audio/lesson.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0403",
+          "en": "Course",
+          "ar": "دورة",
+          "tts_text": "Course",
+          "visual": "",
+          "audio": "assets/audio/course.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0404",
+          "en": "Class",
+          "ar": "صف / حصة",
+          "tts_text": "Class",
+          "visual": "",
+          "audio": "assets/audio/class.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0405",
+          "en": "Classroom",
+          "ar": "غرفة صف",
+          "tts_text": "Classroom",
+          "visual": "",
+          "audio": "assets/audio/classroom.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0406",
+          "en": "Student",
+          "ar": "طالب",
+          "tts_text": "Student",
+          "visual": "",
+          "audio": "assets/audio/student.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0407",
+          "en": "Teacher",
+          "ar": "معلم",
+          "tts_text": "Teacher",
+          "visual": "",
+          "audio": "assets/audio/teacher.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0408",
+          "en": "University",
+          "ar": "جامعة",
+          "tts_text": "University",
+          "visual": "",
+          "audio": "assets/audio/university.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0409",
+          "en": "College",
+          "ar": "كلية",
+          "tts_text": "College",
+          "visual": "",
+          "audio": "assets/audio/college.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0410",
+          "en": "Degree",
+          "ar": "شهادة جامعية",
+          "tts_text": "Degree",
+          "visual": "",
+          "audio": "assets/audio/degree.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0411",
+          "en": "Exam",
+          "ar": "امتحان",
+          "tts_text": "Exam",
+          "visual": "",
+          "audio": "assets/audio/exam.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0412",
+          "en": "Test",
+          "ar": "اختبار",
+          "tts_text": "Test",
+          "visual": "",
+          "audio": "assets/audio/test.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0413",
+          "en": "Mark",
+          "ar": "علامة",
+          "tts_text": "Mark",
+          "visual": "",
+          "audio": "assets/audio/mark.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0414",
+          "en": "Grade",
+          "ar": "درجة / صف",
+          "tts_text": "Grade",
+          "visual": "",
+          "audio": "assets/audio/grade.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0415",
+          "en": "Result",
+          "ar": "نتيجة",
+          "tts_text": "Result",
+          "visual": "",
+          "audio": "assets/audio/result.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0416",
+          "en": "Mistake",
+          "ar": "خطأ",
+          "tts_text": "Mistake",
+          "visual": "",
+          "audio": "assets/audio/mistake.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0417",
+          "en": "Correct",
+          "ar": "صحيح / يصحح",
+          "tts_text": "Correct",
+          "visual": "",
+          "audio": "assets/audio/correct.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0418",
+          "en": "Wrong",
+          "ar": "خاطئ",
+          "tts_text": "Wrong",
+          "visual": "",
+          "audio": "assets/audio/wrong.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0419",
+          "en": "Homework",
+          "ar": "واجب",
+          "tts_text": "Homework",
+          "visual": "",
+          "audio": "assets/audio/homework.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0420",
+          "en": "Assignment",
+          "ar": "مهمة دراسية",
+          "tts_text": "Assignment",
+          "visual": "",
+          "audio": "assets/audio/assignment.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0421",
+          "en": "Project",
+          "ar": "مشروع",
+          "tts_text": "Project",
+          "visual": "",
+          "audio": "assets/audio/project.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0422",
+          "en": "Knowledge",
+          "ar": "معرفة",
+          "tts_text": "Knowledge",
+          "visual": "",
+          "audio": "assets/audio/knowledge.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0423",
+          "en": "Skill",
+          "ar": "مهارة",
+          "tts_text": "Skill",
+          "visual": "",
+          "audio": "assets/audio/skill.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0424",
+          "en": "Learn",
+          "ar": "يتعلم",
+          "tts_text": "Learn",
+          "visual": "",
+          "audio": "assets/audio/learn.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0425",
+          "en": "Teach",
+          "ar": "يعلّم",
+          "tts_text": "Teach",
+          "visual": "",
+          "audio": "assets/audio/teach.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0426",
+          "en": "Explain",
+          "ar": "يشرح",
+          "tts_text": "Explain",
+          "visual": "",
+          "audio": "assets/audio/explain.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0427",
+          "en": "Practice",
+          "ar": "يتدرب",
+          "tts_text": "Practice",
+          "visual": "",
+          "audio": "assets/audio/practice.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0428",
+          "en": "Revise",
+          "ar": "يراجع",
+          "tts_text": "Revise",
+          "visual": "",
+          "audio": "assets/audio/revise.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0429",
+          "en": "Pass",
+          "ar": "ينجح",
+          "tts_text": "Pass",
+          "visual": "",
+          "audio": "assets/audio/pass.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0430",
+          "en": "Fail",
+          "ar": "يرسب",
+          "tts_text": "Fail",
+          "visual": "",
+          "audio": "assets/audio/fail.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0431",
+          "en": "Improve",
+          "ar": "يتطور / يحسّن",
+          "tts_text": "Improve",
+          "visual": "",
+          "audio": "assets/audio/improve.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0432",
+          "en": "Graduate",
+          "ar": "يتخرج",
+          "tts_text": "Graduate",
+          "visual": "",
+          "audio": "assets/audio/graduate.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_work",
+      "order": 15,
+      "title": "العمل والمهن",
+      "title_en": "Work & Jobs",
+      "theme_icon": "work_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0433",
+          "en": "Work",
+          "ar": "عمل",
+          "tts_text": "Work",
+          "visual": "",
+          "audio": "assets/audio/work.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0434",
+          "en": "Job",
+          "ar": "وظيفة",
+          "tts_text": "Job",
+          "visual": "",
+          "audio": "assets/audio/job.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0435",
+          "en": "Career",
+          "ar": "مهنة / مسيرة مهنية",
+          "tts_text": "Career",
+          "visual": "",
+          "audio": "assets/audio/career.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0436",
+          "en": "Employee",
+          "ar": "موظف",
+          "tts_text": "Employee",
+          "visual": "",
+          "audio": "assets/audio/employee.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0437",
+          "en": "Employer",
+          "ar": "صاحب العمل",
+          "tts_text": "Employer",
+          "visual": "",
+          "audio": "assets/audio/employer.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0438",
+          "en": "Boss",
+          "ar": "رئيس العمل",
+          "tts_text": "Boss",
+          "visual": "",
+          "audio": "assets/audio/boss.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0439",
+          "en": "Manager",
+          "ar": "مدير",
+          "tts_text": "Manager",
+          "visual": "",
+          "audio": "assets/audio/manager.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0440",
+          "en": "Colleague",
+          "ar": "زميل",
+          "tts_text": "Colleague",
+          "visual": "",
+          "audio": "assets/audio/colleague.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0441",
+          "en": "Team",
+          "ar": "فريق",
+          "tts_text": "Team",
+          "visual": "",
+          "audio": "assets/audio/team.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0442",
+          "en": "Office",
+          "ar": "مكتب",
+          "tts_text": "Office",
+          "visual": "",
+          "audio": "assets/audio/office.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0443",
+          "en": "Company",
+          "ar": "شركة",
+          "tts_text": "Company",
+          "visual": "",
+          "audio": "assets/audio/company.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0444",
+          "en": "Business",
+          "ar": "عمل تجاري",
+          "tts_text": "Business",
+          "visual": "",
+          "audio": "assets/audio/business.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0445",
+          "en": "Salary",
+          "ar": "راتب",
+          "tts_text": "Salary",
+          "visual": "",
+          "audio": "assets/audio/salary.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0446",
+          "en": "Wage",
+          "ar": "أجر",
+          "tts_text": "Wage",
+          "visual": "",
+          "audio": "assets/audio/wage.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0447",
+          "en": "Interview",
+          "ar": "مقابلة",
+          "tts_text": "Interview",
+          "visual": "",
+          "audio": "assets/audio/interview.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0448",
+          "en": "Application",
+          "ar": "طلب توظيف",
+          "tts_text": "Application",
+          "visual": "",
+          "audio": "assets/audio/application.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0449",
+          "en": "Experience",
+          "ar": "خبرة",
+          "tts_text": "Experience",
+          "visual": "",
+          "audio": "assets/audio/experience.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0450",
+          "en": "Full-time",
+          "ar": "دوام كامل",
+          "tts_text": "Full-time",
+          "visual": "",
+          "audio": "assets/audio/full_time.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0451",
+          "en": "Part-time",
+          "ar": "دوام جزئي",
+          "tts_text": "Part-time",
+          "visual": "",
+          "audio": "assets/audio/part_time.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0452",
+          "en": "Unemployed",
+          "ar": "عاطل عن العمل",
+          "tts_text": "Unemployed",
+          "visual": "",
+          "audio": "assets/audio/unemployed.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0453",
+          "en": "Retired",
+          "ar": "متقاعد",
+          "tts_text": "Retired",
+          "visual": "",
+          "audio": "assets/audio/retired.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0454",
+          "en": "Busy",
+          "ar": "مشغول",
+          "tts_text": "Busy",
+          "visual": "",
+          "audio": "assets/audio/busy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0455",
+          "en": "Free",
+          "ar": "متفرغ",
+          "tts_text": "Free",
+          "visual": "",
+          "audio": "assets/audio/free.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0456",
+          "en": "Professional",
+          "ar": "محترف",
+          "tts_text": "Professional",
+          "visual": "",
+          "audio": "assets/audio/professional.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0457",
+          "en": "Responsibility",
+          "ar": "مسؤولية",
+          "tts_text": "Responsibility",
+          "visual": "",
+          "audio": "assets/audio/responsibility.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0458",
+          "en": "Opportunity",
+          "ar": "فرصة",
+          "tts_text": "Opportunity",
+          "visual": "",
+          "audio": "assets/audio/opportunity.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0459",
+          "en": "Apply",
+          "ar": "يقدم طلباً",
+          "tts_text": "Apply",
+          "visual": "",
+          "audio": "assets/audio/apply.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0460",
+          "en": "Earn",
+          "ar": "يكسب",
+          "tts_text": "Earn",
+          "visual": "",
+          "audio": "assets/audio/earn.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0461",
+          "en": "Hire",
+          "ar": "يوظف",
+          "tts_text": "Hire",
+          "visual": "",
+          "audio": "assets/audio/hire.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0462",
+          "en": "Resign",
+          "ar": "يستقيل",
+          "tts_text": "Resign",
+          "visual": "",
+          "audio": "assets/audio/resign.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_feelings",
+      "order": 16,
+      "title": "المشاعر",
+      "title_en": "Feelings & Emotions",
+      "theme_icon": "heart_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0463",
+          "en": "Happy",
+          "ar": "سعيد",
+          "tts_text": "Happy",
+          "visual": "",
+          "audio": "assets/audio/happy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0464",
+          "en": "Sad",
+          "ar": "حزين",
+          "tts_text": "Sad",
+          "visual": "",
+          "audio": "assets/audio/sad.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0465",
+          "en": "Angry",
+          "ar": "غاضب",
+          "tts_text": "Angry",
+          "visual": "",
+          "audio": "assets/audio/angry.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0466",
+          "en": "Upset",
+          "ar": "منزعج",
+          "tts_text": "Upset",
+          "visual": "",
+          "audio": "assets/audio/upset.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0467",
+          "en": "Excited",
+          "ar": "متحمس",
+          "tts_text": "Excited",
+          "visual": "",
+          "audio": "assets/audio/excited.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0468",
+          "en": "Bored",
+          "ar": "يشعر بالملل",
+          "tts_text": "Bored",
+          "visual": "",
+          "audio": "assets/audio/bored.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0469",
+          "en": "Tired",
+          "ar": "متعب",
+          "tts_text": "Tired",
+          "visual": "",
+          "audio": "assets/audio/tired.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0470",
+          "en": "Exhausted",
+          "ar": "مرهق",
+          "tts_text": "Exhausted",
+          "visual": "",
+          "audio": "assets/audio/exhausted.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0471",
+          "en": "Worried",
+          "ar": "قلق",
+          "tts_text": "Worried",
+          "visual": "",
+          "audio": "assets/audio/worried.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0472",
+          "en": "Afraid",
+          "ar": "خائف",
+          "tts_text": "Afraid",
+          "visual": "",
+          "audio": "assets/audio/afraid.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0473",
+          "en": "Scared",
+          "ar": "مرعوب",
+          "tts_text": "Scared",
+          "visual": "",
+          "audio": "assets/audio/scared.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0474",
+          "en": "Shocked",
+          "ar": "مصدوم",
+          "tts_text": "Shocked",
+          "visual": "",
+          "audio": "assets/audio/shocked.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0475",
+          "en": "Disappointed",
+          "ar": "خائب الأمل",
+          "tts_text": "Disappointed",
+          "visual": "",
+          "audio": "assets/audio/disappointed.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0476",
+          "en": "Surprised",
+          "ar": "متفاجئ",
+          "tts_text": "Surprised",
+          "visual": "",
+          "audio": "assets/audio/surprised.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0477",
+          "en": "Confused",
+          "ar": "مرتبك",
+          "tts_text": "Confused",
+          "visual": "",
+          "audio": "assets/audio/confused.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0478",
+          "en": "Comfortable",
+          "ar": "مرتاح",
+          "tts_text": "Comfortable",
+          "visual": "",
+          "audio": "assets/audio/comfortable.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0479",
+          "en": "Uncomfortable",
+          "ar": "غير مرتاح",
+          "tts_text": "Uncomfortable",
+          "visual": "",
+          "audio": "assets/audio/uncomfortable.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0480",
+          "en": "Calm",
+          "ar": "هادئ",
+          "tts_text": "Calm",
+          "visual": "",
+          "audio": "assets/audio/calm.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0481",
+          "en": "Relaxed",
+          "ar": "مسترخٍ",
+          "tts_text": "Relaxed",
+          "visual": "",
+          "audio": "assets/audio/relaxed.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0482",
+          "en": "Stressed",
+          "ar": "مضغوط",
+          "tts_text": "Stressed",
+          "visual": "",
+          "audio": "assets/audio/stressed.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0483",
+          "en": "Hopeful",
+          "ar": "متفائل",
+          "tts_text": "Hopeful",
+          "visual": "",
+          "audio": "assets/audio/hopeful.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0484",
+          "en": "Proud",
+          "ar": "فخور",
+          "tts_text": "Proud",
+          "visual": "",
+          "audio": "assets/audio/proud.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0485",
+          "en": "Jealous",
+          "ar": "غيور",
+          "tts_text": "Jealous",
+          "visual": "",
+          "audio": "assets/audio/jealous.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0486",
+          "en": "Ashamed",
+          "ar": "خجلان",
+          "tts_text": "Ashamed",
+          "visual": "",
+          "audio": "assets/audio/ashamed.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0487",
+          "en": "Interested",
+          "ar": "مهتم",
+          "tts_text": "Interested",
+          "visual": "",
+          "audio": "assets/audio/interested.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0488",
+          "en": "Curious",
+          "ar": "فضولي",
+          "tts_text": "Curious",
+          "visual": "",
+          "audio": "assets/audio/curious.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0489",
+          "en": "Love",
+          "ar": "حب",
+          "tts_text": "Love",
+          "visual": "",
+          "audio": "assets/audio/love.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0490",
+          "en": "Hate",
+          "ar": "كره",
+          "tts_text": "Hate",
+          "visual": "",
+          "audio": "assets/audio/hate.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0491",
+          "en": "Enjoy",
+          "ar": "يستمتع",
+          "tts_text": "Enjoy",
+          "visual": "",
+          "audio": "assets/audio/enjoy.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0492",
+          "en": "Feel",
+          "ar": "يشعر",
+          "tts_text": "Feel",
+          "visual": "",
+          "audio": "assets/audio/feel.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_hobbies",
+      "order": 17,
+      "title": "الهوايات ووقت الفراغ",
+      "title_en": "Hobbies & Free Time",
+      "theme_icon": "hobby_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0493",
+          "en": "Hobby",
+          "ar": "هواية",
+          "tts_text": "Hobby",
+          "visual": "",
+          "audio": "assets/audio/hobby.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0494",
+          "en": "Free time",
+          "ar": "وقت الفراغ",
+          "tts_text": "Free time",
+          "visual": "",
+          "audio": "assets/audio/free_time.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0495",
+          "en": "Activity",
+          "ar": "نشاط",
+          "tts_text": "Activity",
+          "visual": "",
+          "audio": "assets/audio/activity.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0496",
+          "en": "Photography",
+          "ar": "التصوير",
+          "tts_text": "Photography",
+          "visual": "",
+          "audio": "assets/audio/photography.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0497",
+          "en": "Drawing",
+          "ar": "الرسم",
+          "tts_text": "Drawing",
+          "visual": "",
+          "audio": "assets/audio/drawing.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0498",
+          "en": "Painting",
+          "ar": "التلوين / الرسم",
+          "tts_text": "Painting",
+          "visual": "",
+          "audio": "assets/audio/painting.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0499",
+          "en": "Reading",
+          "ar": "القراءة",
+          "tts_text": "Reading",
+          "visual": "",
+          "audio": "assets/audio/reading.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0500",
+          "en": "Writing",
+          "ar": "الكتابة",
+          "tts_text": "Writing",
+          "visual": "",
+          "audio": "assets/audio/writing.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0501",
+          "en": "Dancing",
+          "ar": "الرقص",
+          "tts_text": "Dancing",
+          "visual": "",
+          "audio": "assets/audio/dancing.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0502",
+          "en": "Singing",
+          "ar": "الغناء",
+          "tts_text": "Singing",
+          "visual": "",
+          "audio": "assets/audio/singing.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0503",
+          "en": "Cooking",
+          "ar": "الطبخ",
+          "tts_text": "Cooking",
+          "visual": "",
+          "audio": "assets/audio/cooking.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0504",
+          "en": "Gardening",
+          "ar": "البستنة",
+          "tts_text": "Gardening",
+          "visual": "",
+          "audio": "assets/audio/gardening.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0505",
+          "en": "Camping",
+          "ar": "التخييم",
+          "tts_text": "Camping",
+          "visual": "",
+          "audio": "assets/audio/camping.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0506",
+          "en": "Fishing",
+          "ar": "صيد السمك",
+          "tts_text": "Fishing",
+          "visual": "",
+          "audio": "assets/audio/fishing.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0507",
+          "en": "Swimming",
+          "ar": "السباحة",
+          "tts_text": "Swimming",
+          "visual": "",
+          "audio": "assets/audio/swimming.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0508",
+          "en": "Hiking",
+          "ar": "المشي في الطبيعة",
+          "tts_text": "Hiking",
+          "visual": "",
+          "audio": "assets/audio/hiking.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0509",
+          "en": "Collect",
+          "ar": "يجمع",
+          "tts_text": "Collect",
+          "visual": "",
+          "audio": "assets/audio/collect.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0510",
+          "en": "Create",
+          "ar": "يصنع / يبتكر",
+          "tts_text": "Create",
+          "visual": "",
+          "audio": "assets/audio/create.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0511",
+          "en": "Play",
+          "ar": "يلعب",
+          "tts_text": "Play",
+          "visual": "",
+          "audio": "assets/audio/play.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0512",
+          "en": "Watch",
+          "ar": "يشاهد",
+          "tts_text": "Watch",
+          "visual": "",
+          "audio": "assets/audio/watch.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0513",
+          "en": "Listen",
+          "ar": "يستمع",
+          "tts_text": "Listen",
+          "visual": "",
+          "audio": "assets/audio/listen.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0514",
+          "en": "Join",
+          "ar": "ينضم",
+          "tts_text": "Join",
+          "visual": "",
+          "audio": "assets/audio/join.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0515",
+          "en": "Spend time",
+          "ar": "يقضي وقتاً",
+          "tts_text": "Spend time",
+          "visual": "",
+          "audio": "assets/audio/spend_time.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0516",
+          "en": "Enjoy yourself",
+          "ar": "يستمتع",
+          "tts_text": "Enjoy yourself",
+          "visual": "",
+          "audio": "assets/audio/enjoy_yourself.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0517",
+          "en": "Fun",
+          "ar": "متعة",
+          "tts_text": "Fun",
+          "visual": "",
+          "audio": "assets/audio/fun.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0518",
+          "en": "Competition",
+          "ar": "منافسة",
+          "tts_text": "Competition",
+          "visual": "",
+          "audio": "assets/audio/competition.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0519",
+          "en": "Game",
+          "ar": "لعبة",
+          "tts_text": "Game",
+          "visual": "",
+          "audio": "assets/audio/game.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0520",
+          "en": "Team",
+          "ar": "فريق",
+          "tts_text": "Team",
+          "visual": "",
+          "audio": "assets/audio/team.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0521",
+          "en": "Winner",
+          "ar": "فائز",
+          "tts_text": "Winner",
+          "visual": "",
+          "audio": "assets/audio/winner.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0522",
+          "en": "Prize",
+          "ar": "جائزة",
+          "tts_text": "Prize",
+          "visual": "",
+          "audio": "assets/audio/prize.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "a2_verbs",
+      "order": 18,
+      "title": "الأفعال الشائعة",
+      "title_en": "Common Verbs",
+      "theme_icon": "bolt_3d",
+      "words": [
+        {
+          "id": "a2_speaking_pack_0523",
+          "en": "Bring",
+          "ar": "يحضر",
+          "tts_text": "Bring",
+          "visual": "",
+          "audio": "assets/audio/bring.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0524",
+          "en": "Build",
+          "ar": "يبني",
+          "tts_text": "Build",
+          "visual": "",
+          "audio": "assets/audio/build.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0525",
+          "en": "Carry",
+          "ar": "يحمل",
+          "tts_text": "Carry",
+          "visual": "",
+          "audio": "assets/audio/carry.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0526",
+          "en": "Catch",
+          "ar": "يمسك",
+          "tts_text": "Catch",
+          "visual": "",
+          "audio": "assets/audio/catch.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0527",
+          "en": "Celebrate",
+          "ar": "يحتفل",
+          "tts_text": "Celebrate",
+          "visual": "",
+          "audio": "assets/audio/celebrate.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0528",
+          "en": "Check",
+          "ar": "يفحص",
+          "tts_text": "Check",
+          "visual": "",
+          "audio": "assets/audio/check.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0529",
+          "en": "Collect",
+          "ar": "يجمع",
+          "tts_text": "Collect",
+          "visual": "",
+          "audio": "assets/audio/collect.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0530",
+          "en": "Compare",
+          "ar": "يقارن",
+          "tts_text": "Compare",
+          "visual": "",
+          "audio": "assets/audio/compare.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0531",
+          "en": "Complain",
+          "ar": "يشتكي",
+          "tts_text": "Complain",
+          "visual": "",
+          "audio": "assets/audio/complain.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0532",
+          "en": "Complete",
+          "ar": "يكمل",
+          "tts_text": "Complete",
+          "visual": "",
+          "audio": "assets/audio/complete.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0533",
+          "en": "Cost",
+          "ar": "يكلف",
+          "tts_text": "Cost",
+          "visual": "",
+          "audio": "assets/audio/cost.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0534",
+          "en": "Discover",
+          "ar": "يكتشف",
+          "tts_text": "Discover",
+          "visual": "",
+          "audio": "assets/audio/discover.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0535",
+          "en": "Dream",
+          "ar": "يحلم",
+          "tts_text": "Dream",
+          "visual": "",
+          "audio": "assets/audio/dream.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0536",
+          "en": "Drop",
+          "ar": "يسقط",
+          "tts_text": "Drop",
+          "visual": "",
+          "audio": "assets/audio/drop.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0537",
+          "en": "Expect",
+          "ar": "يتوقع",
+          "tts_text": "Expect",
+          "visual": "",
+          "audio": "assets/audio/expect.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0538",
+          "en": "Explain",
+          "ar": "يشرح",
+          "tts_text": "Explain",
+          "visual": "",
+          "audio": "assets/audio/explain.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0539",
+          "en": "Fix",
+          "ar": "يصلح",
+          "tts_text": "Fix",
+          "visual": "",
+          "audio": "assets/audio/fix.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0540",
+          "en": "Guess",
+          "ar": "يخمن",
+          "tts_text": "Guess",
+          "visual": "",
+          "audio": "assets/audio/guess.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0541",
+          "en": "Keep",
+          "ar": "يحتفظ",
+          "tts_text": "Keep",
+          "visual": "",
+          "audio": "assets/audio/keep.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0542",
+          "en": "Lose",
+          "ar": "يخسر / يفقد",
+          "tts_text": "Lose",
+          "visual": "",
+          "audio": "assets/audio/lose.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0543",
+          "en": "Manage",
+          "ar": "يتمكن من / يدير",
+          "tts_text": "Manage",
+          "visual": "",
+          "audio": "assets/audio/manage.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0544",
+          "en": "Notice",
+          "ar": "يلاحظ",
+          "tts_text": "Notice",
+          "visual": "",
+          "audio": "assets/audio/notice.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0545",
+          "en": "Offer",
+          "ar": "يعرض",
+          "tts_text": "Offer",
+          "visual": "",
+          "audio": "assets/audio/offer.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0546",
+          "en": "Order",
+          "ar": "يطلب",
+          "tts_text": "Order",
+          "visual": "",
+          "audio": "assets/audio/order.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0547",
+          "en": "Prepare",
+          "ar": "يحضّر",
+          "tts_text": "Prepare",
+          "visual": "",
+          "audio": "assets/audio/prepare.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0548",
+          "en": "Receive",
+          "ar": "يستلم",
+          "tts_text": "Receive",
+          "visual": "",
+          "audio": "assets/audio/receive.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0549",
+          "en": "Recognize",
+          "ar": "يتعرف",
+          "tts_text": "Recognize",
+          "visual": "",
+          "audio": "assets/audio/recognize.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0550",
+          "en": "Reduce",
+          "ar": "يقلل",
+          "tts_text": "Reduce",
+          "visual": "",
+          "audio": "assets/audio/reduce.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0551",
+          "en": "Share",
+          "ar": "يشارك",
+          "tts_text": "Share",
+          "visual": "",
+          "audio": "assets/audio/share.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0552",
+          "en": "Suggest",
+          "ar": "يقترح",
+          "tts_text": "Suggest",
+          "visual": "",
+          "audio": "assets/audio/suggest.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0553",
+          "en": "Travel",
+          "ar": "يسافر",
+          "tts_text": "Travel",
+          "visual": "",
+          "audio": "assets/audio/travel.mp3"
+        },
+        {
+          "id": "a2_speaking_pack_0554",
+          "en": "Worry",
+          "ar": "يقلق",
+          "tts_text": "Worry",
+          "visual": "",
+          "audio": "assets/audio/worry.mp3"
+        }
+      ]
+    }
+  ]
+}

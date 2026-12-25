@@ -1,0 +1,72 @@
+{
+  "_comment": "Per-car orientation (yaw_deg applied BEFORE normalization, wheel extraction & brake light tagging so rear faces +Z and front faces -Z), optional scale_mul, and optional paint_hex overrides.",
+  "car_qq": {
+    "yaw_deg": 180,
+    "paint_hex": "#98CEDC"
+  },
+  "car_elantra_2005": {
+    "yaw_deg": 152.12,
+    "paint_hex": "#8C232B"
+  },
+  "car_volvo_240": {
+    "yaw_deg": 180,
+    "paint_hex": "#9C9688"
+  },
+  "car_sunny": {
+    "yaw_deg": 180,
+    "paint_hex": "#E2DFD5"
+  },
+  "car_optra": {
+    "yaw_deg": 180,
+    "paint_hex": "#2B69B5"
+  },
+  "car_sonata": {
+    "yaw_deg": 0,
+    "paint_hex": "#6CA6CD"
+  },
+  "car_cherokee": {
+    "yaw_deg": 180,
+    "paint_hex": "#5C6B32"
+  },
+  "car_tucson_2016": {
+    "yaw_deg": 0,
+    "paint_hex": "#F2F4F7"
+  },
+  "car_hilux": {
+    "yaw_deg": 0,
+    "paint_hex": "#F7F7F7"
+  },
+  "car_sorento": {
+    "yaw_deg": 0,
+    "paint_hex": "#1E2126"
+  },
+  "car_charger": {
+    "yaw_deg": 180,
+    "paint_hex": "#E02828"
+  },
+  "car_byd_seal": {
+    "yaw_deg": 180,
+    "paint_hex": "#4BC0E8"
+  },
+  "car_land_cruiser": {
+    "yaw_deg": 180,
+    "paint_hex": "#F5F2EA"
+  },
+  "npc_elantra_taxi": {
+    "yaw_deg": 180,
+    "paint_hex": "#F5B818",
+    "taxi_beacon": true
+  },
+  "npc_saipa": {
+    "yaw_deg": 180,
+    "paint_hex": "#F4F4F4"
+  },
+  "npc_peugeot_405": {
+    "yaw_deg": 180,
+    "paint_hex": "#B8B2A4"
+  },
+  "npc_sportage": {
+    "yaw_deg": 0,
+    "paint_hex": "#E06A24"
+  }
+}

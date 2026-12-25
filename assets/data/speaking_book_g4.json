@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "pack_id": "speaking_book_g4",
+  "title": "كتاب السبيكنك — الرابع الابتدائي",
+  "subtitle": "مفردات وعبارات كتاب المحادثة (الفصل الأول)",
+  "age_mode": "standard",
+  "icon": "mic_3d",
+  "accent_color": "#8B5CF6",
+  "is_builtin": true,
+  "total_words": 31,
+  "units": [
+    {
+      "unit_id": "spk_ch1_l1",
+      "order": 1,
+      "title": "سبيكنك 1 — التحية والتعارف (Greetings)",
+      "title_en": "Lesson 1: Greetings",
+      "theme_icon": "hero_3d",
+      "words": [
+        {
+          "id": "speaking_book_g4_0001",
+          "en": "Hello",
+          "ar": "مرحباً",
+          "tts_text": "Hello",
+          "visual": "",
+          "audio": "assets/audio/hello.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0002",
+          "en": "Good morning",
+          "ar": "صباح الخير",
+          "tts_text": "Good morning",
+          "visual": "",
+          "audio": "assets/audio/good_morning.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0003",
+          "en": "Name",
+          "ar": "اسم",
+          "tts_text": "Name",
+          "visual": "",
+          "audio": "assets/audio/name.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0004",
+          "en": "Nice to meet you",
+          "ar": "سعيد بلقائك",
+          "tts_text": "Nice to meet you",
+          "visual": "",
+          "audio": "assets/audio/nice_to_meet_you.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0005",
+          "en": "How are you?",
+          "ar": "كيف حالك؟",
+          "tts_text": "How are you?",
+          "visual": "",
+          "audio": "assets/audio/how_are_you.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0006",
+          "en": "Fine",
+          "ar": "بخير",
+          "tts_text": "Fine",
+          "visual": "",
+          "audio": "assets/audio/fine.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0007",
+          "en": "Great",
+          "ar": "رائع / ممتاز",
+          "tts_text": "Great",
+          "visual": "",
+          "audio": "assets/audio/great.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0008",
+          "en": "How old",
+          "ar": "كم العمر",
+          "tts_text": "How old",
+          "visual": "",
+          "audio": "assets/audio/how_old.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0009",
+          "en": "Grade",
+          "ar": "صف دراسي",
+          "tts_text": "Grade",
+          "visual": "",
+          "audio": "assets/audio/grade.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0010",
+          "en": "Welcome",
+          "ar": "أهلاً وسهلاً",
+          "tts_text": "Welcome",
+          "visual": "",
+          "audio": "assets/audio/welcome.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0011",
+          "en": "My name is",
+          "ar": "اسمي هو",
+          "tts_text": "My name is",
+          "visual": "",
+          "audio": "assets/audio/my_name_is.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0012",
+          "en": "I am happy to be here",
+          "ar": "أنا سعيد بوجودي هنا",
+          "tts_text": "I am happy to be here",
+          "visual": "",
+          "audio": "assets/audio/i_am_happy_to_be_here.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0013",
+          "en": "Which class are you in?",
+          "ar": "في أي صف أنت؟",
+          "tts_text": "Which class are you in?",
+          "visual": "",
+          "audio": "assets/audio/which_class_are_you_in.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0014",
+          "en": "Where do you live?",
+          "ar": "أين تسكن؟",
+          "tts_text": "Where do you live?",
+          "visual": "",
+          "audio": "assets/audio/where_do_you_live.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "spk_ch1_l2",
+      "order": 2,
+      "title": "سبيكنك 2 — عائلتي وأصدقائي (My Family)",
+      "title_en": "Lesson 2: Family & Friends",
+      "theme_icon": "family_3d",
+      "words": [
+        {
+          "id": "speaking_book_g4_0015",
+          "en": "Family",
+          "ar": "عائلة",
+          "tts_text": "Family",
+          "visual": "",
+          "audio": "assets/audio/family.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0016",
+          "en": "Parents",
+          "ar": "الوالدان",
+          "tts_text": "Parents",
+          "visual": "",
+          "audio": "assets/audio/parents.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0017",
+          "en": "Brother",
+          "ar": "أخ",
+          "tts_text": "Brother",
+          "visual": "",
+          "audio": "assets/audio/brother.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0018",
+          "en": "Small",
+          "ar": "صغير",
+          "tts_text": "Small",
+          "visual": "",
+          "audio": "assets/audio/small.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0019",
+          "en": "Funny",
+          "ar": "مضحك",
+          "tts_text": "Funny",
+          "visual": "",
+          "audio": "assets/audio/funny.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0020",
+          "en": "Active",
+          "ar": "نشيط",
+          "tts_text": "Active",
+          "visual": "",
+          "audio": "assets/audio/active.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0021",
+          "en": "Tidy",
+          "ar": "يرتب",
+          "tts_text": "Tidy",
+          "visual": "",
+          "audio": "assets/audio/tidy.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0022",
+          "en": "Set the table",
+          "ar": "يجهز المائدة",
+          "tts_text": "Set the table",
+          "visual": "",
+          "audio": "assets/audio/set_the_table.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0023",
+          "en": "Helpful",
+          "ar": "متعاون",
+          "tts_text": "Helpful",
+          "visual": "",
+          "audio": "assets/audio/helpful.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0024",
+          "en": "Cheerful",
+          "ar": "مرح",
+          "tts_text": "Cheerful",
+          "visual": "",
+          "audio": "assets/audio/cheerful.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0025",
+          "en": "Together",
+          "ar": "معاً",
+          "tts_text": "Together",
+          "visual": "",
+          "audio": "assets/audio/together.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0026",
+          "en": "Problem",
+          "ar": "مشكلة",
+          "tts_text": "Problem",
+          "visual": "",
+          "audio": "assets/audio/problem.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0027",
+          "en": "I live with",
+          "ar": "أعيش مع",
+          "tts_text": "I live with",
+          "visual": "",
+          "audio": "assets/audio/i_live_with.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0028",
+          "en": "Best friend",
+          "ar": "أعز صديق",
+          "tts_text": "Best friend",
+          "visual": "",
+          "audio": "assets/audio/best_friend.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0029",
+          "en": "Spend time",
+          "ar": "يقضي وقتاً",
+          "tts_text": "Spend time",
+          "visual": "",
+          "audio": "assets/audio/spend_time.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0030",
+          "en": "Important",
+          "ar": "مهم",
+          "tts_text": "Important",
+          "visual": "",
+          "audio": "assets/audio/important.mp3"
+        },
+        {
+          "id": "speaking_book_g4_0031",
+          "en": "Honest",
+          "ar": "صادق",
+          "tts_text": "Honest",
+          "visual": "",
+          "audio": "assets/audio/honest.mp3"
+        }
+      ]
+    }
+  ]
+}

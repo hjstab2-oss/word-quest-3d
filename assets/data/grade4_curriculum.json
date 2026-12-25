@@ -1,0 +1,3100 @@
+{
+  "schema_version": 2,
+  "pack_id": "grade4_curriculum",
+  "title": "منهج الصف الرابع الابتدائي",
+  "subtitle": "English for Iraq — الكتاب الكامل (Units 1 to 7)",
+  "age_mode": "standard",
+  "icon": "book_3d",
+  "accent_color": "#2563EB",
+  "is_builtin": true,
+  "total_words": 378,
+  "units": [
+    {
+      "unit_id": "g4_u1",
+      "order": 1,
+      "title": "الوحدة الأولى — الحياة المدرسية (Unit 1)",
+      "title_en": "Unit 1: School life",
+      "theme_icon": "school_3d",
+      "words": [
+        {
+          "id": "grade4_curriculum_0001",
+          "en": "a lot of / lots of",
+          "ar": "الكثير من / كثير من",
+          "tts_text": "a lot of",
+          "visual": "",
+          "audio": "assets/audio/a_lot_of.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0002",
+          "en": "after",
+          "ar": "بعد",
+          "tts_text": "after",
+          "visual": "",
+          "audio": "assets/audio/after.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0003",
+          "en": "along",
+          "ar": "على طول",
+          "tts_text": "along",
+          "visual": "",
+          "audio": "assets/audio/along.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0004",
+          "en": "around",
+          "ar": "حول",
+          "tts_text": "around",
+          "visual": "",
+          "audio": "assets/audio/around.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0005",
+          "en": "balance",
+          "ar": "يتوازن، ميزان",
+          "tts_text": "balance",
+          "visual": "",
+          "audio": "assets/audio/balance.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0006",
+          "en": "bars",
+          "ar": "حواجز، قضبان",
+          "tts_text": "bars",
+          "visual": "",
+          "audio": "assets/audio/bars.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0007",
+          "en": "best",
+          "ar": "الأفضل",
+          "tts_text": "best",
+          "visual": "",
+          "audio": "assets/audio/best.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0008",
+          "en": "big",
+          "ar": "كبير",
+          "tts_text": "big",
+          "visual": "",
+          "audio": "assets/audio/big.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0009",
+          "en": "both",
+          "ar": "كلاهما",
+          "tts_text": "both",
+          "visual": "",
+          "audio": "assets/audio/both.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0010",
+          "en": "bottle",
+          "ar": "زجاجة",
+          "tts_text": "bottle",
+          "visual": "",
+          "audio": "assets/audio/bottle.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0011",
+          "en": "clever",
+          "ar": "ماهر، بارع",
+          "tts_text": "clever",
+          "visual": "",
+          "audio": "assets/audio/clever.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0012",
+          "en": "climb",
+          "ar": "يتسلق",
+          "tts_text": "climb",
+          "visual": "",
+          "audio": "assets/audio/climb.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0013",
+          "en": "crawling",
+          "ar": "يزحف",
+          "tts_text": "crawling",
+          "visual": "",
+          "audio": "assets/audio/crawling.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0014",
+          "en": "down",
+          "ar": "أسفل",
+          "tts_text": "down",
+          "visual": "",
+          "audio": "assets/audio/down.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0015",
+          "en": "drop litter",
+          "ar": "يرمي القمامة",
+          "tts_text": "drop litter",
+          "visual": "",
+          "audio": "assets/audio/drop_litter.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0016",
+          "en": "fast",
+          "ar": "سريع",
+          "tts_text": "fast",
+          "visual": "",
+          "audio": "assets/audio/fast.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0017",
+          "en": "favourite",
+          "ar": "المفضّل",
+          "tts_text": "favourite",
+          "visual": "",
+          "audio": "assets/audio/favourite.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0018",
+          "en": "free",
+          "ar": "حر",
+          "tts_text": "free",
+          "visual": "",
+          "audio": "assets/audio/free.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0019",
+          "en": "grade",
+          "ar": "مرحلة / صف",
+          "tts_text": "grade",
+          "visual": "",
+          "audio": "assets/audio/grade.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0020",
+          "en": "great",
+          "ar": "عظيم",
+          "tts_text": "great",
+          "visual": "",
+          "audio": "assets/audio/great.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0021",
+          "en": "help",
+          "ar": "يساعد",
+          "tts_text": "help",
+          "visual": "",
+          "audio": "assets/audio/help.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0022",
+          "en": "hide",
+          "ar": "يختبئ",
+          "tts_text": "hide",
+          "visual": "",
+          "audio": "assets/audio/hide.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0023",
+          "en": "hold",
+          "ar": "يمسك",
+          "tts_text": "hold",
+          "visual": "",
+          "audio": "assets/audio/hold.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0024",
+          "en": "knees",
+          "ar": "ركبتان",
+          "tts_text": "knees",
+          "visual": "",
+          "audio": "assets/audio/knees.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0025",
+          "en": "ladder",
+          "ar": "سلّم",
+          "tts_text": "ladder",
+          "visual": "",
+          "audio": "assets/audio/ladder.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0026",
+          "en": "last",
+          "ar": "الأخير",
+          "tts_text": "last",
+          "visual": "",
+          "audio": "assets/audio/last.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0027",
+          "en": "live with",
+          "ar": "يعيش مع",
+          "tts_text": "live with",
+          "visual": "",
+          "audio": "assets/audio/live_with.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0028",
+          "en": "long",
+          "ar": "طويل",
+          "tts_text": "long",
+          "visual": "",
+          "audio": "assets/audio/long.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0029",
+          "en": "middle",
+          "ar": "وسط",
+          "tts_text": "middle",
+          "visual": "",
+          "audio": "assets/audio/middle.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0030",
+          "en": "old",
+          "ar": "قديم / كبير السن",
+          "tts_text": "old",
+          "visual": "",
+          "audio": "assets/audio/old.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0031",
+          "en": "playground",
+          "ar": "ملعب",
+          "tts_text": "playground",
+          "visual": "",
+          "audio": "assets/audio/playground.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0032",
+          "en": "push",
+          "ar": "يدفع",
+          "tts_text": "push",
+          "visual": "",
+          "audio": "assets/audio/push.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0033",
+          "en": "rubbish",
+          "ar": "قمامة",
+          "tts_text": "rubbish",
+          "visual": "",
+          "audio": "assets/audio/rubbish.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0034",
+          "en": "rule",
+          "ar": "قاعدة، قانون، يحكم",
+          "tts_text": "rule",
+          "visual": "",
+          "audio": "assets/audio/rule.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0035",
+          "en": "run",
+          "ar": "يركض",
+          "tts_text": "run",
+          "visual": "",
+          "audio": "assets/audio/run.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0036",
+          "en": "scarf",
+          "ar": "وشاح",
+          "tts_text": "scarf",
+          "visual": "",
+          "audio": "assets/audio/scarf.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0037",
+          "en": "short",
+          "ar": "قصير",
+          "tts_text": "short",
+          "visual": "",
+          "audio": "assets/audio/short.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0038",
+          "en": "small",
+          "ar": "صغير",
+          "tts_text": "small",
+          "visual": "",
+          "audio": "assets/audio/small.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0039",
+          "en": "spin",
+          "ar": "يدور بسرعة",
+          "tts_text": "spin",
+          "visual": "",
+          "audio": "assets/audio/spin.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0040",
+          "en": "stand",
+          "ar": "يقف",
+          "tts_text": "stand",
+          "visual": "",
+          "audio": "assets/audio/stand.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0041",
+          "en": "start",
+          "ar": "يبدأ",
+          "tts_text": "start",
+          "visual": "",
+          "audio": "assets/audio/start.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0042",
+          "en": "sweeping",
+          "ar": "يكنس",
+          "tts_text": "sweeping",
+          "visual": "",
+          "audio": "assets/audio/sweeping.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0043",
+          "en": "sweets",
+          "ar": "حلويات",
+          "tts_text": "sweets",
+          "visual": "",
+          "audio": "assets/audio/sweets.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0044",
+          "en": "tall",
+          "ar": "طويل (للأشخاص)",
+          "tts_text": "tall",
+          "visual": "",
+          "audio": "assets/audio/tall.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0045",
+          "en": "through",
+          "ar": "من خلال",
+          "tts_text": "through",
+          "visual": "",
+          "audio": "assets/audio/through.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0046",
+          "en": "timetable",
+          "ar": "جدول مواعيد",
+          "tts_text": "timetable",
+          "visual": "",
+          "audio": "assets/audio/timetable.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0047",
+          "en": "together",
+          "ar": "سوية",
+          "tts_text": "together",
+          "visual": "",
+          "audio": "assets/audio/together.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0048",
+          "en": "tomorrow",
+          "ar": "غداً",
+          "tts_text": "tomorrow",
+          "visual": "",
+          "audio": "assets/audio/tomorrow.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0049",
+          "en": "top",
+          "ar": "قمة",
+          "tts_text": "top",
+          "visual": "",
+          "audio": "assets/audio/top.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0050",
+          "en": "toy bear",
+          "ar": "دب لعبة",
+          "tts_text": "toy bear",
+          "visual": "",
+          "audio": "assets/audio/toy_bear.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0051",
+          "en": "trainers",
+          "ar": "حذاء الرياضة",
+          "tts_text": "trainers",
+          "visual": "",
+          "audio": "assets/audio/trainers.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0052",
+          "en": "tunnel",
+          "ar": "نفق",
+          "tts_text": "tunnel",
+          "visual": "",
+          "audio": "assets/audio/tunnel.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0053",
+          "en": "uniform",
+          "ar": "زي موحد",
+          "tts_text": "uniform",
+          "visual": "",
+          "audio": "assets/audio/uniform.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0054",
+          "en": "walk",
+          "ar": "يمشي",
+          "tts_text": "walk",
+          "visual": "",
+          "audio": "assets/audio/walk.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0055",
+          "en": "whose",
+          "ar": "لمن",
+          "tts_text": "whose",
+          "visual": "",
+          "audio": "assets/audio/whose.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0056",
+          "en": "young",
+          "ar": "صغير السن، ناشئ",
+          "tts_text": "young",
+          "visual": "",
+          "audio": "assets/audio/young.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0057",
+          "en": "swing",
+          "ar": "أرجوحة",
+          "tts_text": "swing",
+          "visual": "",
+          "audio": "assets/audio/swing.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0058",
+          "en": "slide",
+          "ar": "زحليقة",
+          "tts_text": "slide",
+          "visual": "",
+          "audio": "assets/audio/slide.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0059",
+          "en": "roundabout",
+          "ar": "دوّارة الملعب",
+          "tts_text": "roundabout",
+          "visual": "",
+          "audio": "assets/audio/roundabout.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0060",
+          "en": "up",
+          "ar": "أعلى",
+          "tts_text": "up",
+          "visual": "",
+          "audio": "assets/audio/up.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0061",
+          "en": "bigger",
+          "ar": "أكبر",
+          "tts_text": "bigger",
+          "visual": "",
+          "audio": "assets/audio/bigger.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0062",
+          "en": "smaller",
+          "ar": "أصغر",
+          "tts_text": "smaller",
+          "visual": "",
+          "audio": "assets/audio/smaller.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0063",
+          "en": "taller",
+          "ar": "أطول (للأشخاص)",
+          "tts_text": "taller",
+          "visual": "",
+          "audio": "assets/audio/taller.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0064",
+          "en": "shorter",
+          "ar": "أقصر",
+          "tts_text": "shorter",
+          "visual": "",
+          "audio": "assets/audio/shorter.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0065",
+          "en": "older",
+          "ar": "أكبر سناً",
+          "tts_text": "older",
+          "visual": "",
+          "audio": "assets/audio/older.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0066",
+          "en": "younger",
+          "ar": "أصغر سناً",
+          "tts_text": "younger",
+          "visual": "",
+          "audio": "assets/audio/younger.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0067",
+          "en": "longer",
+          "ar": "أطول",
+          "tts_text": "longer",
+          "visual": "",
+          "audio": "assets/audio/longer.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0068",
+          "en": "first",
+          "ar": "أولاً / الأول",
+          "tts_text": "first",
+          "visual": "",
+          "audio": "assets/audio/first.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0069",
+          "en": "then",
+          "ar": "ثم",
+          "tts_text": "then",
+          "visual": "",
+          "audio": "assets/audio/then.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0070",
+          "en": "after that",
+          "ar": "بعد ذلك",
+          "tts_text": "after that",
+          "visual": "",
+          "audio": "assets/audio/after_that.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0071",
+          "en": "finally",
+          "ar": "أخيراً",
+          "tts_text": "finally",
+          "visual": "",
+          "audio": "assets/audio/finally.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0072",
+          "en": "classroom",
+          "ar": "غرفة الصف",
+          "tts_text": "classroom",
+          "visual": "",
+          "audio": "assets/audio/classroom.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0073",
+          "en": "school bag",
+          "ar": "حقيبة مدرسية",
+          "tts_text": "school bag",
+          "visual": "",
+          "audio": "assets/audio/school_bag.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0074",
+          "en": "notebook",
+          "ar": "دفتر",
+          "tts_text": "notebook",
+          "visual": "",
+          "audio": "assets/audio/notebook.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0075",
+          "en": "crayon",
+          "ar": "قلم تلوين شمعي",
+          "tts_text": "crayon",
+          "visual": "",
+          "audio": "assets/audio/crayon.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0076",
+          "en": "rubber",
+          "ar": "ممحاة",
+          "tts_text": "rubber",
+          "visual": "",
+          "audio": "assets/audio/rubber.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0077",
+          "en": "ruler",
+          "ar": "مسطرة",
+          "tts_text": "ruler",
+          "visual": "",
+          "audio": "assets/audio/ruler.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0078",
+          "en": "pencil case",
+          "ar": "مقلمة",
+          "tts_text": "pencil case",
+          "visual": "",
+          "audio": "assets/audio/pencil_case.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0079",
+          "en": "sandwich",
+          "ar": "شطيرة",
+          "tts_text": "sandwich",
+          "visual": "",
+          "audio": "assets/audio/sandwich.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0080",
+          "en": "dates",
+          "ar": "تمر",
+          "tts_text": "dates",
+          "visual": "",
+          "audio": "assets/audio/dates.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0081",
+          "en": "socks",
+          "ar": "جوارب",
+          "tts_text": "socks",
+          "visual": "",
+          "audio": "assets/audio/socks.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0082",
+          "en": "be late",
+          "ar": "يتأخر",
+          "tts_text": "be late",
+          "visual": "",
+          "audio": "assets/audio/be_late.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0083",
+          "en": "answer",
+          "ar": "يجيب",
+          "tts_text": "answer",
+          "visual": "",
+          "audio": "assets/audio/answer.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0084",
+          "en": "ask",
+          "ar": "يسأل",
+          "tts_text": "ask",
+          "visual": "",
+          "audio": "assets/audio/ask.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0085",
+          "en": "shout",
+          "ar": "يصيح",
+          "tts_text": "shout",
+          "visual": "",
+          "audio": "assets/audio/shout.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "g4_u2",
+      "order": 2,
+      "title": "الوحدة الثانية — عالمنا (Unit 2)",
+      "title_en": "Unit 2: Our world",
+      "theme_icon": "globe_3d",
+      "words": [
+        {
+          "id": "grade4_curriculum_0086",
+          "en": "capital",
+          "ar": "عاصمة",
+          "tts_text": "capital",
+          "visual": "",
+          "audio": "assets/audio/capital.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0087",
+          "en": "chewing",
+          "ar": "يمضغ، يلوك",
+          "tts_text": "chewing",
+          "visual": "",
+          "audio": "assets/audio/chewing.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0088",
+          "en": "children",
+          "ar": "أطفال",
+          "tts_text": "children",
+          "visual": "",
+          "audio": "assets/audio/children.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0089",
+          "en": "city",
+          "ar": "مدينة",
+          "tts_text": "city",
+          "visual": "",
+          "audio": "assets/audio/city.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0090",
+          "en": "country",
+          "ar": "بلد",
+          "tts_text": "country",
+          "visual": "",
+          "audio": "assets/audio/country.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0091",
+          "en": "delicious",
+          "ar": "لذيذ",
+          "tts_text": "delicious",
+          "visual": "",
+          "audio": "assets/audio/delicious.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0092",
+          "en": "desert",
+          "ar": "صحراء",
+          "tts_text": "desert",
+          "visual": "",
+          "audio": "assets/audio/desert.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0093",
+          "en": "dry",
+          "ar": "جاف",
+          "tts_text": "dry",
+          "visual": "",
+          "audio": "assets/audio/dry.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0094",
+          "en": "easy",
+          "ar": "سهل",
+          "tts_text": "easy",
+          "visual": "",
+          "audio": "assets/audio/easy.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0095",
+          "en": "Euphrates",
+          "ar": "الفرات",
+          "tts_text": "Euphrates",
+          "visual": "",
+          "audio": "assets/audio/euphrates.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0096",
+          "en": "famous",
+          "ar": "مشهور",
+          "tts_text": "famous",
+          "visual": "",
+          "audio": "assets/audio/famous.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0097",
+          "en": "field",
+          "ar": "حقل",
+          "tts_text": "field",
+          "visual": "",
+          "audio": "assets/audio/field.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0098",
+          "en": "file",
+          "ar": "ملف",
+          "tts_text": "file",
+          "visual": "",
+          "audio": "assets/audio/file.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0099",
+          "en": "flag",
+          "ar": "علم",
+          "tts_text": "flag",
+          "visual": "",
+          "audio": "assets/audio/flag.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0100",
+          "en": "geography",
+          "ar": "الجغرافيا",
+          "tts_text": "geography",
+          "visual": "",
+          "audio": "assets/audio/geography.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0101",
+          "en": "grow",
+          "ar": "يزرع",
+          "tts_text": "grow",
+          "visual": "",
+          "audio": "assets/audio/grow.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0102",
+          "en": "homework",
+          "ar": "واجب منزلي",
+          "tts_text": "homework",
+          "visual": "",
+          "audio": "assets/audio/homework.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0103",
+          "en": "hundred",
+          "ar": "مائة",
+          "tts_text": "hundred",
+          "visual": "",
+          "audio": "assets/audio/hundred.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0104",
+          "en": "information",
+          "ar": "معلومة",
+          "tts_text": "information",
+          "visual": "",
+          "audio": "assets/audio/information.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0105",
+          "en": "language",
+          "ar": "لغة",
+          "tts_text": "language",
+          "visual": "",
+          "audio": "assets/audio/language.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0106",
+          "en": "map",
+          "ar": "خارطة",
+          "tts_text": "map",
+          "visual": "",
+          "audio": "assets/audio/map.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0107",
+          "en": "mild",
+          "ar": "معتدل",
+          "tts_text": "mild",
+          "visual": "",
+          "audio": "assets/audio/mild.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0108",
+          "en": "minute",
+          "ar": "دقيقة",
+          "tts_text": "minute",
+          "visual": "",
+          "audio": "assets/audio/minute.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0109",
+          "en": "on foot",
+          "ar": "سيراً على الأقدام",
+          "tts_text": "on foot",
+          "visual": "",
+          "audio": "assets/audio/on_foot.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0110",
+          "en": "picnic",
+          "ar": "نزهة وأكل في الهواء الطلق",
+          "tts_text": "picnic",
+          "visual": "",
+          "audio": "assets/audio/picnic.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0111",
+          "en": "population",
+          "ar": "سكان",
+          "tts_text": "population",
+          "visual": "",
+          "audio": "assets/audio/population.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0112",
+          "en": "quieter",
+          "ar": "أكثر هدوءاً",
+          "tts_text": "quieter",
+          "visual": "",
+          "audio": "assets/audio/quieter.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0113",
+          "en": "remember",
+          "ar": "يتذكر",
+          "tts_text": "remember",
+          "visual": "",
+          "audio": "assets/audio/remember.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0114",
+          "en": "river",
+          "ar": "نهر",
+          "tts_text": "river",
+          "visual": "",
+          "audio": "assets/audio/river.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0115",
+          "en": "roar",
+          "ar": "زئير الأسد، يزأر",
+          "tts_text": "roar",
+          "visual": "",
+          "audio": "assets/audio/roar.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0116",
+          "en": "shopping",
+          "ar": "تسوق",
+          "tts_text": "shopping",
+          "visual": "",
+          "audio": "assets/audio/shopping.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0117",
+          "en": "simple",
+          "ar": "بسيط",
+          "tts_text": "simple",
+          "visual": "",
+          "audio": "assets/audio/simple.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0118",
+          "en": "size",
+          "ar": "حجم",
+          "tts_text": "size",
+          "visual": "",
+          "audio": "assets/audio/size.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0119",
+          "en": "snow",
+          "ar": "ثلج",
+          "tts_text": "snow",
+          "visual": "",
+          "audio": "assets/audio/snow.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0120",
+          "en": "thousand",
+          "ar": "ألف",
+          "tts_text": "thousand",
+          "visual": "",
+          "audio": "assets/audio/thousand.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0121",
+          "en": "Tigris",
+          "ar": "دجلة",
+          "tts_text": "Tigris",
+          "visual": "",
+          "audio": "assets/audio/tigris.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0122",
+          "en": "try",
+          "ar": "يحاول",
+          "tts_text": "try",
+          "visual": "",
+          "audio": "assets/audio/try.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0123",
+          "en": "village",
+          "ar": "قرية",
+          "tts_text": "village",
+          "visual": "",
+          "audio": "assets/audio/village.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0124",
+          "en": "weather",
+          "ar": "طقس",
+          "tts_text": "weather",
+          "visual": "",
+          "audio": "assets/audio/weather.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0125",
+          "en": "wet",
+          "ar": "رطب",
+          "tts_text": "wet",
+          "visual": "",
+          "audio": "assets/audio/wet.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0126",
+          "en": "wind",
+          "ar": "ريح",
+          "tts_text": "wind",
+          "visual": "",
+          "audio": "assets/audio/wind.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0127",
+          "en": "world",
+          "ar": "العالم",
+          "tts_text": "world",
+          "visual": "",
+          "audio": "assets/audio/world.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0128",
+          "en": "Iraq",
+          "ar": "العراق",
+          "tts_text": "Iraq",
+          "visual": "",
+          "audio": "assets/audio/iraq.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0129",
+          "en": "England",
+          "ar": "إنجلترا",
+          "tts_text": "England",
+          "visual": "",
+          "audio": "assets/audio/england.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0130",
+          "en": "America",
+          "ar": "أمريكا",
+          "tts_text": "America",
+          "visual": "",
+          "audio": "assets/audio/america.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0131",
+          "en": "Russia",
+          "ar": "روسيا",
+          "tts_text": "Russia",
+          "visual": "",
+          "audio": "assets/audio/russia.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0132",
+          "en": "China",
+          "ar": "الصين",
+          "tts_text": "China",
+          "visual": "",
+          "audio": "assets/audio/china.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0133",
+          "en": "Brazil",
+          "ar": "البرازيل",
+          "tts_text": "Brazil",
+          "visual": "",
+          "audio": "assets/audio/brazil.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0134",
+          "en": "Baghdad",
+          "ar": "بغداد",
+          "tts_text": "Baghdad",
+          "visual": "",
+          "audio": "assets/audio/baghdad.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0135",
+          "en": "London",
+          "ar": "لندن",
+          "tts_text": "London",
+          "visual": "",
+          "audio": "assets/audio/london.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0136",
+          "en": "capital city",
+          "ar": "مدينة العاصمة",
+          "tts_text": "capital city",
+          "visual": "",
+          "audio": "assets/audio/capital_city.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0137",
+          "en": "mountain",
+          "ar": "جبل",
+          "tts_text": "mountain",
+          "visual": "",
+          "audio": "assets/audio/mountain.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0138",
+          "en": "hot",
+          "ar": "حار",
+          "tts_text": "hot",
+          "visual": "",
+          "audio": "assets/audio/hot.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0139",
+          "en": "cold",
+          "ar": "بارد",
+          "tts_text": "cold",
+          "visual": "",
+          "audio": "assets/audio/cold.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0140",
+          "en": "summer",
+          "ar": "الصيف",
+          "tts_text": "summer",
+          "visual": "",
+          "audio": "assets/audio/summer.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0141",
+          "en": "winter",
+          "ar": "الشتاء",
+          "tts_text": "winter",
+          "visual": "",
+          "audio": "assets/audio/winter.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0142",
+          "en": "date palms",
+          "ar": "أشجار النخيل",
+          "tts_text": "date palms",
+          "visual": "",
+          "audio": "assets/audio/date_palms.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0143",
+          "en": "two hundred",
+          "ar": "مائتان",
+          "tts_text": "two hundred",
+          "visual": "",
+          "audio": "assets/audio/two_hundred.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0144",
+          "en": "five hundred",
+          "ar": "خمسمائة",
+          "tts_text": "five hundred",
+          "visual": "",
+          "audio": "assets/audio/five_hundred.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0145",
+          "en": "million",
+          "ar": "مليون",
+          "tts_text": "million",
+          "visual": "",
+          "audio": "assets/audio/million.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0146",
+          "en": "Arabic",
+          "ar": "اللغة العربية",
+          "tts_text": "Arabic",
+          "visual": "",
+          "audio": "assets/audio/arabic.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0147",
+          "en": "English",
+          "ar": "اللغة الإنجليزية",
+          "tts_text": "English",
+          "visual": "",
+          "audio": "assets/audio/english.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0148",
+          "en": "Maths",
+          "ar": "الرياضيات",
+          "tts_text": "Maths",
+          "visual": "",
+          "audio": "assets/audio/maths.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0149",
+          "en": "Science",
+          "ar": "العلوم",
+          "tts_text": "Science",
+          "visual": "",
+          "audio": "assets/audio/science.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0150",
+          "en": "History",
+          "ar": "التاريخ",
+          "tts_text": "History",
+          "visual": "",
+          "audio": "assets/audio/history.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0151",
+          "en": "RE",
+          "ar": "التربية الإسلامية",
+          "tts_text": "RE",
+          "visual": "",
+          "audio": "assets/audio/re.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0152",
+          "en": "PE",
+          "ar": "التربية الرياضية",
+          "tts_text": "PE",
+          "visual": "",
+          "audio": "assets/audio/pe.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0153",
+          "en": "o'clock",
+          "ar": "تماماً (للوقت)",
+          "tts_text": "o'clock",
+          "visual": "",
+          "audio": "assets/audio/o_clock.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0154",
+          "en": "lunch",
+          "ar": "الغداء",
+          "tts_text": "lunch",
+          "visual": "",
+          "audio": "assets/audio/lunch.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0155",
+          "en": "weekend",
+          "ar": "عطلة نهاية الأسبوع",
+          "tts_text": "weekend",
+          "visual": "",
+          "audio": "assets/audio/weekend.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0156",
+          "en": "café",
+          "ar": "مقهى",
+          "tts_text": "café",
+          "visual": "",
+          "audio": "assets/audio/caf.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0157",
+          "en": "park",
+          "ar": "متنزه",
+          "tts_text": "park",
+          "visual": "",
+          "audio": "assets/audio/park.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0158",
+          "en": "mouse",
+          "ar": "فأر",
+          "tts_text": "mouse",
+          "visual": "",
+          "audio": "assets/audio/mouse.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0159",
+          "en": "net",
+          "ar": "شبكة",
+          "tts_text": "net",
+          "visual": "",
+          "audio": "assets/audio/net.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0160",
+          "en": "caught",
+          "ar": "أمسك / وقع في الفخ",
+          "tts_text": "caught",
+          "visual": "",
+          "audio": "assets/audio/caught.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "g4_u3",
+      "order": 3,
+      "title": "الوحدة الثالثة — أيام مميزة (Unit 3)",
+      "title_en": "Unit 3: Special days",
+      "theme_icon": "trophy_3d",
+      "words": [
+        {
+          "id": "grade4_curriculum_0161",
+          "en": "buy",
+          "ar": "يشتري",
+          "tts_text": "buy",
+          "visual": "",
+          "audio": "assets/audio/buy.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0162",
+          "en": "careful",
+          "ar": "حذر، حريص",
+          "tts_text": "careful",
+          "visual": "",
+          "audio": "assets/audio/careful.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0163",
+          "en": "drop",
+          "ar": "يقع، يُسقط، يهبط",
+          "tts_text": "drop",
+          "visual": "",
+          "audio": "assets/audio/drop.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0164",
+          "en": "dropped",
+          "ar": "أسقط",
+          "tts_text": "dropped",
+          "visual": "",
+          "audio": "assets/audio/dropped.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0165",
+          "en": "everyone",
+          "ar": "كل واحد",
+          "tts_text": "everyone",
+          "visual": "",
+          "audio": "assets/audio/everyone.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0166",
+          "en": "exciting",
+          "ar": "مثير، ممتع",
+          "tts_text": "exciting",
+          "visual": "",
+          "audio": "assets/audio/exciting.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0167",
+          "en": "front",
+          "ar": "أمام",
+          "tts_text": "front",
+          "visual": "",
+          "audio": "assets/audio/front.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0168",
+          "en": "hopping race",
+          "ar": "سباق القفز",
+          "tts_text": "hopping race",
+          "visual": "",
+          "audio": "assets/audio/hopping_race.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0169",
+          "en": "invitation",
+          "ar": "دعوة",
+          "tts_text": "invitation",
+          "visual": "",
+          "audio": "assets/audio/invitation.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0170",
+          "en": "jam",
+          "ar": "مربى",
+          "tts_text": "jam",
+          "visual": "",
+          "audio": "assets/audio/jam.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0171",
+          "en": "little",
+          "ar": "صغير",
+          "tts_text": "little",
+          "visual": "",
+          "audio": "assets/audio/little.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0172",
+          "en": "loudly",
+          "ar": "بصوت عالٍ",
+          "tts_text": "loudly",
+          "visual": "",
+          "audio": "assets/audio/loudly.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0173",
+          "en": "month",
+          "ar": "شهر",
+          "tts_text": "month",
+          "visual": "",
+          "audio": "assets/audio/month.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0174",
+          "en": "need",
+          "ar": "يحتاج",
+          "tts_text": "need",
+          "visual": "",
+          "audio": "assets/audio/need.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0175",
+          "en": "open day",
+          "ar": "يوم مفتوح",
+          "tts_text": "open day",
+          "visual": "",
+          "audio": "assets/audio/open_day.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0176",
+          "en": "order",
+          "ar": "ترتيب",
+          "tts_text": "order",
+          "visual": "",
+          "audio": "assets/audio/order.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0177",
+          "en": "poster",
+          "ar": "ملصق",
+          "tts_text": "poster",
+          "visual": "",
+          "audio": "assets/audio/poster.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0178",
+          "en": "prize",
+          "ar": "جائزة",
+          "tts_text": "prize",
+          "visual": "",
+          "audio": "assets/audio/prize.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0179",
+          "en": "put on",
+          "ar": "يلبس",
+          "tts_text": "put on",
+          "visual": "",
+          "audio": "assets/audio/put_on.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0180",
+          "en": "quickly",
+          "ar": "بسرعة",
+          "tts_text": "quickly",
+          "visual": "",
+          "audio": "assets/audio/quickly.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0181",
+          "en": "race",
+          "ar": "سباق",
+          "tts_text": "race",
+          "visual": "",
+          "audio": "assets/audio/race.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0182",
+          "en": "rosette",
+          "ar": "شارة فوز",
+          "tts_text": "rosette",
+          "visual": "",
+          "audio": "assets/audio/rosette.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0183",
+          "en": "sell",
+          "ar": "يبيع",
+          "tts_text": "sell",
+          "visual": "",
+          "audio": "assets/audio/sell.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0184",
+          "en": "shouting",
+          "ar": "يصيح",
+          "tts_text": "shouting",
+          "visual": "",
+          "audio": "assets/audio/shouting.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0185",
+          "en": "skipping",
+          "ar": "القفز بالحبل / التجاوز",
+          "tts_text": "skipping",
+          "visual": "",
+          "audio": "assets/audio/skipping.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0186",
+          "en": "stall",
+          "ar": "كشك",
+          "tts_text": "stall",
+          "visual": "",
+          "audio": "assets/audio/stall.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0187",
+          "en": "sunny",
+          "ar": "مشمس",
+          "tts_text": "sunny",
+          "visual": "",
+          "audio": "assets/audio/sunny.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0188",
+          "en": "team",
+          "ar": "فريق",
+          "tts_text": "team",
+          "visual": "",
+          "audio": "assets/audio/team.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0189",
+          "en": "wear",
+          "ar": "يلبس",
+          "tts_text": "wear",
+          "visual": "",
+          "audio": "assets/audio/wear.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0190",
+          "en": "coffee",
+          "ar": "قهوة",
+          "tts_text": "coffee",
+          "visual": "",
+          "audio": "assets/audio/coffee.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0191",
+          "en": "tea",
+          "ar": "شاي",
+          "tts_text": "tea",
+          "visual": "",
+          "audio": "assets/audio/tea.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0192",
+          "en": "lemonade",
+          "ar": "عصير ليمون",
+          "tts_text": "lemonade",
+          "visual": "",
+          "audio": "assets/audio/lemonade.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0193",
+          "en": "cola",
+          "ar": "كولا",
+          "tts_text": "cola",
+          "visual": "",
+          "audio": "assets/audio/cola.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0194",
+          "en": "orange juice",
+          "ar": "عصير برتقال",
+          "tts_text": "orange juice",
+          "visual": "",
+          "audio": "assets/audio/orange_juice.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0195",
+          "en": "mango juice",
+          "ar": "عصير مانجو",
+          "tts_text": "mango juice",
+          "visual": "",
+          "audio": "assets/audio/mango_juice.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0196",
+          "en": "water",
+          "ar": "ماء",
+          "tts_text": "water",
+          "visual": "",
+          "audio": "assets/audio/water.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0197",
+          "en": "milk",
+          "ar": "حليب",
+          "tts_text": "milk",
+          "visual": "",
+          "audio": "assets/audio/milk.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0198",
+          "en": "cakes",
+          "ar": "كعك",
+          "tts_text": "cakes",
+          "visual": "",
+          "audio": "assets/audio/cakes.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0199",
+          "en": "watermelon",
+          "ar": "بطيخ / رقي",
+          "tts_text": "watermelon",
+          "visual": "",
+          "audio": "assets/audio/watermelon.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0200",
+          "en": "cookies",
+          "ar": "كوكيز / بسكويت",
+          "tts_text": "cookies",
+          "visual": "",
+          "audio": "assets/audio/cookies.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0201",
+          "en": "sandwiches",
+          "ar": "شطائر",
+          "tts_text": "sandwiches",
+          "visual": "",
+          "audio": "assets/audio/sandwiches.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0202",
+          "en": "pizza",
+          "ar": "بيتزا",
+          "tts_text": "pizza",
+          "visual": "",
+          "audio": "assets/audio/pizza.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0203",
+          "en": "biscuits",
+          "ar": "بسكويت",
+          "tts_text": "biscuits",
+          "visual": "",
+          "audio": "assets/audio/biscuits.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0204",
+          "en": "running",
+          "ar": "الجري / الركض",
+          "tts_text": "running",
+          "visual": "",
+          "audio": "assets/audio/running.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0205",
+          "en": "egg and spoon",
+          "ar": "سباق البيضة والملعقة",
+          "tts_text": "egg and spoon",
+          "visual": "",
+          "audio": "assets/audio/egg_and_spoon.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0206",
+          "en": "T-shirt",
+          "ar": "قميص رياضي (تيشيرت)",
+          "tts_text": "T-shirt",
+          "visual": "",
+          "audio": "assets/audio/t_shirt.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0207",
+          "en": "trousers",
+          "ar": "بنطال",
+          "tts_text": "trousers",
+          "visual": "",
+          "audio": "assets/audio/trousers.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0208",
+          "en": "coat",
+          "ar": "معطف",
+          "tts_text": "coat",
+          "visual": "",
+          "audio": "assets/audio/coat.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0209",
+          "en": "skirt",
+          "ar": "تنورة",
+          "tts_text": "skirt",
+          "visual": "",
+          "audio": "assets/audio/skirt.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0210",
+          "en": "dress",
+          "ar": "فستان",
+          "tts_text": "dress",
+          "visual": "",
+          "audio": "assets/audio/dress.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0211",
+          "en": "jumper",
+          "ar": "كنزة",
+          "tts_text": "jumper",
+          "visual": "",
+          "audio": "assets/audio/jumper.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0212",
+          "en": "winner",
+          "ar": "فائز",
+          "tts_text": "winner",
+          "visual": "",
+          "audio": "assets/audio/winner.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0213",
+          "en": "parents",
+          "ar": "الوالدان",
+          "tts_text": "parents",
+          "visual": "",
+          "audio": "assets/audio/parents.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0214",
+          "en": "January",
+          "ar": "كانون الثاني / يناير",
+          "tts_text": "January",
+          "visual": "",
+          "audio": "assets/audio/january.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0215",
+          "en": "February",
+          "ar": "شباط / فبراير",
+          "tts_text": "February",
+          "visual": "",
+          "audio": "assets/audio/february.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0216",
+          "en": "March",
+          "ar": "آذار / مارس",
+          "tts_text": "March",
+          "visual": "",
+          "audio": "assets/audio/march.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0217",
+          "en": "April",
+          "ar": "نيسان / أبريل",
+          "tts_text": "April",
+          "visual": "",
+          "audio": "assets/audio/april.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0218",
+          "en": "May",
+          "ar": "أيار / مايو",
+          "tts_text": "May",
+          "visual": "",
+          "audio": "assets/audio/may.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0219",
+          "en": "June",
+          "ar": "حزيران / يونيو",
+          "tts_text": "June",
+          "visual": "",
+          "audio": "assets/audio/june.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0220",
+          "en": "July",
+          "ar": "تموز / يوليو",
+          "tts_text": "July",
+          "visual": "",
+          "audio": "assets/audio/july.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0221",
+          "en": "August",
+          "ar": "آب / أغسطس",
+          "tts_text": "August",
+          "visual": "",
+          "audio": "assets/audio/august.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0222",
+          "en": "September",
+          "ar": "أيلول / سبتمبر",
+          "tts_text": "September",
+          "visual": "",
+          "audio": "assets/audio/september.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0223",
+          "en": "October",
+          "ar": "تشرين الأول / أكتوبر",
+          "tts_text": "October",
+          "visual": "",
+          "audio": "assets/audio/october.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0224",
+          "en": "November",
+          "ar": "تشرين الثاني / نوفمبر",
+          "tts_text": "November",
+          "visual": "",
+          "audio": "assets/audio/november.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0225",
+          "en": "December",
+          "ar": "كانون الأول / ديسمبر",
+          "tts_text": "December",
+          "visual": "",
+          "audio": "assets/audio/december.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0226",
+          "en": "second",
+          "ar": "الثاني",
+          "tts_text": "second",
+          "visual": "",
+          "audio": "assets/audio/second.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0227",
+          "en": "third",
+          "ar": "الثالث",
+          "tts_text": "third",
+          "visual": "",
+          "audio": "assets/audio/third.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0228",
+          "en": "fourth",
+          "ar": "الرابع",
+          "tts_text": "fourth",
+          "visual": "",
+          "audio": "assets/audio/fourth.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "g4_u4",
+      "order": 4,
+      "title": "الوحدة الرابعة — المراجعة (Unit 4)",
+      "title_en": "Unit 4: Revision",
+      "theme_icon": "star_3d",
+      "words": [
+        {
+          "id": "grade4_curriculum_0229",
+          "en": "full stop",
+          "ar": "نقطة (نهاية الجملة)",
+          "tts_text": "full stop",
+          "visual": "",
+          "audio": "assets/audio/full_stop.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0230",
+          "en": "subject",
+          "ar": "مادة دراسية / موضوع",
+          "tts_text": "subject",
+          "visual": "",
+          "audio": "assets/audio/subject.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0231",
+          "en": "temperature",
+          "ar": "درجة الحرارة",
+          "tts_text": "temperature",
+          "visual": "",
+          "audio": "assets/audio/temperature.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0232",
+          "en": "together",
+          "ar": "سوية معاً",
+          "tts_text": "together",
+          "visual": "",
+          "audio": "assets/audio/together.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0233",
+          "en": "revision",
+          "ar": "مراجعة",
+          "tts_text": "revision",
+          "visual": "",
+          "audio": "assets/audio/revision.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0234",
+          "en": "pencil sharpener",
+          "ar": "مبراة",
+          "tts_text": "pencil sharpener",
+          "visual": "",
+          "audio": "assets/audio/pencil_sharpener.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0235",
+          "en": "break",
+          "ar": "استراحة / فرصة",
+          "tts_text": "break",
+          "visual": "",
+          "audio": "assets/audio/break.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0236",
+          "en": "Music",
+          "ar": "الموسيقى",
+          "tts_text": "Music",
+          "visual": "",
+          "audio": "assets/audio/music.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0237",
+          "en": "Art",
+          "ar": "الفنية / الرسم",
+          "tts_text": "Art",
+          "visual": "",
+          "audio": "assets/audio/art.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0238",
+          "en": "mistake",
+          "ar": "خطأ",
+          "tts_text": "mistake",
+          "visual": "",
+          "audio": "assets/audio/mistake.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0239",
+          "en": "rainy",
+          "ar": "ممطر",
+          "tts_text": "rainy",
+          "visual": "",
+          "audio": "assets/audio/rainy.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0240",
+          "en": "capital letter",
+          "ar": "حرف كبير",
+          "tts_text": "capital letter",
+          "visual": "",
+          "audio": "assets/audio/capital_letter.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0241",
+          "en": "Basra",
+          "ar": "البصرة",
+          "tts_text": "Basra",
+          "visual": "",
+          "audio": "assets/audio/basra.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "g4_u5",
+      "order": 5,
+      "title": "الوحدة الخامسة — الرحلات والأماكن (Unit 5)",
+      "title_en": "Unit 5: Going places",
+      "theme_icon": "nature_3d",
+      "words": [
+        {
+          "id": "grade4_curriculum_0242",
+          "en": "museum",
+          "ar": "متحف",
+          "tts_text": "museum",
+          "visual": "",
+          "audio": "assets/audio/museum.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0243",
+          "en": "lake",
+          "ar": "بحيرة",
+          "tts_text": "lake",
+          "visual": "",
+          "audio": "assets/audio/lake.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0244",
+          "en": "cave",
+          "ar": "كهف",
+          "tts_text": "cave",
+          "visual": "",
+          "audio": "assets/audio/cave.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0245",
+          "en": "waterfall",
+          "ar": "شلال",
+          "tts_text": "waterfall",
+          "visual": "",
+          "audio": "assets/audio/waterfall.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0246",
+          "en": "seaside",
+          "ar": "شاطئ البحر",
+          "tts_text": "seaside",
+          "visual": "",
+          "audio": "assets/audio/seaside.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0247",
+          "en": "mountain range",
+          "ar": "سلسلة جبال",
+          "tts_text": "mountain range",
+          "visual": "",
+          "audio": "assets/audio/mountain_range.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0248",
+          "en": "bridge",
+          "ar": "جسر",
+          "tts_text": "bridge",
+          "visual": "",
+          "audio": "assets/audio/bridge.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0249",
+          "en": "buildings",
+          "ar": "مبانٍ",
+          "tts_text": "buildings",
+          "visual": "",
+          "audio": "assets/audio/buildings.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0250",
+          "en": "north",
+          "ar": "شمال",
+          "tts_text": "north",
+          "visual": "",
+          "audio": "assets/audio/north.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0251",
+          "en": "school trip",
+          "ar": "رحلة مدرسية",
+          "tts_text": "school trip",
+          "visual": "",
+          "audio": "assets/audio/school_trip.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0252",
+          "en": "train",
+          "ar": "قطار",
+          "tts_text": "train",
+          "visual": "",
+          "audio": "assets/audio/train.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0253",
+          "en": "bus",
+          "ar": "حافلة",
+          "tts_text": "bus",
+          "visual": "",
+          "audio": "assets/audio/bus.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0254",
+          "en": "activities",
+          "ar": "أنشطة",
+          "tts_text": "activities",
+          "visual": "",
+          "audio": "assets/audio/activities.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0255",
+          "en": "shop",
+          "ar": "متجر",
+          "tts_text": "shop",
+          "visual": "",
+          "audio": "assets/audio/shop.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0256",
+          "en": "presents",
+          "ar": "هدايا",
+          "tts_text": "presents",
+          "visual": "",
+          "audio": "assets/audio/presents.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0257",
+          "en": "vote",
+          "ar": "يصوّت / تصويت",
+          "tts_text": "vote",
+          "visual": "",
+          "audio": "assets/audio/vote.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0258",
+          "en": "backpack",
+          "ar": "حقيبة ظهر",
+          "tts_text": "backpack",
+          "visual": "",
+          "audio": "assets/audio/backpack.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0259",
+          "en": "boots",
+          "ar": "حذاء طويل (بوت)",
+          "tts_text": "boots",
+          "visual": "",
+          "audio": "assets/audio/boots.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0260",
+          "en": "arrive",
+          "ar": "يصل",
+          "tts_text": "arrive",
+          "visual": "",
+          "audio": "assets/audio/arrive.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0261",
+          "en": "leave",
+          "ar": "يغادر",
+          "tts_text": "leave",
+          "visual": "",
+          "audio": "assets/audio/leave.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0262",
+          "en": "breakfast",
+          "ar": "فطور",
+          "tts_text": "breakfast",
+          "visual": "",
+          "audio": "assets/audio/breakfast.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0263",
+          "en": "cheese",
+          "ar": "جبن",
+          "tts_text": "cheese",
+          "visual": "",
+          "audio": "assets/audio/cheese.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0264",
+          "en": "bread",
+          "ar": "خبز",
+          "tts_text": "bread",
+          "visual": "",
+          "audio": "assets/audio/bread.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0265",
+          "en": "shelves",
+          "ar": "رفوف",
+          "tts_text": "shelves",
+          "visual": "",
+          "audio": "assets/audio/shelves.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0266",
+          "en": "behave",
+          "ar": "يتصرف بأدب",
+          "tts_text": "behave",
+          "visual": "",
+          "audio": "assets/audio/behave.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0267",
+          "en": "flow",
+          "ar": "يجري / يتدفق",
+          "tts_text": "flow",
+          "visual": "",
+          "audio": "assets/audio/flow.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0268",
+          "en": "balloons",
+          "ar": "بالونات",
+          "tts_text": "balloons",
+          "visual": "",
+          "audio": "assets/audio/balloons.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0269",
+          "en": "hats",
+          "ar": "قبعات",
+          "tts_text": "hats",
+          "visual": "",
+          "audio": "assets/audio/hats.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0270",
+          "en": "honey",
+          "ar": "عسل",
+          "tts_text": "honey",
+          "visual": "",
+          "audio": "assets/audio/honey.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0271",
+          "en": "notebooks",
+          "ar": "دفاتر",
+          "tts_text": "notebooks",
+          "visual": "",
+          "audio": "assets/audio/notebooks.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0272",
+          "en": "pens",
+          "ar": "أقلام جاف",
+          "tts_text": "pens",
+          "visual": "",
+          "audio": "assets/audio/pens.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0273",
+          "en": "postcards",
+          "ar": "بطاقات بريدية",
+          "tts_text": "postcards",
+          "visual": "",
+          "audio": "assets/audio/postcards.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0274",
+          "en": "mugs",
+          "ar": "أكواب كبيرة",
+          "tts_text": "mugs",
+          "visual": "",
+          "audio": "assets/audio/mugs.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0275",
+          "en": "clouds",
+          "ar": "غيوم",
+          "tts_text": "clouds",
+          "visual": "",
+          "audio": "assets/audio/clouds.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0276",
+          "en": "snowy",
+          "ar": "مثلج",
+          "tts_text": "snowy",
+          "visual": "",
+          "audio": "assets/audio/snowy.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0277",
+          "en": "plants",
+          "ar": "نباتات",
+          "tts_text": "plants",
+          "visual": "",
+          "audio": "assets/audio/plants.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0278",
+          "en": "trees",
+          "ar": "أشجار",
+          "tts_text": "trees",
+          "visual": "",
+          "audio": "assets/audio/trees.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0279",
+          "en": "crocodile",
+          "ar": "تمساح",
+          "tts_text": "crocodile",
+          "visual": "",
+          "audio": "assets/audio/crocodile.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0280",
+          "en": "kilometre",
+          "ar": "كيلومتر",
+          "tts_text": "kilometre",
+          "visual": "",
+          "audio": "assets/audio/kilometre.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0281",
+          "en": "beautiful",
+          "ar": "جميل",
+          "tts_text": "beautiful",
+          "visual": "",
+          "audio": "assets/audio/beautiful.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0282",
+          "en": "interesting",
+          "ar": "ممتع / شيّق",
+          "tts_text": "interesting",
+          "visual": "",
+          "audio": "assets/audio/interesting.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0283",
+          "en": "high",
+          "ar": "عالٍ / مرتفع",
+          "tts_text": "high",
+          "visual": "",
+          "audio": "assets/audio/high.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0284",
+          "en": "higher",
+          "ar": "أعلى",
+          "tts_text": "higher",
+          "visual": "",
+          "audio": "assets/audio/higher.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0285",
+          "en": "highest",
+          "ar": "الأعلى",
+          "tts_text": "highest",
+          "visual": "",
+          "audio": "assets/audio/highest.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0286",
+          "en": "colder",
+          "ar": "أبرد",
+          "tts_text": "colder",
+          "visual": "",
+          "audio": "assets/audio/colder.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0287",
+          "en": "coldest",
+          "ar": "الأبرد",
+          "tts_text": "coldest",
+          "visual": "",
+          "audio": "assets/audio/coldest.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0288",
+          "en": "biggest",
+          "ar": "الأكبر",
+          "tts_text": "biggest",
+          "visual": "",
+          "audio": "assets/audio/biggest.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0289",
+          "en": "smallest",
+          "ar": "الأصغر",
+          "tts_text": "smallest",
+          "visual": "",
+          "audio": "assets/audio/smallest.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0290",
+          "en": "tallest",
+          "ar": "الأطول (للأشخاص)",
+          "tts_text": "tallest",
+          "visual": "",
+          "audio": "assets/audio/tallest.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0291",
+          "en": "shortest",
+          "ar": "الأقصر",
+          "tts_text": "shortest",
+          "visual": "",
+          "audio": "assets/audio/shortest.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0292",
+          "en": "longest",
+          "ar": "الأطول",
+          "tts_text": "longest",
+          "visual": "",
+          "audio": "assets/audio/longest.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0293",
+          "en": "amazing",
+          "ar": "مذهل",
+          "tts_text": "amazing",
+          "visual": "",
+          "audio": "assets/audio/amazing.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0294",
+          "en": "surprise",
+          "ar": "مفاجأة",
+          "tts_text": "surprise",
+          "visual": "",
+          "audio": "assets/audio/surprise.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0295",
+          "en": "drawing",
+          "ar": "يرسم",
+          "tts_text": "drawing",
+          "visual": "",
+          "audio": "assets/audio/drawing.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0296",
+          "en": "reading",
+          "ar": "يقرأ",
+          "tts_text": "reading",
+          "visual": "",
+          "audio": "assets/audio/reading.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0297",
+          "en": "sleeping",
+          "ar": "ينام",
+          "tts_text": "sleeping",
+          "visual": "",
+          "audio": "assets/audio/sleeping.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0298",
+          "en": "talking",
+          "ar": "يتحدث",
+          "tts_text": "talking",
+          "visual": "",
+          "audio": "assets/audio/talking.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0299",
+          "en": "writing",
+          "ar": "يكتب",
+          "tts_text": "writing",
+          "visual": "",
+          "audio": "assets/audio/writing.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0300",
+          "en": "singing",
+          "ar": "يغني",
+          "tts_text": "singing",
+          "visual": "",
+          "audio": "assets/audio/singing.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0301",
+          "en": "eating",
+          "ar": "يأكل",
+          "tts_text": "eating",
+          "visual": "",
+          "audio": "assets/audio/eating.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0302",
+          "en": "drinking",
+          "ar": "يشرب",
+          "tts_text": "drinking",
+          "visual": "",
+          "audio": "assets/audio/drinking.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0303",
+          "en": "crying",
+          "ar": "يبكي",
+          "tts_text": "crying",
+          "visual": "",
+          "audio": "assets/audio/crying.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0304",
+          "en": "carrying",
+          "ar": "يحمل",
+          "tts_text": "carrying",
+          "visual": "",
+          "audio": "assets/audio/carrying.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0305",
+          "en": "quietly",
+          "ar": "بهدوء",
+          "tts_text": "quietly",
+          "visual": "",
+          "audio": "assets/audio/quietly.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0306",
+          "en": "forget",
+          "ar": "ينسى",
+          "tts_text": "forget",
+          "visual": "",
+          "audio": "assets/audio/forget.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0307",
+          "en": "two thousand",
+          "ar": "ألفان",
+          "tts_text": "two thousand",
+          "visual": "",
+          "audio": "assets/audio/two_thousand.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0308",
+          "en": "three thousand",
+          "ar": "ثلاثة آلاف",
+          "tts_text": "three thousand",
+          "visual": "",
+          "audio": "assets/audio/three_thousand.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "g4_u6",
+      "order": 6,
+      "title": "الوحدة السادسة — وقت الفراغ (Unit 6)",
+      "title_en": "Unit 6: Free time",
+      "theme_icon": "clock_3d",
+      "words": [
+        {
+          "id": "grade4_curriculum_0309",
+          "en": "free time",
+          "ar": "وقت الفراغ",
+          "tts_text": "free time",
+          "visual": "",
+          "audio": "assets/audio/free_time.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0310",
+          "en": "cinema",
+          "ar": "سينما",
+          "tts_text": "cinema",
+          "visual": "",
+          "audio": "assets/audio/cinema.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0311",
+          "en": "film",
+          "ar": "فيلم",
+          "tts_text": "film",
+          "visual": "",
+          "audio": "assets/audio/film.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0312",
+          "en": "popcorn",
+          "ar": "فشار / شامية",
+          "tts_text": "popcorn",
+          "visual": "",
+          "audio": "assets/audio/popcorn.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0313",
+          "en": "ice cream",
+          "ar": "مثلجات (آيس كريم)",
+          "tts_text": "ice cream",
+          "visual": "",
+          "audio": "assets/audio/ice_cream.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0314",
+          "en": "funny",
+          "ar": "مضحك",
+          "tts_text": "funny",
+          "visual": "",
+          "audio": "assets/audio/funny.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0315",
+          "en": "good robot",
+          "ar": "روبوت جيد",
+          "tts_text": "good robot",
+          "visual": "",
+          "audio": "assets/audio/good_robot.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0316",
+          "en": "bad robot",
+          "ar": "روبوت سيئ",
+          "tts_text": "bad robot",
+          "visual": "",
+          "audio": "assets/audio/bad_robot.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0317",
+          "en": "laughing",
+          "ar": "يضحك",
+          "tts_text": "laughing",
+          "visual": "",
+          "audio": "assets/audio/laughing.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0318",
+          "en": "who",
+          "ar": "من",
+          "tts_text": "who",
+          "visual": "",
+          "audio": "assets/audio/who.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0319",
+          "en": "what",
+          "ar": "ماذا / ما",
+          "tts_text": "what",
+          "visual": "",
+          "audio": "assets/audio/what.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0320",
+          "en": "when",
+          "ar": "متى",
+          "tts_text": "when",
+          "visual": "",
+          "audio": "assets/audio/when.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0321",
+          "en": "where",
+          "ar": "أين",
+          "tts_text": "where",
+          "visual": "",
+          "audio": "assets/audio/where.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0322",
+          "en": "why",
+          "ar": "لماذا",
+          "tts_text": "why",
+          "visual": "",
+          "audio": "assets/audio/why.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0323",
+          "en": "how",
+          "ar": "كيف",
+          "tts_text": "how",
+          "visual": "",
+          "audio": "assets/audio/how.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0324",
+          "en": "how many",
+          "ar": "كم العدد",
+          "tts_text": "how many",
+          "visual": "",
+          "audio": "assets/audio/how_many.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0325",
+          "en": "how much",
+          "ar": "كم السعر / الكمية",
+          "tts_text": "how much",
+          "visual": "",
+          "audio": "assets/audio/how_much.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0326",
+          "en": "because",
+          "ar": "لأن",
+          "tts_text": "because",
+          "visual": "",
+          "audio": "assets/audio/because.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0327",
+          "en": "Sunday",
+          "ar": "الأحد",
+          "tts_text": "Sunday",
+          "visual": "",
+          "audio": "assets/audio/sunday.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0328",
+          "en": "Monday",
+          "ar": "الإثنين",
+          "tts_text": "Monday",
+          "visual": "",
+          "audio": "assets/audio/monday.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0329",
+          "en": "Tuesday",
+          "ar": "الثلاثاء",
+          "tts_text": "Tuesday",
+          "visual": "",
+          "audio": "assets/audio/tuesday.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0330",
+          "en": "Wednesday",
+          "ar": "الأربعاء",
+          "tts_text": "Wednesday",
+          "visual": "",
+          "audio": "assets/audio/wednesday.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0331",
+          "en": "Thursday",
+          "ar": "الخميس",
+          "tts_text": "Thursday",
+          "visual": "",
+          "audio": "assets/audio/thursday.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0332",
+          "en": "Friday",
+          "ar": "الجمعة",
+          "tts_text": "Friday",
+          "visual": "",
+          "audio": "assets/audio/friday.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0333",
+          "en": "Saturday",
+          "ar": "السبت",
+          "tts_text": "Saturday",
+          "visual": "",
+          "audio": "assets/audio/saturday.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0334",
+          "en": "yesterday",
+          "ar": "أمس",
+          "tts_text": "yesterday",
+          "visual": "",
+          "audio": "assets/audio/yesterday.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0335",
+          "en": "today",
+          "ar": "اليوم",
+          "tts_text": "today",
+          "visual": "",
+          "audio": "assets/audio/today.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0336",
+          "en": "slowly",
+          "ar": "ببطء",
+          "tts_text": "slowly",
+          "visual": "",
+          "audio": "assets/audio/slowly.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0337",
+          "en": "carefully",
+          "ar": "بحذر / بعناية",
+          "tts_text": "carefully",
+          "visual": "",
+          "audio": "assets/audio/carefully.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0338",
+          "en": "went",
+          "ar": "ذهب",
+          "tts_text": "went",
+          "visual": "",
+          "audio": "assets/audio/went.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0339",
+          "en": "saw",
+          "ar": "رأى",
+          "tts_text": "saw",
+          "visual": "",
+          "audio": "assets/audio/saw.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0340",
+          "en": "had",
+          "ar": "تناول / كان لديه",
+          "tts_text": "had",
+          "visual": "",
+          "audio": "assets/audio/had.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0341",
+          "en": "was",
+          "ar": "كان",
+          "tts_text": "was",
+          "visual": "",
+          "audio": "assets/audio/was.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0342",
+          "en": "were",
+          "ar": "كانوا",
+          "tts_text": "were",
+          "visual": "",
+          "audio": "assets/audio/were.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0343",
+          "en": "played",
+          "ar": "لعب",
+          "tts_text": "played",
+          "visual": "",
+          "audio": "assets/audio/played.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0344",
+          "en": "ate",
+          "ar": "أكل",
+          "tts_text": "ate",
+          "visual": "",
+          "audio": "assets/audio/ate.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0345",
+          "en": "drank",
+          "ar": "شرب",
+          "tts_text": "drank",
+          "visual": "",
+          "audio": "assets/audio/drank.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0346",
+          "en": "made",
+          "ar": "صنع",
+          "tts_text": "made",
+          "visual": "",
+          "audio": "assets/audio/made.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0347",
+          "en": "did",
+          "ar": "فعل",
+          "tts_text": "did",
+          "visual": "",
+          "audio": "assets/audio/did.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0348",
+          "en": "library",
+          "ar": "مكتبة",
+          "tts_text": "library",
+          "visual": "",
+          "audio": "assets/audio/library.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0349",
+          "en": "kitchen",
+          "ar": "مطبخ",
+          "tts_text": "kitchen",
+          "visual": "",
+          "audio": "assets/audio/kitchen.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0350",
+          "en": "garden",
+          "ar": "حديقة",
+          "tts_text": "garden",
+          "visual": "",
+          "audio": "assets/audio/garden.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0351",
+          "en": "living room",
+          "ar": "غرفة الجلوس",
+          "tts_text": "living room",
+          "visual": "",
+          "audio": "assets/audio/living_room.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0352",
+          "en": "hungry",
+          "ar": "جائع",
+          "tts_text": "hungry",
+          "visual": "",
+          "audio": "assets/audio/hungry.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0353",
+          "en": "thirsty",
+          "ar": "عطشان",
+          "tts_text": "thirsty",
+          "visual": "",
+          "audio": "assets/audio/thirsty.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0354",
+          "en": "scissors",
+          "ar": "مقص",
+          "tts_text": "scissors",
+          "visual": "",
+          "audio": "assets/audio/scissors.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0355",
+          "en": "arrow",
+          "ar": "سهم",
+          "tts_text": "arrow",
+          "visual": "",
+          "audio": "assets/audio/arrow.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0356",
+          "en": "chart",
+          "ar": "جدول / مخطط",
+          "tts_text": "chart",
+          "visual": "",
+          "audio": "assets/audio/chart.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0357",
+          "en": "wake up",
+          "ar": "يستيقظ",
+          "tts_text": "wake up",
+          "visual": "",
+          "audio": "assets/audio/wake_up.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0358",
+          "en": "go to bed",
+          "ar": "يذهب للنوم",
+          "tts_text": "go to bed",
+          "visual": "",
+          "audio": "assets/audio/go_to_bed.mp3"
+        }
+      ]
+    },
+    {
+      "unit_id": "g4_u7",
+      "order": 7,
+      "title": "الوحدة السابعة — المشاركة والتحدي (Unit 7)",
+      "title_en": "Unit 7: Taking part",
+      "theme_icon": "bolt_3d",
+      "words": [
+        {
+          "id": "grade4_curriculum_0359",
+          "en": "taking part",
+          "ar": "المشاركة",
+          "tts_text": "taking part",
+          "visual": "",
+          "audio": "assets/audio/taking_part.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0360",
+          "en": "challenge",
+          "ar": "تحدٍّ",
+          "tts_text": "challenge",
+          "visual": "",
+          "audio": "assets/audio/challenge.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0361",
+          "en": "badge",
+          "ar": "شارة",
+          "tts_text": "badge",
+          "visual": "",
+          "audio": "assets/audio/badge.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0362",
+          "en": "form",
+          "ar": "استمارة / نموذج",
+          "tts_text": "form",
+          "visual": "",
+          "audio": "assets/audio/form.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0363",
+          "en": "score",
+          "ar": "نتيجة / نقاط",
+          "tts_text": "score",
+          "visual": "",
+          "audio": "assets/audio/score.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0364",
+          "en": "correct",
+          "ar": "صحيح",
+          "tts_text": "correct",
+          "visual": "",
+          "audio": "assets/audio/correct.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0365",
+          "en": "picture dictionary",
+          "ar": "قاموس مصوّر",
+          "tts_text": "picture dictionary",
+          "visual": "",
+          "audio": "assets/audio/picture_dictionary.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0366",
+          "en": "bucket",
+          "ar": "دلو",
+          "tts_text": "bucket",
+          "visual": "",
+          "audio": "assets/audio/bucket.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0367",
+          "en": "borrow",
+          "ar": "يستعير",
+          "tts_text": "borrow",
+          "visual": "",
+          "audio": "assets/audio/borrow.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0368",
+          "en": "ready",
+          "ar": "مستعد / جاهز",
+          "tts_text": "ready",
+          "visual": "",
+          "audio": "assets/audio/ready.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0369",
+          "en": "cup",
+          "ar": "كأس",
+          "tts_text": "cup",
+          "visual": "",
+          "audio": "assets/audio/cup.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0370",
+          "en": "square",
+          "ar": "مربع",
+          "tts_text": "square",
+          "visual": "",
+          "audio": "assets/audio/square.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0371",
+          "en": "rectangle",
+          "ar": "مستطيل",
+          "tts_text": "rectangle",
+          "visual": "",
+          "audio": "assets/audio/rectangle.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0372",
+          "en": "triangle",
+          "ar": "مثلث",
+          "tts_text": "triangle",
+          "visual": "",
+          "audio": "assets/audio/triangle.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0373",
+          "en": "circle",
+          "ar": "دائرة",
+          "tts_text": "circle",
+          "visual": "",
+          "audio": "assets/audio/circle.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0374",
+          "en": "must",
+          "ar": "يجب",
+          "tts_text": "must",
+          "visual": "",
+          "audio": "assets/audio/must.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0375",
+          "en": "mustn't",
+          "ar": "لا يجب / ممنوع",
+          "tts_text": "mustn't",
+          "visual": "",
+          "audio": "assets/audio/mustn_t.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0376",
+          "en": "healthy food",
+          "ar": "طعام صحي",
+          "tts_text": "healthy food",
+          "visual": "",
+          "audio": "assets/audio/healthy_food.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0377",
+          "en": "bike race",
+          "ar": "سباق الدراجات",
+          "tts_text": "bike race",
+          "visual": "",
+          "audio": "assets/audio/bike_race.mp3"
+        },
+        {
+          "id": "grade4_curriculum_0378",
+          "en": "alphabetical order",
+          "ar": "الترتيب الأبجدي",
+          "tts_text": "alphabetical order",
+          "visual": "",
+          "audio": "assets/audio/alphabetical_order.mp3"
+        }
+      ]
+    }
+  ]
+}

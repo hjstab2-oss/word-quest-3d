@@ -1,0 +1,10 @@
+{
+  "version": "1.2.0",
+  "build_number": 3,
+  "min_supported_build": 1,
+  "release_notes_ar": "إطلاق محرك القيادة ثلاثي الأبعاد 3D بجودة Traffic Racer مع 17 سيارة عراقية ثلاثية الأبعاد، معرض سيارات تفاعلي 360°، وورشة طلاء لشراء وتبديل ألوان السيارات بالعملات!",
+  "apk_url_arm64": "https://github.com/hjstab2-oss/word-quest-3d/releases/download/v1.2.0/app-arm64-v8a-release.apk",
+  "apk_url_armeabi": "https://github.com/hjstab2-oss/word-quest-3d/releases/download/v1.2.0/app-armeabi-v7a-release.apk",
+  "apk_url_universal": "https://github.com/hjstab2-oss/word-quest-3d/releases/download/v1.2.0/app-arm64-v8a-release.apk",
+  "force_update": false
+}

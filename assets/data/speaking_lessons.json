@@ -1,0 +1,750 @@
+{
+  "schema_version": 1,
+  "book_id": "grade4_speaking_book",
+  "title": "نادي المحادثة — الصف الرابع",
+  "subtitle": "English Speaking Book — تعلّم المحادثة والتعبير بثقة",
+  "tips": [
+    {
+      "en": "Listen carefully.",
+      "ar": "استمع بانتباه."
+    },
+    {
+      "en": "Speak clearly.",
+      "ar": "تحدث بوضوح."
+    },
+    {
+      "en": "Practise with your classmates.",
+      "ar": "تدرّب مع زملائك."
+    },
+    {
+      "en": "Do not be afraid of making mistakes.",
+      "ar": "لا تخف من ارتكاب الأخطاء."
+    },
+    {
+      "en": "Use your own ideas when you speak.",
+      "ar": "استخدم أفكارك الخاصة عندما تتحدث."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "ch1",
+      "order": 1,
+      "title_en": "Chapter 1: Introducing Myself and Others",
+      "title_ar": "الفصل الأول: التعارف والتحدث عن النفس والآخرين",
+      "lessons": [
+        {
+          "lesson_id": "ch1_l1",
+          "order": 1,
+          "title_en": "Lesson 1: Greetings and Introducing Yourself",
+          "title_ar": "الدرس الأول: التحية والتعريف بالنفس",
+          "icon": "wave",
+          "accent_color": "#0EA5E9",
+          "context_en": "Ali meets a new student at school.",
+          "context_ar": "علي يلتقي بطالب جديد في المدرسة.",
+          "characters": [
+            {
+              "id": "ali",
+              "name_en": "Ali",
+              "name_ar": "علي",
+              "voice": "en-GB-RyanNeural",
+              "side": "left",
+              "avatar": "explorer_boy"
+            },
+            {
+              "id": "ahmad",
+              "name_en": "Ahmad",
+              "name_ar": "أحمد",
+              "voice": "en-GB-ThomasNeural",
+              "side": "right",
+              "avatar": "helper_robot"
+            }
+          ],
+          "conversation": [
+            {
+              "id": "ch1_l1_c01",
+              "speaker": "ali",
+              "en": "Hello! Good morning.",
+              "ar": "مرحباً! صباح الخير.",
+              "audio": "assets/audio/speaking/ch1_l1_c01.mp3",
+              "distractors": [
+                "Goodbye! Good night.",
+                "I am ten years old."
+              ]
+            },
+            {
+              "id": "ch1_l1_c02",
+              "speaker": "ahmad",
+              "en": "Good morning!",
+              "ar": "صباح الخير!",
+              "audio": "assets/audio/speaking/ch1_l1_c02.mp3",
+              "distractors": [
+                "I live in Baghdad.",
+                "Thank you, goodbye."
+              ]
+            },
+            {
+              "id": "ch1_l1_c03",
+              "speaker": "ali",
+              "en": "My name is Ali. What's your name?",
+              "ar": "اسمي علي. ما اسمك؟",
+              "audio": "assets/audio/speaking/ch1_l1_c03.mp3",
+              "distractors": [
+                "How old is your brother?",
+                "Welcome to our class!"
+              ]
+            },
+            {
+              "id": "ch1_l1_c04",
+              "speaker": "ahmad",
+              "en": "My name is Ahmad. Nice to meet you.",
+              "ar": "اسمي أحمد. سعيد بلقائك.",
+              "audio": "assets/audio/speaking/ch1_l1_c04.mp3",
+              "distractors": [
+                "I am in Grade Four.",
+                "I am nine years old."
+              ]
+            },
+            {
+              "id": "ch1_l1_c05",
+              "speaker": "ali",
+              "en": "Nice to meet you, too. How are you today?",
+              "ar": "وأنا سعيد بلقائك أيضاً. كيف حالك اليوم؟",
+              "audio": "assets/audio/speaking/ch1_l1_c05.mp3",
+              "distractors": [
+                "Where do you live?",
+                "My name is Ali."
+              ]
+            },
+            {
+              "id": "ch1_l1_c06",
+              "speaker": "ahmad",
+              "en": "I'm fine, thank you. And you?",
+              "ar": "أنا بخير، شكراً لك. وأنت؟",
+              "audio": "assets/audio/speaking/ch1_l1_c06.mp3",
+              "distractors": [
+                "I'm in Grade Four.",
+                "Good morning!"
+              ]
+            },
+            {
+              "id": "ch1_l1_c07",
+              "speaker": "ali",
+              "en": "I'm great! How old are you?",
+              "ar": "أنا رائع! كم عمرك؟",
+              "audio": "assets/audio/speaking/ch1_l1_c07.mp3",
+              "distractors": [
+                "What's your name?",
+                "Welcome to our class!"
+              ]
+            },
+            {
+              "id": "ch1_l1_c08",
+              "speaker": "ahmad",
+              "en": "I'm nine years old. What about you?",
+              "ar": "عمري تسع سنوات. وماذا عنك؟",
+              "audio": "assets/audio/speaking/ch1_l1_c08.mp3",
+              "distractors": [
+                "I'm fine, thank you.",
+                "My name is Ahmad."
+              ]
+            },
+            {
+              "id": "ch1_l1_c09",
+              "speaker": "ali",
+              "en": "I'm ten. Which class are you in?",
+              "ar": "عمري عشر سنوات. في أي صف أنت؟",
+              "audio": "assets/audio/speaking/ch1_l1_c09.mp3",
+              "distractors": [
+                "How are you today?",
+                "Nice to meet you!"
+              ]
+            },
+            {
+              "id": "ch1_l1_c10",
+              "speaker": "ahmad",
+              "en": "I'm in Grade Four.",
+              "ar": "أنا في الصف الرابع.",
+              "audio": "assets/audio/speaking/ch1_l1_c10.mp3",
+              "distractors": [
+                "I'm nine years old.",
+                "I'm fine, thank you."
+              ]
+            },
+            {
+              "id": "ch1_l1_c11",
+              "speaker": "ali",
+              "en": "Welcome to our class!",
+              "ar": "أهلاً بك في صفنا!",
+              "audio": "assets/audio/speaking/ch1_l1_c11.mp3",
+              "distractors": [
+                "How old are you?",
+                "What's your name?"
+              ]
+            },
+            {
+              "id": "ch1_l1_c12",
+              "speaker": "ahmad",
+              "en": "Thank you! I'm happy to be here.",
+              "ar": "شكراً لك! أنا سعيد بوجودي هنا.",
+              "audio": "assets/audio/speaking/ch1_l1_c12.mp3",
+              "distractors": [
+                "Which class are you in?",
+                "I'm ten years old."
+              ]
+            }
+          ],
+          "key_vocabulary": [
+            {
+              "en": "Hello",
+              "ar": "مرحباً",
+              "audio": "assets/audio/hello.mp3"
+            },
+            {
+              "en": "Good morning",
+              "ar": "صباح الخير",
+              "audio": "assets/audio/good_morning.mp3"
+            },
+            {
+              "en": "Name",
+              "ar": "اسم",
+              "audio": "assets/audio/name.mp3"
+            },
+            {
+              "en": "Nice to meet you",
+              "ar": "سعيد بلقائك",
+              "audio": "assets/audio/nice_to_meet_you.mp3"
+            },
+            {
+              "en": "How are you?",
+              "ar": "كيف حالك؟",
+              "audio": "assets/audio/how_are_you.mp3"
+            },
+            {
+              "en": "Fine",
+              "ar": "بخير",
+              "audio": "assets/audio/fine.mp3"
+            },
+            {
+              "en": "Great",
+              "ar": "رائع / ممتاز",
+              "audio": "assets/audio/great.mp3"
+            },
+            {
+              "en": "How old",
+              "ar": "كم العمر",
+              "audio": "assets/audio/how_old.mp3"
+            },
+            {
+              "en": "Grade",
+              "ar": "صف دراسي",
+              "audio": "assets/audio/grade.mp3"
+            },
+            {
+              "en": "Welcome",
+              "ar": "أهلاً وسهلاً",
+              "audio": "assets/audio/welcome.mp3"
+            }
+          ],
+          "useful_expressions": [
+            {
+              "id": "ch1_l1_e01",
+              "pattern_en": "My name is ___.",
+              "example_en": "My name is Ali.",
+              "ar": "اسمي ...",
+              "tiles": [
+                "My",
+                "name",
+                "is",
+                "Ali."
+              ],
+              "audio": "assets/audio/speaking/ch1_l1_e01.mp3"
+            },
+            {
+              "id": "ch1_l1_e02",
+              "pattern_en": "I am ___ years old.",
+              "example_en": "I am ten years old.",
+              "ar": "عمري ... سنوات.",
+              "tiles": [
+                "I",
+                "am",
+                "ten",
+                "years",
+                "old."
+              ],
+              "audio": "assets/audio/speaking/ch1_l1_e02.mp3"
+            },
+            {
+              "id": "ch1_l1_e03",
+              "pattern_en": "I am in Grade Four.",
+              "example_en": "I am in Grade Four.",
+              "ar": "أنا في الصف الرابع.",
+              "tiles": [
+                "I",
+                "am",
+                "in",
+                "Grade",
+                "Four."
+              ],
+              "audio": "assets/audio/speaking/ch1_l1_e03.mp3"
+            },
+            {
+              "id": "ch1_l1_e04",
+              "pattern_en": "Nice to meet you.",
+              "example_en": "Nice to meet you.",
+              "ar": "سعيد بلقائك.",
+              "tiles": [
+                "Nice",
+                "to",
+                "meet",
+                "you."
+              ],
+              "audio": "assets/audio/speaking/ch1_l1_e04.mp3"
+            },
+            {
+              "id": "ch1_l1_e05",
+              "pattern_en": "I am happy to be here.",
+              "example_en": "I am happy to be here.",
+              "ar": "أنا سعيد بوجودي هنا.",
+              "tiles": [
+                "I",
+                "am",
+                "happy",
+                "to",
+                "be",
+                "here."
+              ],
+              "audio": "assets/audio/speaking/ch1_l1_e05.mp3"
+            }
+          ],
+          "speaking_topic": {
+            "title_en": "Introduce Yourself",
+            "title_ar": "عرّف بنفسك",
+            "instruction_ar": "املأ فراغاتك الحقيقية واستمع لنصك، ثم جرّب إلقاءه بدون قراءة!",
+            "template_en": "Hello! My name is {name}. I am {age} years old. I am in Grade Four. I study at {school} School. I live in {city}. I like learning English. I am happy to meet new friends.",
+            "template_ar": "مرحباً! اسمي {name}. عمري {age} سنوات. أنا في الصف الرابع. أدرس في مدرسة {school}. أعيش في {city}. أحب تعلم اللغة الإنجليزية. أنا سعيد بلقاء أصدقاء جدد.",
+            "fields": [
+              {
+                "key": "name",
+                "label_ar": "اسمك بالإنجليزية",
+                "placeholder": "Mohammed",
+                "default": "Mohammed"
+              },
+              {
+                "key": "age",
+                "label_ar": "عمرك",
+                "placeholder": "ten",
+                "default": "ten"
+              },
+              {
+                "key": "school",
+                "label_ar": "اسم مدرستك",
+                "placeholder": "Al-Razi",
+                "default": "Al-Razi"
+              },
+              {
+                "key": "city",
+                "label_ar": "مدينتك",
+                "placeholder": "Najaf",
+                "default": "Najaf"
+              }
+            ],
+            "sample_audio": "assets/audio/speaking/ch1_l1_topic.mp3"
+          },
+          "interview_questions": [
+            {
+              "id": "ch1_l1_q01",
+              "q_en": "What is your name?",
+              "q_ar": "ما اسمك؟",
+              "starter_en": "My name is ...",
+              "sample_answer_en": "My name is Mohammed.",
+              "audio": "assets/audio/speaking/ch1_l1_q01.mp3"
+            },
+            {
+              "id": "ch1_l1_q02",
+              "q_en": "How old are you?",
+              "q_ar": "كم عمرك؟",
+              "starter_en": "I am ... years old.",
+              "sample_answer_en": "I am ten years old.",
+              "audio": "assets/audio/speaking/ch1_l1_q02.mp3"
+            },
+            {
+              "id": "ch1_l1_q03",
+              "q_en": "Which class are you in?",
+              "q_ar": "في أي صف أنت؟",
+              "starter_en": "I am in Grade ...",
+              "sample_answer_en": "I am in Grade Four.",
+              "audio": "assets/audio/speaking/ch1_l1_q03.mp3"
+            },
+            {
+              "id": "ch1_l1_q04",
+              "q_en": "Where do you live?",
+              "q_ar": "أين تسكن؟",
+              "starter_en": "I live in ...",
+              "sample_answer_en": "I live in Najaf.",
+              "audio": "assets/audio/speaking/ch1_l1_q04.mp3"
+            },
+            {
+              "id": "ch1_l1_q05",
+              "q_en": "What do you like about your school?",
+              "q_ar": "ما الذي تحبه في مدرستك؟",
+              "starter_en": "I like ... at my school.",
+              "sample_answer_en": "I like my teachers and my friends at my school.",
+              "audio": "assets/audio/speaking/ch1_l1_q05.mp3"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ch1_l2",
+          "order": 2,
+          "title_en": "Lesson 2: My Family and My Friends",
+          "title_ar": "الدرس الثاني: عائلتي وأصدقائي",
+          "icon": "family",
+          "accent_color": "#10B981",
+          "context_en": "Sara is talking to her friend Noor.",
+          "context_ar": "سارة تتحدث مع صديقتها نور.",
+          "characters": [
+            {
+              "id": "sara",
+              "name_en": "Sara",
+              "name_ar": "سارة",
+              "voice": "en-GB-SoniaNeural",
+              "side": "left",
+              "avatar": "explorer_boy"
+            },
+            {
+              "id": "noor",
+              "name_en": "Noor",
+              "name_ar": "نور",
+              "voice": "en-GB-LibbyNeural",
+              "side": "right",
+              "avatar": "helper_robot"
+            }
+          ],
+          "conversation": [
+            {
+              "id": "ch1_l2_c01",
+              "speaker": "sara",
+              "en": "Hi, Noor! Can you tell me about your family?",
+              "ar": "مرحباً يا نور! هل يمكنك أن تخبريني عن عائلتك؟",
+              "audio": "assets/audio/speaking/ch1_l2_c01.mp3",
+              "distractors": [
+                "Which class are you in?",
+                "Goodbye, see you tomorrow!"
+              ]
+            },
+            {
+              "id": "ch1_l2_c02",
+              "speaker": "noor",
+              "en": "Of course! I have a small family. I live with my parents and my brother.",
+              "ar": "بالطبع! لدي عائلة صغيرة. أعيش مع والديّ وأخي.",
+              "audio": "assets/audio/speaking/ch1_l2_c02.mp3",
+              "distractors": [
+                "I am in Grade Four.",
+                "My best friend is Mariam."
+              ]
+            },
+            {
+              "id": "ch1_l2_c03",
+              "speaker": "sara",
+              "en": "How old is your brother?",
+              "ar": "كم عمر أخيك؟",
+              "audio": "assets/audio/speaking/ch1_l2_c03.mp3",
+              "distractors": [
+                "What is your name?",
+                "Where is your school?"
+              ]
+            },
+            {
+              "id": "ch1_l2_c04",
+              "speaker": "noor",
+              "en": "He is seven years old. He is funny and active.",
+              "ar": "عمره سبع سنوات. إنه مضحك ونشيط.",
+              "audio": "assets/audio/speaking/ch1_l2_c04.mp3",
+              "distractors": [
+                "We like watching films.",
+                "I tidy my room."
+              ]
+            },
+            {
+              "id": "ch1_l2_c05",
+              "speaker": "sara",
+              "en": "Do you help your family at home?",
+              "ar": "هل تساعدين عائلتك في المنزل؟",
+              "audio": "assets/audio/speaking/ch1_l2_c05.mp3",
+              "distractors": [
+                "Why do you like her?",
+                "How old is your brother?"
+              ]
+            },
+            {
+              "id": "ch1_l2_c06",
+              "speaker": "noor",
+              "en": "Yes, I do. I tidy my room and help my mother set the table.",
+              "ar": "نعم، أفعل. أرتب غرفتي وأساعد أمي في تجهيز المائدة.",
+              "audio": "assets/audio/speaking/ch1_l2_c06.mp3",
+              "distractors": [
+                "He is seven years old.",
+                "Nice to meet you!"
+              ]
+            },
+            {
+              "id": "ch1_l2_c07",
+              "speaker": "sara",
+              "en": "That's nice! What do you like doing with your family?",
+              "ar": "هذا لطيف! ماذا تحبين أن تفعلي مع عائلتك؟",
+              "audio": "assets/audio/speaking/ch1_l2_c07.mp3",
+              "distractors": [
+                "How are you today?",
+                "What is your school's name?"
+              ]
+            },
+            {
+              "id": "ch1_l2_c08",
+              "speaker": "noor",
+              "en": "We like eating dinner together and watching films.",
+              "ar": "نحب تناول العشاء معاً ومشاهدة الأفلام.",
+              "audio": "assets/audio/speaking/ch1_l2_c08.mp3",
+              "distractors": [
+                "I live with my parents.",
+                "She is kind and helpful."
+              ]
+            },
+            {
+              "id": "ch1_l2_c09",
+              "speaker": "sara",
+              "en": "What about your friends? Who is your best friend?",
+              "ar": "وماذا عن أصدقائك؟ من هي أعز صديقة لك؟",
+              "audio": "assets/audio/speaking/ch1_l2_c09.mp3",
+              "distractors": [
+                "Do you help your family at home?",
+                "How old are you?"
+              ]
+            },
+            {
+              "id": "ch1_l2_c10",
+              "speaker": "noor",
+              "en": "My best friend is Mariam. She is kind, helpful, and cheerful.",
+              "ar": "أعز صديقاتي هي مريم. إنها لطيفة ومتعاونة ومرحة.",
+              "audio": "assets/audio/speaking/ch1_l2_c10.mp3",
+              "distractors": [
+                "He is funny and active.",
+                "We like eating dinner together."
+              ]
+            },
+            {
+              "id": "ch1_l2_c11",
+              "speaker": "sara",
+              "en": "Why do you like her?",
+              "ar": "لماذا تحبينها؟",
+              "audio": "assets/audio/speaking/ch1_l2_c11.mp3",
+              "distractors": [
+                "Who is your best friend?",
+                "How many brothers do you have?"
+              ]
+            },
+            {
+              "id": "ch1_l2_c12",
+              "speaker": "noor",
+              "en": "Because she helps me when I have a problem, and we enjoy playing together.",
+              "ar": "لأنها تساعدني عندما أواجه مشكلة، ونستمتع باللعب معاً.",
+              "audio": "assets/audio/speaking/ch1_l2_c12.mp3",
+              "distractors": [
+                "I tidy my room every day.",
+                "I have a small family."
+              ]
+            }
+          ],
+          "key_vocabulary": [
+            {
+              "en": "Family",
+              "ar": "عائلة",
+              "audio": "assets/audio/family.mp3"
+            },
+            {
+              "en": "Parents",
+              "ar": "الوالدان",
+              "audio": "assets/audio/parents.mp3"
+            },
+            {
+              "en": "Brother",
+              "ar": "أخ",
+              "audio": "assets/audio/brother.mp3"
+            },
+            {
+              "en": "Small",
+              "ar": "صغير",
+              "audio": "assets/audio/small.mp3"
+            },
+            {
+              "en": "Funny",
+              "ar": "مضحك",
+              "audio": "assets/audio/funny.mp3"
+            },
+            {
+              "en": "Active",
+              "ar": "نشيط",
+              "audio": "assets/audio/active.mp3"
+            },
+            {
+              "en": "Tidy",
+              "ar": "يرتب",
+              "audio": "assets/audio/tidy.mp3"
+            },
+            {
+              "en": "Set the table",
+              "ar": "يجهز المائدة",
+              "audio": "assets/audio/set_the_table.mp3"
+            },
+            {
+              "en": "Helpful",
+              "ar": "متعاون",
+              "audio": "assets/audio/helpful.mp3"
+            },
+            {
+              "en": "Cheerful",
+              "ar": "مرح",
+              "audio": "assets/audio/cheerful.mp3"
+            },
+            {
+              "en": "Together",
+              "ar": "معاً",
+              "audio": "assets/audio/together.mp3"
+            },
+            {
+              "en": "Problem",
+              "ar": "مشكلة",
+              "audio": "assets/audio/problem.mp3"
+            }
+          ],
+          "useful_expressions": [
+            {
+              "id": "ch1_l2_e01",
+              "pattern_en": "I live with ___.",
+              "example_en": "I live with my parents.",
+              "ar": "أعيش مع ...",
+              "tiles": [
+                "I",
+                "live",
+                "with",
+                "my",
+                "parents."
+              ],
+              "audio": "assets/audio/speaking/ch1_l2_e01.mp3"
+            },
+            {
+              "id": "ch1_l2_e02",
+              "pattern_en": "I help my family by ___.",
+              "example_en": "I help my family by tidying my room.",
+              "ar": "أساعد عائلتي من خلال ...",
+              "tiles": [
+                "I",
+                "help",
+                "my",
+                "family",
+                "by",
+                "tidying",
+                "my",
+                "room."
+              ],
+              "audio": "assets/audio/speaking/ch1_l2_e02.mp3"
+            },
+            {
+              "id": "ch1_l2_e03",
+              "pattern_en": "My best friend is ___.",
+              "example_en": "My best friend is Ali.",
+              "ar": "أعز أصدقائي هو / هي ...",
+              "tiles": [
+                "My",
+                "best",
+                "friend",
+                "is",
+                "Ali."
+              ],
+              "audio": "assets/audio/speaking/ch1_l2_e03.mp3"
+            },
+            {
+              "id": "ch1_l2_e04",
+              "pattern_en": "I like him / her because ___.",
+              "example_en": "I like him because he is kind.",
+              "ar": "أحبه / أحبها لأن ...",
+              "tiles": [
+                "I",
+                "like",
+                "him",
+                "because",
+                "he",
+                "is",
+                "kind."
+              ],
+              "audio": "assets/audio/speaking/ch1_l2_e04.mp3"
+            },
+            {
+              "id": "ch1_l2_e05",
+              "pattern_en": "We enjoy ___ together.",
+              "example_en": "We enjoy playing together.",
+              "ar": "نستمتع بـ ... معاً.",
+              "tiles": [
+                "We",
+                "enjoy",
+                "playing",
+                "together."
+              ],
+              "audio": "assets/audio/speaking/ch1_l2_e05.mp3"
+            }
+          ],
+          "speaking_topic": {
+            "title_en": "My Family",
+            "title_ar": "عائلتي",
+            "instruction_ar": "استمع للفقرة وتدرّب على نطقها، ثم أخفِ النص وجرّب التحدث عن عائلتك بنفسك!",
+            "template_en": "I live with my family. My family is important to me. We spend time together and help each other. I like talking and playing with my family. I also have friends who make me happy. A good friend is kind, honest, and helpful.",
+            "template_ar": "أعيش مع عائلتي. عائلتي مهمة بالنسبة لي. نقضي الوقت معاً ونساعد بعضنا البعض. أحب التحدث واللعب مع عائلتي. لدي أيضاً أصدقاء يجعلونني سعيداً. الصديق الجيد يكون لطيفاً وصادقاً ومتعاوناً.",
+            "fields": [],
+            "sample_audio": "assets/audio/speaking/ch1_l2_topic.mp3"
+          },
+          "interview_questions": [
+            {
+              "id": "ch1_l2_q01",
+              "q_en": "How many people are there in your family?",
+              "q_ar": "كم عدد الأشخاص في عائلتك؟",
+              "starter_en": "There are ... people in my family.",
+              "sample_answer_en": "There are five people in my family.",
+              "audio": "assets/audio/speaking/ch1_l2_q01.mp3"
+            },
+            {
+              "id": "ch1_l2_q02",
+              "q_en": "Who do you spend the most time with?",
+              "q_ar": "مع من تقضي معظم وقتك؟",
+              "starter_en": "I spend the most time with ...",
+              "sample_answer_en": "I spend the most time with my family and my sister.",
+              "audio": "assets/audio/speaking/ch1_l2_q02.mp3"
+            },
+            {
+              "id": "ch1_l2_q03",
+              "q_en": "How do you help at home?",
+              "q_ar": "كيف تساعد في المنزل؟",
+              "starter_en": "I help my family by ...",
+              "sample_answer_en": "I tidy my room and help my parents.",
+              "audio": "assets/audio/speaking/ch1_l2_q03.mp3"
+            },
+            {
+              "id": "ch1_l2_q04",
+              "q_en": "Describe your best friend.",
+              "q_ar": "صف أعز أصدقائك.",
+              "starter_en": "My best friend is ... He is ...",
+              "sample_answer_en": "My best friend is kind, funny, and helpful.",
+              "audio": "assets/audio/speaking/ch1_l2_q04.mp3"
+            },
+            {
+              "id": "ch1_l2_q05",
+              "q_en": "What makes someone a good friend?",
+              "q_ar": "ما الذي يجعل الشخص صديقاً جيداً؟",
+              "starter_en": "A good friend is ...",
+              "sample_answer_en": "A good friend is kind, honest, and helpful.",
+              "audio": "assets/audio/speaking/ch1_l2_q05.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
