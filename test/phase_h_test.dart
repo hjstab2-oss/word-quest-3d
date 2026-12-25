@@ -277,18 +277,18 @@ void main() {
           jsonDecode(rawManifest) as Map<String, dynamic>,
         );
 
-        expect(manifest.version, '1.2.0');
-        expect(manifest.buildNumber, 3);
+        expect(manifest.version, '1.2.1');
+        expect(manifest.buildNumber, 4);
         expect(
-          manifest.isNewerThan(currentBuild: 2, currentVersion: '1.1.0'),
+          manifest.isNewerThan(currentBuild: 3, currentVersion: '1.2.0'),
           isTrue,
         );
         expect(
-          manifest.isNewerThan(currentBuild: 3, currentVersion: '1.2.0'),
+          manifest.isNewerThan(currentBuild: 4, currentVersion: '1.2.1'),
           isFalse,
         );
         expect(
-          manifest.isNewerThan(currentBuild: 4, currentVersion: '1.3.0'),
+          manifest.isNewerThan(currentBuild: 5, currentVersion: '1.3.0'),
           isFalse,
         );
 

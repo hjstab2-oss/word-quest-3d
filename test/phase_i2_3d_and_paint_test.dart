@@ -181,15 +181,15 @@ void main() {
         expect(content.contains('http://'), isFalse, reason: 'External URL leaked in $p');
       }
 
-      // Verify root version.json targets v1.2.0 build 3 on hjstab2-oss/word-quest-3d
+      // Verify root version.json targets v1.2.1 build 4 on hjstab2-oss/word-quest-3d
       final verMap =
           jsonDecode(File('version.json').readAsStringSync()) as Map<String, dynamic>;
       final manifest = AppUpdateManifest.fromJson(verMap);
-      expect(manifest.version, '1.2.0');
-      expect(manifest.buildNumber, 3);
+      expect(manifest.version, '1.2.1');
+      expect(manifest.buildNumber, 4);
       expect(
         manifest.apkUrlArm64,
-        'https://github.com/hjstab2-oss/word-quest-3d/releases/download/v1.2.0/app-arm64-v8a-release.apk',
+        'https://github.com/hjstab2-oss/word-quest-3d/releases/download/v1.2.1/app-arm64-v8a-release.apk',
       );
       expect(
         UpdateService.manifestUrl,

@@ -44,6 +44,7 @@ class _CarsShowroomScreenState extends ConsumerState<CarsShowroomScreen>
   bool _use3DStage = true;
   bool _webReady = false;
   bool _webFailed = false;
+  String? _webErrorMessage;
   String? _loadedModelKey;
   CarPaintOption? _previewPaint;
 
@@ -59,7 +60,16 @@ class _CarsShowroomScreenState extends ConsumerState<CarsShowroomScreen>
   }
 
   Future<void> _initShowroom3D() async {
+    if (mounted) {
+      setState(() {
+        _webFailed = false;
+        _webErrorMessage = null;
+        _webReady = false;
+        _loadedModelKey = null;
+      });
+    }
     try {
+      await LocalAssetServer.instance.ensureStarted();
       final url = await LocalAssetServer.instance.urlForAsset(
         'assets/web/driving3d/showroom.html',
       );
@@ -67,6 +77,24 @@ class _CarsShowroomScreenState extends ConsumerState<CarsShowroomScreen>
       final ctrl = WebViewController()
         ..setJavaScriptMode(JavaScriptMode.unrestricted)
         ..setBackgroundColor(const Color(0xFF0F172A))
+        ..setOnConsoleMessage((JavaScriptConsoleMessage msg) {
+          debugPrint('[Showroom3D ${msg.level.name}] ${msg.message}');
+        })
+        ..setNavigationDelegate(
+          NavigationDelegate(
+            onWebResourceError: (WebResourceError err) {
+              debugPrint(
+                '[Showroom3D WebError] code=${err.errorCode} main=${err.isForMainFrame} desc=${err.description}',
+              );
+              if (err.isForMainFrame == true && mounted) {
+                setState(() {
+                  _webFailed = true;
+                  _webErrorMessage = err.description;
+                });
+              }
+            },
+          ),
+        )
         ..addJavaScriptChannel(
           'ShowroomBridge',
           onMessageReceived: (JavaScriptMessage msg) {
@@ -75,14 +103,19 @@ class _CarsShowroomScreenState extends ConsumerState<CarsShowroomScreen>
               final type = data['type']?.toString();
               if (type == 'ready') {
                 if (mounted) {
-                  setState(() => _webReady = true);
+                  setState(() {
+                    _webReady = true;
+                    _webFailed = false;
+                    _webErrorMessage = null;
+                  });
                   _loadedModelKey = null;
                 }
               } else if (type == 'error') {
+                debugPrint('[Showroom3D JS Error] ${data['message']}');
                 if (mounted) {
                   setState(() {
                     _webFailed = true;
-                    _use3DStage = false;
+                    _webErrorMessage = data['message']?.toString();
                   });
                 }
               }
@@ -93,11 +126,12 @@ class _CarsShowroomScreenState extends ConsumerState<CarsShowroomScreen>
       if (mounted) {
         setState(() => _webCtrl = ctrl);
       }
-    } catch (_) {
+    } catch (e) {
+      debugPrint('[Showroom3D Init Error] $e');
       if (mounted) {
         setState(() {
           _webFailed = true;
-          _use3DStage = false;
+          _webErrorMessage = e.toString();
         });
       }
     }
@@ -382,8 +416,94 @@ class _CarsShowroomScreenState extends ConsumerState<CarsShowroomScreen>
                         child: ListView(
                           padding: const EdgeInsets.fromLTRB(14, 4, 14, 10),
                           children: [
-                            // Interactive 3D Showroom Stage (with 2D Fallback Toggle)
-                            if (_use3DStage && _webCtrl != null && !_webFailed)
+                            // Interactive 3D Showroom Stage (with Arabic Retry Card & 2D Fallback Toggle)
+                            if (_use3DStage && _webFailed)
+                              Tactile3DCard(
+                                color: const Color(0xFF0F172A),
+                                rimColor: AppColors.coral,
+                                borderRadius: 24,
+                                depth: 5,
+                                padding: const EdgeInsets.all(18),
+                                child: Column(
+                                  children: [
+                                    const Text(
+                                      '⚠️',
+                                      style: TextStyle(fontSize: 34),
+                                    ),
+                                    const SizedBox(height: 8),
+                                    Text(
+                                      'تعذر تحميل العرض ثلاثي الأبعاد 3D',
+                                      textAlign: TextAlign.center,
+                                      style: AppTheme.arabicText(
+                                        fontSize: 16,
+                                        fontWeight: FontWeight.w900,
+                                        color: Colors.white,
+                                      ),
+                                    ),
+                                    if (_webErrorMessage != null &&
+                                        _webErrorMessage!.isNotEmpty) ...[
+                                      const SizedBox(height: 4),
+                                      Text(
+                                        _webErrorMessage!,
+                                        textAlign: TextAlign.center,
+                                        maxLines: 2,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: AppTheme.englishText(
+                                          fontSize: 11,
+                                          color: Colors.white60,
+                                        ),
+                                      ),
+                                    ],
+                                    const SizedBox(height: 12),
+                                    Row(
+                                      mainAxisAlignment:
+                                          MainAxisAlignment.center,
+                                      children: [
+                                        Tactile3DButton(
+                                          color: AppColors.ocean,
+                                          borderRadius: 14,
+                                          depth: 4,
+                                          padding: const EdgeInsets.symmetric(
+                                            horizontal: 14,
+                                            vertical: 9,
+                                          ),
+                                          onPressed: _initShowroom3D,
+                                          child: Text(
+                                            'إعادة المحاولة 🔄',
+                                            style: AppTheme.arabicText(
+                                              fontSize: 13,
+                                              fontWeight: FontWeight.w900,
+                                              color: Colors.white,
+                                            ),
+                                          ),
+                                        ),
+                                        const SizedBox(width: 10),
+                                        Tactile3DButton(
+                                          color: const Color(0xFF334155),
+                                          borderRadius: 14,
+                                          depth: 4,
+                                          padding: const EdgeInsets.symmetric(
+                                            horizontal: 14,
+                                            vertical: 9,
+                                          ),
+                                          onPressed: () => setState(
+                                            () => _use3DStage = false,
+                                          ),
+                                          child: Text(
+                                            'استخدام العرض 2D',
+                                            style: AppTheme.arabicText(
+                                              fontSize: 13,
+                                              fontWeight: FontWeight.w900,
+                                              color: Colors.white,
+                                            ),
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                  ],
+                                ),
+                              )
+                            else if (_use3DStage && _webCtrl != null)
                               _Showroom3DStageCard(
                                 car: car,
                                 accent: accent,
@@ -413,28 +533,29 @@ class _CarsShowroomScreenState extends ConsumerState<CarsShowroomScreen>
                                     onSpeakName: () => AudioService.instance
                                         .playCarAudio(car.nameAudio, car.nameEn),
                                   ),
-                                  if (!_webFailed && _webCtrl != null) ...[
-                                    const SizedBox(height: 6),
-                                    Align(
-                                      alignment: Alignment.centerLeft,
-                                      child: TextButton.icon(
-                                        onPressed: () {
-                                          setState(() {
-                                            _use3DStage = true;
-                                            _loadedModelKey = null;
-                                          });
-                                        },
-                                        icon: const Icon(Icons.view_in_ar_rounded),
-                                        label: Text(
-                                          'العودة للمعاينة ثلاثية الأبعاد 3D',
-                                          style: AppTheme.arabicText(
-                                            fontSize: 12,
-                                            fontWeight: FontWeight.w800,
-                                          ),
+                                  const SizedBox(height: 6),
+                                  Align(
+                                    alignment: Alignment.centerLeft,
+                                    child: TextButton.icon(
+                                      onPressed: () {
+                                        setState(() {
+                                          _use3DStage = true;
+                                          _loadedModelKey = null;
+                                        });
+                                        if (_webFailed || _webCtrl == null) {
+                                          _initShowroom3D();
+                                        }
+                                      },
+                                      icon: const Icon(Icons.view_in_ar_rounded),
+                                      label: Text(
+                                        'العودة للمعاينة ثلاثية الأبعاد 3D',
+                                        style: AppTheme.arabicText(
+                                          fontSize: 12,
+                                          fontWeight: FontWeight.w800,
                                         ),
                                       ),
                                     ),
-                                  ],
+                                  ),
                                 ],
                               ),
 

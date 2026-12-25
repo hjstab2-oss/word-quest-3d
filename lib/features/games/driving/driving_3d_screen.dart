@@ -47,6 +47,7 @@ class Driving3DScreen extends ConsumerStatefulWidget {
     required this.mode,
     this.npcTraffic = const [],
     this.commands = const [],
+    this.consumeFuelOnReady = false,
   });
 
   final CarModel car;
@@ -54,6 +55,9 @@ class Driving3DScreen extends ConsumerStatefulWidget {
   final Driving3DMode mode;
   final List<NpcTrafficCar> npcTraffic;
   final List<DrivingCommand> commands;
+  /// When true, 1 fuel unit is deducted ONLY after the 3D WebView signals ready
+  /// so a load error never wastes the child's fuel.
+  final bool consumeFuelOnReady;
 
   @override
   ConsumerState<Driving3DScreen> createState() => _Driving3DScreenState();
@@ -69,6 +73,8 @@ class _Driving3DScreenState extends ConsumerState<Driving3DScreen> {
   bool _engineReady = false;
   bool _engineLoaded = false;
   bool _webFailed = false;
+  String? _webErrorMessage;
+  bool _fuelConsumed = false;
   int _liveKmh = 80;
 
   // Shared game telemetry
@@ -129,7 +135,16 @@ class _Driving3DScreenState extends ConsumerState<Driving3DScreen> {
   }
 
   Future<void> _initWebView() async {
+    if (mounted) {
+      setState(() {
+        _webFailed = false;
+        _webErrorMessage = null;
+        _engineReady = false;
+        _engineLoaded = false;
+      });
+    }
     try {
+      await LocalAssetServer.instance.ensureStarted();
       final url = await LocalAssetServer.instance.urlForAsset(
         'assets/web/driving3d/index.html',
       );
@@ -137,6 +152,24 @@ class _Driving3DScreenState extends ConsumerState<Driving3DScreen> {
       final ctrl = WebViewController()
         ..setJavaScriptMode(JavaScriptMode.unrestricted)
         ..setBackgroundColor(const Color(0xFF0F172A))
+        ..setOnConsoleMessage((JavaScriptConsoleMessage msg) {
+          debugPrint('[Driving3D ${msg.level.name}] ${msg.message}');
+        })
+        ..setNavigationDelegate(
+          NavigationDelegate(
+            onWebResourceError: (WebResourceError err) {
+              debugPrint(
+                '[Driving3D WebError] code=${err.errorCode} main=${err.isForMainFrame} desc=${err.description}',
+              );
+              if (err.isForMainFrame == true && mounted) {
+                setState(() {
+                  _webFailed = true;
+                  _webErrorMessage = err.description;
+                });
+              }
+            },
+          ),
+        )
         ..addJavaScriptChannel(
           'GameBridge',
           onMessageReceived: _handleBridgeMessage,
@@ -145,9 +178,21 @@ class _Driving3DScreenState extends ConsumerState<Driving3DScreen> {
       if (mounted) {
         setState(() => _webCtrl = ctrl);
       }
-    } catch (_) {
-      _fallbackTo2DFlame();
+    } catch (e) {
+      debugPrint('[Driving3D Init Error] $e');
+      if (mounted) {
+        setState(() {
+          _webFailed = true;
+          _webErrorMessage = e.toString();
+        });
+      }
     }
+  }
+
+  Future<void> _consumeFuelOnceIfNeeded() async {
+    if (!widget.consumeFuelOnReady || _fuelConsumed) return;
+    _fuelConsumed = true;
+    await ref.read(garageProvider.notifier).consumeFuel();
   }
 
   void _handleBridgeMessage(JavaScriptMessage msg) {
@@ -158,10 +203,15 @@ class _Driving3DScreenState extends ConsumerState<Driving3DScreen> {
       switch (type) {
         case 'ready':
           _engineReady = true;
+          _consumeFuelOnceIfNeeded();
           _boot3DEngine();
           break;
         case 'loaded':
-          setState(() => _engineLoaded = true);
+          setState(() {
+            _engineLoaded = true;
+            _webFailed = false;
+            _webErrorMessage = null;
+          });
           if (widget.mode == Driving3DMode.highway) {
             _spawnNextHighwayWord();
           } else {
@@ -189,7 +239,13 @@ class _Driving3DScreenState extends ConsumerState<Driving3DScreen> {
           }
           break;
         case 'error':
-          _fallbackTo2DFlame();
+          debugPrint('[Driving3D JS Error] ${data['message']}');
+          if (mounted) {
+            setState(() {
+              _webFailed = true;
+              _webErrorMessage = data['message']?.toString();
+            });
+          }
           break;
       }
     } catch (_) {}
@@ -211,8 +267,8 @@ class _Driving3DScreenState extends ConsumerState<Driving3DScreen> {
   }
 
   void _fallbackTo2DFlame() {
-    if (!mounted || _webFailed) return;
-    setState(() => _webFailed = true);
+    if (!mounted) return;
+    _consumeFuelOnceIfNeeded();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       Navigator.of(context).pushReplacement(
@@ -522,11 +578,97 @@ class _Driving3DScreenState extends ConsumerState<Driving3DScreen> {
                 else
                   _buildRadarPromptBar(),
 
-                // 3. Full-bleed 60 FPS Three.js 3D Viewport
+                // 3. Full-bleed 60 FPS Three.js 3D Viewport (with clean Arabic Retry Card on error)
                 Expanded(
                   child: Stack(
                     children: [
-                      if (_webCtrl != null)
+                      if (_webFailed)
+                        Center(
+                          child: Padding(
+                            padding: const EdgeInsets.all(20),
+                            child: Tactile3DCard(
+                              color: const Color(0xFF1E293B),
+                              rimColor: AppColors.coral,
+                              borderRadius: 24,
+                              depth: 5,
+                              padding: const EdgeInsets.all(20),
+                              child: Column(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  const Text('🚧', style: TextStyle(fontSize: 40)),
+                                  const SizedBox(height: 10),
+                                  Text(
+                                    'تعذر تحميل محرك القيادة ثلاثي الأبعاد 3D',
+                                    textAlign: TextAlign.center,
+                                    style: AppTheme.arabicText(
+                                      fontSize: 16.5,
+                                      fontWeight: FontWeight.w900,
+                                      color: Colors.white,
+                                    ),
+                                  ),
+                                  if (_webErrorMessage != null &&
+                                      _webErrorMessage!.isNotEmpty) ...[
+                                    const SizedBox(height: 6),
+                                    Text(
+                                      _webErrorMessage!,
+                                      textAlign: TextAlign.center,
+                                      maxLines: 2,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: AppTheme.englishText(
+                                        fontSize: 11.5,
+                                        color: Colors.white60,
+                                      ),
+                                    ),
+                                  ],
+                                  const SizedBox(height: 14),
+                                  Row(
+                                    mainAxisAlignment: MainAxisAlignment.center,
+                                    children: [
+                                      Tactile3DButton(
+                                        color: AppColors.ocean,
+                                        borderRadius: 14,
+                                        depth: 4,
+                                        padding: const EdgeInsets.symmetric(
+                                          horizontal: 14,
+                                          vertical: 10,
+                                        ),
+                                        onPressed: _initWebView,
+                                        child: Text(
+                                          'إعادة المحاولة 🔄',
+                                          style: AppTheme.arabicText(
+                                            fontSize: 13.5,
+                                            fontWeight: FontWeight.w900,
+                                            color: Colors.white,
+                                          ),
+                                        ),
+                                      ),
+                                      const SizedBox(width: 10),
+                                      Tactile3DButton(
+                                        color: AppColors.emerald,
+                                        borderRadius: 14,
+                                        depth: 4,
+                                        padding: const EdgeInsets.symmetric(
+                                          horizontal: 14,
+                                          vertical: 10,
+                                        ),
+                                        onPressed: _fallbackTo2DFlame,
+                                        child: Text(
+                                          'المحرك الخفيف 2.5D',
+                                          style: AppTheme.arabicText(
+                                            fontSize: 13.5,
+                                            fontWeight: FontWeight.w900,
+                                            color: Colors.white,
+                                          ),
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ),
+                        )
+                      else if (_webCtrl != null)
                         WebViewWidget(
                           controller: _webCtrl!,
                           gestureRecognizers: <
@@ -544,69 +686,78 @@ class _Driving3DScreenState extends ConsumerState<Driving3DScreen> {
                         ),
 
                       // Translucent Traffic-Racer KM/H Speedometer + Combo Badge
-                      Positioned(
-                        top: 10,
-                        left: 10,
-                        child: IgnorePointer(
-                          child: Container(
-                            padding: const EdgeInsets.symmetric(
-                              horizontal: 10,
-                              vertical: 5,
-                            ),
-                            decoration: BoxDecoration(
-                              color: Colors.black.withValues(alpha: 0.60),
-                              borderRadius: BorderRadius.circular(14),
-                              border: Border.all(
-                                color: AppColors.sunny.withValues(alpha: 0.7),
-                              ),
-                            ),
-                            child: Row(
-                              mainAxisSize: MainAxisSize.min,
-                              children: [
-                                Text(
-                                  '$_liveKmh',
-                                  style: AppTheme.englishText(
-                                    fontSize: 18,
-                                    fontWeight: FontWeight.w900,
-                                    color: AppColors.sunny,
-                                  ),
-                                ),
-                                const SizedBox(width: 4),
-                                Text(
-                                  'KM/H',
-                                  style: AppTheme.englishText(
-                                    fontSize: 10,
-                                    fontWeight: FontWeight.w800,
-                                    color: Colors.white70,
-                                  ),
-                                ),
-                              ],
-                            ),
-                          ),
-                        ),
-                      ),
-                      if (_combo >= 2)
+                      // Positioned cleanly below the top prompt/score bar with clear spacing
+                      if (!_webFailed)
                         Positioned(
-                          top: 10,
-                          right: 10,
+                          top: 14,
+                          left: 12,
+                          right: 12,
                           child: IgnorePointer(
-                            child: Container(
-                              padding: const EdgeInsets.symmetric(
-                                horizontal: 10,
-                                vertical: 5,
-                              ),
-                              decoration: BoxDecoration(
-                                color: AppColors.emerald.withValues(alpha: 0.9),
-                                borderRadius: BorderRadius.circular(14),
-                              ),
-                              child: Text(
-                                '🔥 كومبو ×$_combo',
-                                style: AppTheme.arabicText(
-                                  fontSize: 12,
-                                  fontWeight: FontWeight.w900,
-                                  color: Colors.white,
+                            child: Row(
+                              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                              children: [
+                                Container(
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 11,
+                                    vertical: 6,
+                                  ),
+                                  decoration: BoxDecoration(
+                                    color: Colors.black.withValues(alpha: 0.68),
+                                    borderRadius: BorderRadius.circular(14),
+                                    border: Border.all(
+                                      color: AppColors.sunny
+                                          .withValues(alpha: 0.78),
+                                      width: 1.5,
+                                    ),
+                                  ),
+                                  child: Row(
+                                    mainAxisSize: MainAxisSize.min,
+                                    children: [
+                                      Text(
+                                        '$_liveKmh',
+                                        style: AppTheme.englishText(
+                                          fontSize: 18,
+                                          fontWeight: FontWeight.w900,
+                                          color: AppColors.sunny,
+                                        ),
+                                      ),
+                                      const SizedBox(width: 4),
+                                      Text(
+                                        'KM/H',
+                                        style: AppTheme.englishText(
+                                          fontSize: 10.5,
+                                          fontWeight: FontWeight.w800,
+                                          color: Colors.white70,
+                                        ),
+                                      ),
+                                    ],
+                                  ),
                                 ),
-                              ),
+                                if (_combo >= 2)
+                                  Container(
+                                    padding: const EdgeInsets.symmetric(
+                                      horizontal: 11,
+                                      vertical: 6,
+                                    ),
+                                    decoration: BoxDecoration(
+                                      color: AppColors.emerald
+                                          .withValues(alpha: 0.92),
+                                      borderRadius: BorderRadius.circular(14),
+                                      border: Border.all(
+                                        color: Colors.white54,
+                                        width: 1.2,
+                                      ),
+                                    ),
+                                    child: Text(
+                                      '🔥 كومبو ×$_combo',
+                                      style: AppTheme.arabicText(
+                                        fontSize: 12,
+                                        fontWeight: FontWeight.w900,
+                                        color: Colors.white,
+                                      ),
+                                    ),
+                                  ),
+                              ],
                             ),
                           ),
                         ),
@@ -971,24 +1122,54 @@ class _Driving3DScreenState extends ConsumerState<Driving3DScreen> {
             const SizedBox(width: 8),
             Expanded(
               flex: 2,
-              child: Tactile3DButton(
-                color: canTurbo ? AppColors.orange : AppColors.slate,
-                borderRadius: 16,
-                depth: 4,
-                padding: const EdgeInsets.symmetric(vertical: 12),
-                onPressed: canTurbo
+              child: GestureDetector(
+                onTap: canTurbo
                     ? () {
                         AudioService.instance
                             .playCarEngine(widget.car.enginePitchHz + 45);
+                        if (globalHapticsEnabled) {
+                          HapticFeedback.mediumImpact();
+                        }
                         _webCtrl?.runJavaScript('window.activateTurbo();');
                       }
                     : null,
-                child: Text(
-                  '🔥 تيربو',
-                  style: AppTheme.arabicText(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w900,
-                    color: Colors.white,
+                child: AnimatedContainer(
+                  duration: const Duration(milliseconds: 180),
+                  padding: const EdgeInsets.symmetric(vertical: 12),
+                  decoration: BoxDecoration(
+                    gradient: canTurbo
+                        ? const LinearGradient(
+                            colors: [Color(0xFFFF6B00), Color(0xFFE63946)],
+                          )
+                        : null,
+                    color: canTurbo ? null : const Color(0xFF334155),
+                    borderRadius: BorderRadius.circular(16),
+                    border: Border.all(
+                      color: canTurbo
+                          ? const Color(0xFFFDE047)
+                          : const Color(0xFF475569),
+                      width: canTurbo ? 2.0 : 1.5,
+                    ),
+                    boxShadow: canTurbo
+                        ? [
+                            BoxShadow(
+                              color: const Color(0xFFFF6B00)
+                                  .withValues(alpha: 0.48),
+                              blurRadius: 10,
+                              offset: const Offset(0, 3),
+                            ),
+                          ]
+                        : null,
+                  ),
+                  alignment: Alignment.center,
+                  child: Text(
+                    'تيربو 🔥',
+                    style: AppTheme.arabicText(
+                      fontSize: 13.5,
+                      fontWeight: FontWeight.w900,
+                      color:
+                          canTurbo ? Colors.white : const Color(0xFF94A3B8),
+                    ),
                   ),
                 ),
               ),

@@ -40,17 +40,23 @@ class _DrivingHubScreenState extends ConsumerState<DrivingHubScreen> {
   Future<void> _launchWithFuelCheck(
     BuildContext context,
     CarModel car,
-    Widget Function() builder,
-  ) async {
+    Widget Function() builder, {
+    bool deferFuelTo3DReady = false,
+  }) async {
     final garage = ref.read(garageProvider);
     if (garage.dailyFuel <= 0) {
       final refilled = await _openFuelStationQuiz(context);
       if (!refilled || !context.mounted) return;
+      if (ref.read(garageProvider).dailyFuel <= 0) return;
     }
 
-    final ok = await ref.read(garageProvider.notifier).consumeFuel();
-    if (!ok || !context.mounted) return;
-    AudioService.instance.playCarEngine(car.enginePitchHz);
+    if (!deferFuelTo3DReady) {
+      final ok = await ref.read(garageProvider.notifier).consumeFuel();
+      if (!ok || !context.mounted) return;
+    }
+    try {
+      AudioService.instance.playCarEngine(car.enginePitchHz);
+    } catch (_) {}
     await Navigator.of(context).push(
       MaterialPageRoute<void>(builder: (_) => builder()),
     );
@@ -60,9 +66,27 @@ class _DrivingHubScreenState extends ConsumerState<DrivingHubScreen> {
     final result = await showModalBottomSheet<bool>(
       context: context,
       isScrollControlled: true,
+      isDismissible: true,
       backgroundColor: Colors.transparent,
-      builder: (_) => const _FuelStationQuizSheet(),
+      builder: (_) => const FuelStationQuizSheet(),
     );
+    if (result == true && context.mounted) {
+      ScaffoldMessenger.of(context).hideCurrentSnackBar();
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          backgroundColor: AppColors.emeraldDark,
+          content: Text(
+            '⛽ أحسنت! تم شحن +1 وقود بنجاح وأصبحت سيارتك جاهزة للانطلاق!',
+            style: AppTheme.arabicText(
+              fontSize: 13.5,
+              fontWeight: FontWeight.w900,
+              color: Colors.white,
+            ),
+          ),
+          duration: const Duration(seconds: 2),
+        ),
+      );
+    }
     return result == true;
   }
 
@@ -500,12 +524,14 @@ class _DrivingHubScreenState extends ConsumerState<DrivingHubScreen> {
                                     theme: _selectedTheme,
                                     mode: Driving3DMode.highway,
                                     npcTraffic: catalog.npcTraffic,
+                                    consumeFuelOnReady: true,
                                   )
                                 : WordHighwayScreen(
                                     car: car,
                                     theme: _selectedTheme,
                                     npcTraffic: catalog.npcTraffic,
                                   ),
+                            deferFuelTo3DReady: _use3DEngine,
                           ),
                         ),
                         const SizedBox(height: 12),
@@ -552,6 +578,7 @@ class _DrivingHubScreenState extends ConsumerState<DrivingHubScreen> {
                                     mode: Driving3DMode.radar,
                                     commands: catalog.drivingCommands,
                                     npcTraffic: catalog.npcTraffic,
+                                    consumeFuelOnReady: true,
                                   )
                                 : LiveRadarScreen(
                                     car: car,
@@ -559,6 +586,7 @@ class _DrivingHubScreenState extends ConsumerState<DrivingHubScreen> {
                                     theme: _selectedTheme,
                                     npcTraffic: catalog.npcTraffic,
                                   ),
+                            deferFuelTo3DReady: _use3DEngine,
                           ),
                         ),
                       ],
@@ -682,21 +710,29 @@ class _DrivingModeCard extends StatelessWidget {
 }
 
 /// Instant 3-word "محطة الوقود" mini-quiz modal to refill +1 driving fuel on the spot.
-class _FuelStationQuizSheet extends ConsumerStatefulWidget {
-  const _FuelStationQuizSheet();
+/// Strictly requires 3 correct answers (`1/3 -> 2/3 -> 3/3`), guards against
+/// double-taps and audio/TTS exceptions, keeps the 2.2s wrong-answer study pause,
+/// and credits +1 fuel to Hive before closing.
+class FuelStationQuizSheet extends ConsumerStatefulWidget {
+  const FuelStationQuizSheet({super.key});
+
+  static const int requiredCorrect = 3;
 
   @override
-  ConsumerState<_FuelStationQuizSheet> createState() =>
+  ConsumerState<FuelStationQuizSheet> createState() =>
       _FuelStationQuizSheetState();
 }
 
-class _FuelStationQuizSheetState extends ConsumerState<_FuelStationQuizSheet> {
+class _FuelStationQuizSheetState extends ConsumerState<FuelStationQuizSheet> {
   final math.Random _rng = math.Random();
   List<VocabWord> _words = [];
   List<VocabWord> _options = [];
   int _index = 0;
+  int _correctCount = 0;
   String? _wrongId;
+  String? _correctPickedId;
   bool _studyingWrong = false;
+  bool _isTransitioning = false;
 
   @override
   void initState() {
@@ -705,65 +741,124 @@ class _FuelStationQuizSheetState extends ConsumerState<_FuelStationQuizSheet> {
     final profile = ref.read(activeProfileProvider);
     final srs = ref.read(srsServiceProvider);
     final pool = pack.activeWords.isNotEmpty ? pack.activeWords : pack.allWords;
-    _words = srs.selectWordsForRound(
+    final picked = srs.selectWordsForRound(
       profileId: profile.id,
       pool: pool,
-      count: math.min(3, pool.length),
+      count: math.min(FuelStationQuizSheet.requiredCorrect, pool.length),
     );
-    _prepareOptions();
+    // Guarantee 3 quiz slots even if a custom test pack has fewer than 3 words
+    _words = List<VocabWord>.from(picked);
+    while (_words.length < FuelStationQuizSheet.requiredCorrect &&
+        pool.isNotEmpty) {
+      _words.add(pool[_words.length % pool.length]);
+    }
+    _buildOptionsForCurrentWord();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && _words.isNotEmpty) {
+        _safeSpeakWord(_words[_index]);
+      }
+    });
   }
 
-  void _prepareOptions() {
-    if (_index >= _words.length) return;
-    final target = _words[_index];
+  void _buildOptionsForCurrentWord() {
+    if (_words.isEmpty) return;
+    final target = _words[_index.clamp(0, _words.length - 1)];
     final pack = ref.read(activePackProvider);
     final pool = pack.activeWords.isNotEmpty ? pack.activeWords : pack.allWords;
-    final distractors = pool.where((w) => w.id != target.id).toList()
-      ..shuffle(_rng);
-    _options = [target, ...distractors.take(2)]..shuffle(_rng);
+    final distractors = <VocabWord>[];
+    final shuffled = List<VocabWord>.from(pool)..shuffle(_rng);
+    for (final w in shuffled) {
+      if (w.id != target.id &&
+          w.shortAr.toLowerCase() != target.shortAr.toLowerCase()) {
+        distractors.add(w);
+        if (distractors.length >= 2) break;
+      }
+    }
+    _options = <VocabWord>[target, ...distractors]..shuffle(_rng);
     _wrongId = null;
+    _correctPickedId = null;
     _studyingWrong = false;
-    AudioService.instance.speakWord(target);
+  }
+
+  Future<void> _safeSpeakWord(VocabWord word) async {
+    try {
+      await AudioService.instance.speakWord(word);
+    } catch (_) {
+      // Never let a missing audio file or TTS failure crash or dismiss the modal
+    }
   }
 
   Future<void> _pick(VocabWord opt) async {
-    if (_studyingWrong) return;
+    if (_studyingWrong || _isTransitioning || _words.isEmpty) return;
     final target = _words[_index];
-    final profile = ref.read(activeProfileProvider);
-    final srs = ref.read(srsServiceProvider);
-    await srs.recordAnswer(
-      profileId: profile.id,
-      word: target,
-      isCorrect: opt.id == target.id,
-    );
-    ref.read(srsVersionProvider.notifier).state++;
+    final isCorrect = opt.id == target.id;
 
-    if (opt.id == target.id) {
-      AudioService.instance.playCombo(_index + 1);
-      if (_index + 1 >= _words.length) {
-        await ref.read(garageProvider.notifier).addFuel(1);
-        AudioService.instance.playVictory();
-        if (mounted) Navigator.of(context).pop(true);
+    setState(() {
+      _isTransitioning = true;
+      if (isCorrect) {
+        _correctPickedId = opt.id;
       } else {
-        setState(() {
-          _index++;
-          _prepareOptions();
-        });
-      }
-    } else {
-      AudioService.instance.playWrong();
-      setState(() {
         _wrongId = opt.id;
         _studyingWrong = true;
-      });
+      }
+    });
+
+    try {
+      final profile = ref.read(activeProfileProvider);
+      final srs = ref.read(srsServiceProvider);
+      await srs.recordAnswer(
+        profileId: profile.id,
+        word: target,
+        isCorrect: isCorrect,
+      );
+      if (mounted) {
+        ref.read(srsVersionProvider.notifier).state++;
+      }
+    } catch (_) {}
+
+    if (!mounted) return;
+
+    if (isCorrect) {
+      final nextCorrect = _correctCount + 1;
+      try {
+        AudioService.instance.playCombo(nextCorrect);
+      } catch (_) {}
+
+      // Brief crisp green feedback flash before advancing or finishing
+      await Future<void>.delayed(const Duration(milliseconds: 420));
+      if (!mounted) return;
+
+      if (nextCorrect >= FuelStationQuizSheet.requiredCorrect) {
+        setState(() => _correctCount = nextCorrect);
+        await ref.read(garageProvider.notifier).addFuel(1);
+        try {
+          AudioService.instance.playVictory();
+        } catch (_) {}
+        if (mounted) {
+          Navigator.of(context).pop(true);
+        }
+      } else {
+        setState(() {
+          _correctCount = nextCorrect;
+          _index = math.min(_index + 1, _words.length - 1);
+          _buildOptionsForCurrentWord();
+          _isTransitioning = false;
+        });
+        await _safeSpeakWord(_words[_index]);
+      }
+    } else {
+      try {
+        AudioService.instance.playWrong();
+      } catch (_) {}
       Future<void>.delayed(const Duration(milliseconds: 260), () {
-        if (mounted) AudioService.instance.speakWord(target);
+        if (mounted) _safeSpeakWord(target);
       });
       await Future<void>.delayed(const Duration(milliseconds: 2200));
       if (!mounted) return;
       setState(() {
         _wrongId = null;
         _studyingWrong = false;
+        _isTransitioning = false;
       });
     }
   }
@@ -776,6 +871,10 @@ class _FuelStationQuizSheetState extends ConsumerState<_FuelStationQuizSheet> {
       return const SizedBox.shrink();
     }
     final target = _words[_index];
+    final currentStep = math.min(
+      _correctCount + 1,
+      FuelStationQuizSheet.requiredCorrect,
+    );
 
     return Container(
       padding: const EdgeInsets.fromLTRB(18, 16, 18, 28),
@@ -787,7 +886,7 @@ class _FuelStationQuizSheetState extends ConsumerState<_FuelStationQuizSheet> {
         mainAxisSize: MainAxisSize.min,
         children: [
           Text(
-            '⛽ محطة الوقود السريعة (${_index + 1} / ${_words.length})',
+            '⛽ محطة الوقود السريعة ($currentStep / ${FuelStationQuizSheet.requiredCorrect})',
             style: AppTheme.arabicText(
               fontSize: 18,
               fontWeight: FontWeight.w900,
@@ -811,7 +910,7 @@ class _FuelStationQuizSheetState extends ConsumerState<_FuelStationQuizSheet> {
                 depth: 3,
                 playSfx: false,
                 padding: const EdgeInsets.all(8),
-                onPressed: () => AudioService.instance.speakWord(target),
+                onPressed: () => _safeSpeakWord(target),
                 child: const Icon(Icons.volume_up_rounded, color: Colors.white),
               ),
               const SizedBox(width: 10),
@@ -843,7 +942,8 @@ class _FuelStationQuizSheetState extends ConsumerState<_FuelStationQuizSheet> {
                   if (i > 0) const SizedBox(width: 8),
                   Expanded(
                     child: Tactile3DButton(
-                      color: _studyingWrong && _options[i].id == target.id
+                      color: ((_studyingWrong && _options[i].id == target.id) ||
+                              _correctPickedId == _options[i].id)
                           ? AppColors.emerald
                           : (_wrongId == _options[i].id
                               ? AppColors.coral
@@ -868,7 +968,8 @@ class _FuelStationQuizSheetState extends ConsumerState<_FuelStationQuizSheet> {
               Padding(
                 padding: const EdgeInsets.only(bottom: 8),
                 child: Tactile3DButton(
-                  color: _studyingWrong && opt.id == target.id
+                  color: ((_studyingWrong && opt.id == target.id) ||
+                          _correctPickedId == opt.id)
                       ? AppColors.emerald
                       : (_wrongId == opt.id ? AppColors.coral : Colors.white),
                   shadowColor: const Color(0xFFCBD5E1),
@@ -877,7 +978,8 @@ class _FuelStationQuizSheetState extends ConsumerState<_FuelStationQuizSheet> {
                   padding: const EdgeInsets.symmetric(vertical: 11),
                   onPressed: () => _pick(opt),
                   child: Text(
-                    _studyingWrong && opt.id == target.id
+                    ((_studyingWrong && opt.id == target.id) ||
+                            _correctPickedId == opt.id)
                         ? '✅ ${opt.shortAr}'
                         : (_wrongId == opt.id
                             ? '❌ ${opt.shortAr}'
@@ -886,6 +988,7 @@ class _FuelStationQuizSheetState extends ConsumerState<_FuelStationQuizSheet> {
                       fontSize: 16,
                       fontWeight: FontWeight.w900,
                       color: _wrongId == opt.id ||
+                              _correctPickedId == opt.id ||
                               (_studyingWrong && opt.id == target.id)
                           ? Colors.white
                           : AppColors.textDark,

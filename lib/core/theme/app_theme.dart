@@ -91,12 +91,24 @@ class AppColors {
 class AppTheme {
   AppTheme._();
 
+  /// Set to `true` in headless widget tests to avoid GoogleFonts asset/HTTP
+  /// loading failures while keeping production typography unchanged.
+  static bool useSystemFonts = false;
+
   static TextStyle arabicText({
     double fontSize = 16,
     FontWeight fontWeight = FontWeight.w700,
     Color color = AppColors.textDark,
     double? height,
   }) {
+    if (useSystemFonts) {
+      return TextStyle(
+        fontSize: fontSize,
+        fontWeight: fontWeight,
+        color: color,
+        height: height,
+      );
+    }
     return GoogleFonts.cairo(
       fontSize: fontSize,
       fontWeight: fontWeight,
@@ -112,6 +124,15 @@ class AppTheme {
     double letterSpacing = 0.4,
     double? height,
   }) {
+    if (useSystemFonts) {
+      return TextStyle(
+        fontSize: fontSize,
+        fontWeight: fontWeight,
+        color: color,
+        letterSpacing: letterSpacing,
+        height: height,
+      );
+    }
     return GoogleFonts.fredoka(
       fontSize: fontSize,
       fontWeight: fontWeight,
